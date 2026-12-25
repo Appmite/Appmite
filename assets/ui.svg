@@ -14,9 +14,9 @@
   <sodipodi:namedview
      bordercolor="#000000"
      borderopacity="0.25"
-     inkscape:current-layer="ContentWrapper"
-     inkscape:cx="514.66206"
-     inkscape:cy="861.71121"
+     inkscape:current-layer="EnclosureContent"
+     inkscape:cx="531.128"
+     inkscape:cy="596.53542"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:pagecheckerboard="0"
@@ -27,7 +27,7 @@
      inkscape:window-width="1278"
      inkscape:window-x="-7"
      inkscape:window-y="0"
-     inkscape:zoom="0.71891835"
+     inkscape:zoom="1.0167041"
      pagecolor="#ffffff"
      id="namedview1" />
   <title
@@ -652,15 +652,16 @@
              data-role="Header">
             <rect
                id="ContentHeader-surface"
-               x="10.4"
-               y="20.0"
-               width="91.0"
-               height="13.3"
-               rx="2.1"
-               ry="2.1"
+               x="11.208983"
+               y="20.025181"
+               width="104.19869"
+               height="13.290924"
+               rx="2.4045851"
+               ry="2.0985668"
                fill="#939695"
                stroke="#2d2d2d"
-               stroke-width="0.72" />
+               stroke-width="0.770184"
+               style="fill:#acaead;fill-opacity:1;stroke:#858585;stroke-opacity:1" />
             <text
                id="ContentHeader-label"
                x="13.4"
@@ -668,22 +669,24 @@
                fill="#e1e2e1"
                font-family="'Noto Sans', sans-serif"
                font-size="4.65px"
-               font-weight="400">AnyComponent</text>
+               font-weight="400"
+               style="fill:#242524;fill-opacity:1">AnyComponent</text>
           </g>
           <g
              id="ContentArticle"
              data-role="Article">
             <rect
                id="ContentArticle-surface"
-               x="10.4"
-               y="35.3"
-               width="91.0"
-               height="43.2"
-               rx="2.1"
-               ry="2.1"
+               x="11.208983"
+               y="35.314739"
+               width="104.19869"
+               height="43.170521"
+               rx="2.4045851"
+               ry="2.0985668"
                fill="#939695"
                stroke="#2d2d2d"
-               stroke-width="0.72" />
+               stroke-width="0.770184"
+               style="fill:#acaead;fill-opacity:1;stroke:#858585;stroke-opacity:1" />
             <text
                id="ContentArticle-label"
                x="13.4"
@@ -691,22 +694,24 @@
                fill="#e1e2e1"
                font-family="'Noto Sans', sans-serif"
                font-size="4.65px"
-               font-weight="400">AnyComponent</text>
+               font-weight="400"
+               style="fill:#242524;fill-opacity:1">AnyComponent</text>
           </g>
           <g
              id="ContentFooter"
              data-role="Footer">
             <rect
                id="ContentFooter-surface"
-               x="10.4"
-               y="80.5"
-               width="91.0"
-               height="13.3"
-               rx="2.1"
-               ry="2.1"
+               x="11.208983"
+               y="80.483894"
+               width="104.19869"
+               height="13.290924"
+               rx="2.4045851"
+               ry="2.0985668"
                fill="#939695"
                stroke="#2d2d2d"
-               stroke-width="0.72" />
+               stroke-width="0.770184"
+               style="fill:#acaead;fill-opacity:1;stroke:#858585;stroke-opacity:1" />
             <text
                id="ContentFooter-label"
                x="13.4"
@@ -714,7 +719,8 @@
                fill="#e1e2e1"
                font-family="'Noto Sans', sans-serif"
                font-size="4.65px"
-               font-weight="400">AnyComponent</text>
+               font-weight="400"
+               style="fill:#242524;fill-opacity:1">AnyComponent</text>
           </g>
         </g>
         <g
@@ -943,10 +949,10 @@
            style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
            xml:space="preserve"
            id="NavIcon-right-state-5"
-           x="320.1514"
-           y="-119.93177"><tspan
-             x="151.8031"
-             y="117.74287"
+           x="319.62222"
+           y="-120.46093"><tspan
+             x="151.27394"
+             y="117.2137"
              id="tspan46-4"
              style="stroke-width:1.186">View: Expanded</tspan></text>
       </g>
