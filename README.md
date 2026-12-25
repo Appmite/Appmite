@@ -246,7 +246,7 @@ graph LR
 - TypeScript
 - @fortawesome/react-fontawesome
 
-Esse perfil não define dependências obrigatórias do produto. A evolução normativa está dividida em FT-002 (núcleo/adaptadores), FT-003 (build/distribuição seletivos) e FT-004 (demo/Pages).
+Esse perfil não define dependências obrigatórias do produto, pelo contrário, ele DEVE se manter independente e soberano. A evolução normativa está dividida em FT-002 (núcleo/adaptadores), FT-003 (build/distribuição seletivos) e FT-004 (demo/Pages).
 
 ### Comandos canônicos
 
