@@ -1,94 +1,1013 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="210mm" height="297mm" inkscape:version="1.4 (86a8ad7, 2024-10-11)" sodipodi:docname="ui.svg" version="1.1" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
- <sodipodi:namedview bordercolor="#000000" borderopacity="0.25" inkscape:current-layer="svg5" inkscape:cx="396.42889" inkscape:cy="561.25984" inkscape:deskcolor="#d1d1d1" inkscape:document-units="mm" inkscape:pagecheckerboard="0" inkscape:pageopacity="0.0" inkscape:showpageshadow="2" inkscape:window-height="1009" inkscape:window-maximized="1" inkscape:window-width="1920" inkscape:window-x="-8" inkscape:window-y="-8" inkscape:zoom="0.71891835" pagecolor="#ffffff"/>
- <g>
-  <rect x="3.361" y="2.066" width="203.3" height="292.9" fill="#ffe4b5" stroke="#171717" stroke-width=".55"/>
-  <text transform="matrix(.593 0 0 .593 176 -231.6)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect973);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.25379">PageZone</tspan></text>
- </g>
- <g transform="translate(4.372 12.67)">
-  <rect x="6.623" y="4.211" width="188" height="108.5" fill="#fa8072" fill-opacity=".3" stroke="#171717" stroke-width=".5565"/>
-  <g transform="translate(6.18 21.62)">
-   <rect x="6.579" y="4.732" width="175.7" height="81.27" fill="#6495ed" fill-opacity=".6078" stroke="#171717" stroke-width=".5638"/>
-   <g transform="matrix(.9994 0 0 1.423 4.647 23.67)">
-    <g fill="#789" fill-opacity=".356" stroke="#171717" stroke-dasharray="1.45682, 1.45682" stroke-opacity=".7" stroke-width=".602">
-     <rect x="6.494" y=".1011" width="52.24" height="40.36"/>
-     <rect x="63.79" y=".1011" width="52.24" height="40.36"/>
-     <rect x="121" y=".1011" width="52.24" height="40.36"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="210mm"
+   height="297mm"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="resultado (3).svg"
+   version="1.1"
+   viewBox="0 0 210 297"
+   id="svg49"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:current-layer="ContentWrapper"
+     inkscape:cx="514.66206"
+     inkscape:cy="861.71121"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:pagecheckerboard="0"
+     inkscape:pageopacity="0.0"
+     inkscape:showpageshadow="2"
+     inkscape:window-height="1401"
+     inkscape:window-maximized="0"
+     inkscape:window-width="1278"
+     inkscape:window-x="-7"
+     inkscape:window-y="0"
+     inkscape:zoom="0.71891835"
+     pagecolor="#ffffff"
+     id="namedview1" />
+  <title
+     id="document-title">PageZone — integração estrutural de ui.svg com a primeira referência</title>
+  <desc
+     id="document-description">A primeira referência fornece a estrutura header, nav, section, aside e footer. ui.svg fornece os componentes originais; ContentWrapper contém header, article e footer; HStack-right é irmão absoluto sobreposto ao ContentWrapper.</desc>
+  <defs
+     id="defs2">
+    <filter
+       id="NavIcon-flyout-depth"
+       x="-0.024777909"
+       y="-0.03413951"
+       width="1.0495558"
+       height="1.0800767"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         in="SourceAlpha"
+         stdDeviation="0.85"
+         result="blur"
+         id="feGaussianBlur1" />
+      <feOffset
+         in="blur"
+         dx="0"
+         dy="0.8"
+         result="shadow-offset"
+         id="feOffset1" />
+      <feComponentTransfer
+         in="shadow-offset"
+         result="shadow"
+         id="feComponentTransfer1">
+        <feFuncA
+           type="linear"
+           slope="0.16"
+           id="feFuncA1" />
+      </feComponentTransfer>
+      <feMerge
+         id="feMerge2">
+        <feMergeNode
+           in="shadow"
+           id="feMergeNode1" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g
+     id="PageZone"
+     data-role="PageZone"
+     data-layout="vertical"
+     aria-label="PageZone — contêiner global">
+    <g
+       id="PageZone-base">
+      <rect
+         x="3.361"
+         y="2.066"
+         width="203.3"
+         height="292.9"
+         fill="#ffe4b5"
+         stroke="#171717"
+         stroke-width=".55"
+         id="PageZone-surface" />
+      <text
+         transform="matrix(.593 0 0 .593 176 -231.6)"
+         fill="black"
+         font-family="'Noto Sans'"
+         font-size="11.9px"
+         stroke-width="2"
+         style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;white-space:pre"
+         xml:space="preserve"
+         id="PageZone-title"><tspan
+           x="-283.89258"
+           y="409.25379"
+           id="tspan2">PageZone</tspan></text>
     </g>
-    <g transform="matrix(1.001 0 0 .6976 4.547 6.427)">
-     <g>
-      <rect x="6.382" y="2.947" width="20.02" height="42.51" fill="#b0c4de" stroke="#171717" stroke-width=".55"/>
-      <text transform="matrix(.593 0 0 .593 177.1 -229.5)" fill="black" font-family="'Noto Sans'" font-size="11.94px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect5063-9-2-3-4);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="405.11281"><tspan style="line-height:0.55">BtX
-</tspan></tspan><tspan x="-283.89258" y="415.85909"><tspan style="line-height:0.55">MnX</tspan><tspan style="line-height:1.25">
+    <g
+       id="VHStackHeader"
+       data-role="VHStackHeader"
+       data-layout="vertical"
+       data-axis="V">
+      <text
+         id="VHStackHeader-label"
+         x="15.4"
+         y="21.4"
+         fill="#171717"
+         font-family="'Noto Sans', sans-serif"
+         font-size="4.7"
+         font-weight="600">VHStackHeader</text>
+      <g
+         transform="translate(4.372 12.67)"
+         id="HeaderZone"
+         data-role="HeaderZone"
+         data-layout="vertical"
+         aria-label="HeaderZone — conteúdo de VHStackHeader"
+         data-semantic-child-of="VHStackHeader">
+        <rect
+           x="6.623"
+           y="4.211"
+           width="188"
+           height="108.5"
+           fill="#fa8072"
+           fill-opacity=".3"
+           stroke="#171717"
+           stroke-width=".5565"
+           id="HeaderZone-surface" />
+        <g
+           transform="translate(6.18 21.62)"
+           id="HeaderBar"
+           data-role="HeaderBar"
+           data-layout="horizontal"
+           data-axis="H">
+          <rect
+             x="6.579"
+             y="4.732"
+             width="175.7"
+             height="81.27"
+             fill="#6495ed"
+             fill-opacity=".6078"
+             stroke="#171717"
+             stroke-width=".5638"
+             id="HeaderBar-surface" />
+          <text
+             transform="matrix(0.593,0,0,0.593,179.8,-228.4)"
+             fill="#000000"
+             font-family="'Noto Sans'"
+             font-size="11.9px"
+             stroke-width="2"
+             style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+             xml:space="preserve"
+             id="HeaderBar-title"><tspan
+               x="-283.89258"
+               y="409.25378"
+               id="tspan4"><tspan
+                 style="line-height:1.25"
+                 id="tspan3">HeaderBar (HStack)</tspan></tspan></text>
+          <text
+             transform="matrix(0.593,0,0,0.593,179.8,-222)"
+             fill="#000000"
+             font-family="'Noto Sans'"
+             font-size="11.9px"
+             stroke-width="2"
+             style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+             xml:space="preserve"
+             id="HeaderBar-description"><tspan
+               x="-283.89258"
+               y="406.00595"
+               id="tspan6"><tspan
+                 font-size="8.329px"
+                 font-style="italic"
+                 style="line-height:1.25"
+                 id="tspan5">Stack VHStack que aceita AnyComponent, NavIcon, ButtonX or MenuX </tspan></tspan></text>
+          <g
+             id="LeftZone"
+             data-role="LeftZone"
+             transform="matrix(.9994 0 0 1.423 4.647 23.67)">
+            <g
+               fill="#789"
+               fill-opacity=".356"
+               stroke="#171717"
+               stroke-dasharray="1.45682, 1.45682"
+               stroke-opacity=".7"
+               stroke-width=".602"
+               id="g6">
+              <rect
+                 x="6.494"
+                 y=".1011"
+                 width="52.24"
+                 height="40.36"
+                 id="rect6" />
+            </g>
+            <g
+               transform="matrix(1.001 0 0 .6976 4.547 6.427)"
+               id="HeaderBar-left-controls"
+               data-role="ButtonX MenuX ICO">
+              <g
+                 id="g13">
+                <rect
+                   x="6.382"
+                   y="2.947"
+                   width="20.02"
+                   height="42.51"
+                   fill="#b0c4de"
+                   stroke="#171717"
+                   stroke-width=".55"
+                   id="rect7" />
+                <text
+                   transform="matrix(.593 0 0 .593 177.1 -229.5)"
+                   fill="black"
+                   font-family="'Noto Sans'"
+                   font-size="11.94px"
+                   stroke-width="2"
+                   style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;white-space:pre"
+                   xml:space="preserve"
+                   id="text11"><tspan
+                     x="-283.89258"
+                     y="405.11281"
+                     id="tspan8"><tspan
+                       style="line-height:0.55"
+                       id="tspan7">BtX
+</tspan></tspan><tspan
+                     x="-283.89258"
+                     y="415.85909"
+                     id="tspan11"><tspan
+                       style="line-height:0.55"
+                       id="tspan9">MnX</tspan><tspan
+                       style="line-height:1.25"
+                       id="tspan10">
 </tspan></tspan></text>
-      <text transform="matrix(.593 0 0 .6218 177.6 -230)" fill="black" font-family="'Noto Sans'" font-size="8.358px" font-style="italic" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1;shape-inside:url(#rect67-8);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="404.98791">View:
-</tspan><tspan x="-283.89258" y="413.34616">Coll.</tspan></text>
-     </g>
-     <rect x="11.48" y="31.64" width="9.065" height="9.293" fill="#1e90ff" fill-opacity=".3403" stroke="#171717" stroke-dasharray="1.5931, 1.5931" stroke-opacity=".7" stroke-width=".55"/>
-     <text transform="matrix(.593 0 0 .5468 180.7 -183.6)" fill="black" font-family="'Noto Sans'" font-size="6.839px" font-weight="bold" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect5063-8-2-7);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="404.65018">ICO</tspan></text>
+                <text
+                   transform="matrix(.593 0 0 .6218 177.6 -230)"
+                   fill="black"
+                   font-family="'Noto Sans'"
+                   font-size="8.358px"
+                   font-style="italic"
+                   stroke-width="2"
+                   style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1;white-space:pre"
+                   xml:space="preserve"
+                   id="text13"><tspan
+                     x="-283.89258"
+                     y="404.98791"
+                     id="tspan12">View:
+</tspan><tspan
+                     x="-283.89258"
+                     y="413.34616"
+                     id="tspan13">Coll.</tspan></text>
+              </g>
+              <rect
+                 x="11.48"
+                 y="31.64"
+                 width="9.065"
+                 height="9.293"
+                 fill="#1e90ff"
+                 fill-opacity=".3403"
+                 stroke="#171717"
+                 stroke-dasharray="1.5931, 1.5931"
+                 stroke-opacity=".7"
+                 stroke-width=".55"
+                 id="rect13" />
+              <text
+                 transform="matrix(.593 0 0 .5468 180.7 -183.6)"
+                 fill="black"
+                 font-family="'Noto Sans'"
+                 font-size="6.839px"
+                 font-weight="bold"
+                 stroke-width="2"
+                 style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;white-space:pre"
+                 xml:space="preserve"
+                 id="text14"><tspan
+                   x="-283.89258"
+                   y="404.65018"
+                   id="tspan14">ICO</tspan></text>
+            </g>
+            <text
+               transform="matrix(.5933 0 0 .4166 178.6 -164.1)"
+               style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;white-space:pre"
+               xml:space="preserve"
+               fill="black"
+               fill-opacity=".4853"
+               font-family="'Noto Sans'"
+               font-size="11.9px"
+               stroke-width="2"
+               id="LeftZone-label"><tspan
+                 x="-283.89258"
+                 y="407.08855"
+                 id="tspan16"><tspan
+                   font-size="9.519px"
+                   font-weight="bold"
+                   style="line-height:1.25"
+                   id="tspan15">LeftZone</tspan></tspan></text>
+          </g>
+          <g
+             id="MiddleZone"
+             data-role="MiddleZone"
+             transform="matrix(.9994 0 0 1.423 4.647 23.67)">
+            <g
+               fill="#789"
+               fill-opacity=".356"
+               stroke="#171717"
+               stroke-dasharray="1.45682, 1.45682"
+               stroke-opacity=".7"
+               stroke-width=".602"
+               id="g16">
+              <rect
+                 x="63.79"
+                 y=".1011"
+                 width="52.24"
+                 height="40.36"
+                 id="rect16" />
+            </g>
+            <text
+               transform="matrix(.5933 0 0 .4166 236.9 -164.1)"
+               style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;white-space:pre"
+               xml:space="preserve"
+               fill="black"
+               fill-opacity=".4853"
+               font-family="'Noto Sans'"
+               font-size="11.9px"
+               stroke-width="2"
+               id="MiddleZone-label"><tspan
+                 x="-283.89258"
+                 y="407.08855"
+                 id="tspan18"><tspan
+                   font-size="9.519px"
+                   font-weight="bold"
+                   style="line-height:1.25"
+                   id="tspan17">MiddleZone</tspan></tspan></text>
+          </g>
+          <g
+             id="RightZone"
+             data-role="RightZone"
+             transform="matrix(.9994 0 0 1.423 4.647 23.67)">
+            <g
+               fill="#789"
+               fill-opacity=".356"
+               stroke="#171717"
+               stroke-dasharray="1.45682, 1.45682"
+               stroke-opacity=".7"
+               stroke-width=".602"
+               id="g18">
+              <rect
+                 x="121"
+                 y=".1011"
+                 width="52.24"
+                 height="40.36"
+                 id="rect18" />
+            </g>
+            <text
+               transform="matrix(.5933 0 0 .4166 294.1 -164.1)"
+               style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;white-space:pre"
+               xml:space="preserve"
+               fill="black"
+               fill-opacity=".4853"
+               font-family="'Noto Sans'"
+               font-size="11.9px"
+               stroke-width="2"
+               id="RightZone-label"><tspan
+                 x="-283.89258"
+                 y="407.08855"
+                 id="tspan20"><tspan
+                   font-size="9.519px"
+                   font-weight="bold"
+                   style="line-height:1.25"
+                   id="tspan19">RightZone</tspan></tspan></text>
+          </g>
+        </g>
+        <text
+           fill="black"
+           font-family="'Noto Sans'"
+           font-size="11.9px"
+           stroke-width="2"
+           style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;white-space:pre"
+           xml:space="preserve"
+           id="text21"
+           transform="matrix(.593 0 0 .593 179.5 -228.4)"><tspan
+             x="-283.89258"
+             y="409.25379"
+             id="tspan21">HeaderZone</tspan></text>
+        <text
+           fill="black"
+           font-family="'Noto Sans'"
+           font-size="11.9px"
+           stroke-width="2"
+           style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;white-space:pre"
+           xml:space="preserve"
+           id="text23"
+           transform="matrix(.593 0 0 .593 179.5 -221.5)"><tspan
+             x="-283.89258"
+             y="406.00595"
+             id="tspan23"><tspan
+               font-size="8.329px"
+               font-style="italic"
+               style="line-height:1.25"
+               id="tspan22">Stack AnyComponent | HeaderBar</tspan></tspan></text>
+      </g>
     </g>
-    <g fill="black" fill-opacity=".4853" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2">
-     <text transform="matrix(.5933 0 0 .4166 178.6 -164.1)" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect973-6-7-1);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="407.08855"><tspan font-size="9.519px" font-weight="bold" style="line-height:1.25">LeftZone</tspan></tspan></text>
-     <text transform="matrix(.5933 0 0 .4166 236.9 -164.1)" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect1);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="407.08855"><tspan font-size="9.519px" font-weight="bold" style="line-height:1.25">MiddleZone</tspan></tspan></text>
-     <text transform="matrix(.5933 0 0 .4166 294.1 -164.1)" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect47);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="407.08855"><tspan font-size="9.519px" font-weight="bold" style="line-height:1.25">RightZone</tspan></tspan></text>
-    </g>
-   </g>
-   <text transform="matrix(.593 0 0 .593 179.8 -228.4)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect973-6-7);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.25379"><tspan style="line-height:1.25">HeaderBar (HorizontalZones)</tspan></tspan></text>
-   <text transform="matrix(.593 0 0 .593 179.8 -222)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect69);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="406.00595"><tspan font-size="8.329px" font-style="italic" style="line-height:1.25">AnyComponent, NavIcon, ButtonX or MenuX in any sub area</tspan></tspan></text>
-  </g>
-  <text transform="matrix(.593 0 0 .593 179.5 -228.4)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect973-6);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.25379"><tspan style="line-height:1.25">HeaderZone (VerticalStack)</tspan></tspan></text>
-  <text transform="matrix(.593 0 0 .593 179.5 -221.5)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect68);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="406.00595"><tspan font-size="8.329px" font-style="italic" style="line-height:1.25">Stack AnyComponent | HeaderBar</tspan></tspan></text>
- </g>
- <g transform="translate(4.329 124.4)">
-  <rect x="6.625" y="7.784" width="188" height="119.6" fill="#7fffd4" fill-opacity=".3" stroke="#171717" stroke-width=".55"/>
-  <text transform="matrix(.593 0 0 .593 179.4 -224.4)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect973-6-0);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.25379">EnclosureContent</tspan></text>
-  <g transform="matrix(1 0 0 .993 37.21 22.67)">
-   <rect x="6.577" y="3.142" width="113.7" height="94.03" fill="#fdf5e6" stroke="#171717" stroke-width=".55"/>
-   <text transform="matrix(.593 0 0 .593 179.7 -229.2)" fill="black" font-family="'Noto Sans'" font-size="11.94px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect973-6-0-1);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.29192">ContentWrapper</tspan></text>
-  </g>
-  <g transform="rotate(-90 66.11 59.62)">
-   <rect x="6.51" y="6.639" width="93.5" height="23.61" fill="#dda0dd" fill-opacity=".7" stroke="#171717" stroke-width=".55"/>
-   <text transform="matrix(.593 0 0 .593 179.4 -224.4)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect973-6-0-1-2);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.25379"><tspan style="line-height:1.25">NavIcon</tspan></tspan></text>
-   <g transform="matrix(0 1 -.993 0 99 2.054)">
-    <rect x="6.382" y="2.947" width="20.02" height="42.51" fill="#b0c4de" stroke="#171717" stroke-width=".55"/>
-    <text transform="matrix(.593 0 0 .593 177.1 -229.5)" fill="black" font-family="'Noto Sans'" font-size="11.94px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect5063-9-2);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="405.11281"><tspan style="line-height:0.55">BtX
-</tspan></tspan><tspan x="-283.89258" y="415.85909"><tspan style="line-height:0.55">MnX</tspan><tspan style="line-height:1.25">
+    <g
+       transform="translate(4.329 124.4)"
+       id="EnclosureContent"
+       data-role="EnclosureContent"
+       data-layout="horizontal"
+       data-axis="H"
+       data-semantic-role="main-content-row"
+       aria-label="EnclosureContent — HStack esquerdo, ContentWrapper, HStack direito">
+      <rect
+         x="6.625"
+         y="7.784"
+         width="188"
+         height="119.6"
+         fill="#7fffd4"
+         fill-opacity=".3"
+         stroke="#171717"
+         stroke-width=".55"
+         id="EnclosureContent-surface" />
+      <text
+         transform="matrix(.593 0 0 .593 179.4 -224.4)"
+         fill="black"
+         font-family="'Noto Sans'"
+         font-size="11.9px"
+         stroke-width="2"
+         style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;white-space:pre"
+         xml:space="preserve"
+         id="EnclosureContent-title"><tspan
+           x="-283.89258"
+           y="409.25379"
+           id="tspan24">EnclosureContent</tspan></text>
+      <g
+         id="HStack-left"
+         data-role="HStack"
+         data-side="left"
+         data-layout="horizontal"
+         data-axis="H"
+         aria-label="HStack-left contendo NavIcon Collapsed">
+        <g
+           transform="rotate(-90 66.11 59.62)"
+           id="NavIcon-left"
+           data-role="NavIcon"
+           data-state="collapsed"
+           aria-label="NavIcon Collapsed">
+          <rect
+             x="6.51"
+             y="6.639"
+             width="93.5"
+             height="23.61"
+             fill="#dda0dd"
+             fill-opacity=".7"
+             stroke="#171717"
+             stroke-width=".55"
+             id="NavIcon-left-surface" />
+          <text
+             fill="#000000"
+             font-family="'Noto Sans'"
+             font-size="4.20304px"
+             font-style="italic"
+             stroke-width="1.00925"
+             style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+             xml:space="preserve"
+             id="NavIcon-left-state-2"
+             x="151.3419"
+             y="-213.89568"
+             transform="rotate(90)"><tspan
+               x="8.0820637"
+               y="-9.0141153"
+               id="tspan36-6"
+               style="stroke-width:1.00925"><tspan
+                 style="line-height:1.25;stroke-width:1.00925"
+                 id="tspan35-0">View: Colla.</tspan></tspan></text>
+          <rect
+             x="14.650397"
+             y="7.6007638"
+             width="79.01178"
+             height="21.62221"
+             fill="#dda0dd"
+             fill-opacity="0.7"
+             stroke="#171717"
+             stroke-width="0.285606"
+             id="NavIcon-right-surface-8-1"
+             style="fill:#5858c0;fill-opacity:0.753788" />
+          <text
+             fill="#000000"
+             font-family="'Noto Sans'"
+             font-size="7.0567px"
+             stroke-width="1.186"
+             style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+             xml:space="preserve"
+             id="NavIcon-left-title"
+             x="184.69167"
+             y="-224.39999"><tspan
+               x="16.343369"
+               y="18.287495"
+               id="tspan26"
+               style="stroke-width:1.186"><tspan
+                 style="line-height:1.25;stroke-width:1.186"
+                 id="tspan25">NavIcon</tspan></tspan></text>
+          <text
+             id="HStack-left-label-9"
+             x="16.344648"
+             y="12.108757"
+             fill="#303030"
+             font-family="'Noto Sans', sans-serif"
+             font-size="3.35px"
+             font-weight="600">Vtack</text>
+          <g
+             transform="matrix(0,1,-0.993,0,93.708333,2.054)"
+             id="ButtonX-MnX-left"
+             data-role="ButtonX MenuX"
+             data-contains-icon="ICO">
+            <rect
+               x="6.382"
+               y="2.947"
+               width="20.02"
+               height="42.509998"
+               fill="#b0c4de"
+               stroke="#171717"
+               stroke-width="0.55"
+               id="ButtonX-MnX-left-surface" />
+            <text
+               transform="matrix(0.593,0,0,0.593,177.1,-229.5)"
+               fill="#000000"
+               font-family="'Noto Sans'"
+               font-size="11.94px"
+               stroke-width="2"
+               style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+               xml:space="preserve"
+               id="text31"><tspan
+                 x="-283.89258"
+                 y="405.11282"
+                 id="tspan28"><tspan
+                   style="line-height:0.55"
+                   id="tspan27">BtX
+</tspan></tspan><tspan
+                 x="-283.89258"
+                 y="415.8591"
+                 id="tspan31"><tspan
+                   style="line-height:0.55"
+                   id="tspan29">MnX</tspan><tspan
+                   style="line-height:1.25"
+                   id="tspan30">
 </tspan></tspan></text>
-    <rect x="11.48" y="31.64" width="9.065" height="9.293" fill="#1e90ff" fill-opacity=".3403" stroke="#171717" stroke-dasharray="1.5931, 1.5931" stroke-opacity=".7" stroke-width=".55"/>
-    <text transform="matrix(.593 0 0 .5468 180.7 -183.6)" fill="black" font-family="'Noto Sans'" font-size="6.839px" font-weight="bold" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect5063-8);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="404.65018">ICO</tspan></text>
-    <text transform="matrix(.593 0 0 .6218 177.1 -230.2)" fill="black" font-family="'Noto Sans'" font-size="8.358px" font-style="italic" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1;shape-inside:url(#rect67);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="404.98791">View:
-</tspan><tspan x="-283.89258" y="413.34616">Coll.</tspan></text>
-   </g>
-   <text transform="matrix(.593 0 0 .593 179.4 -218)" fill="black" font-family="'Noto Sans'" font-size="8.329px" font-style="italic" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect71);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="406.00595"><tspan style="line-height:1.25">View: Collapsed</tspan></tspan></text>
-  </g>
-  <g transform="rotate(-90 117.2 8.5)">
-   <rect x="6.547" y="11.44" width="93.43" height="67.81" fill="#dda0dd" fill-opacity=".7" stroke="#171717" stroke-width=".55"/>
-   <text transform="matrix(-.593 0 0 -.593 -117.5 311.9)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect2193);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.25379"><tspan style="line-height:1.25">NavIcon
+            <rect
+               x="11.48"
+               y="31.639999"
+               width="9.0649996"
+               height="9.2930002"
+               fill="#1e90ff"
+               fill-opacity="0.3403"
+               stroke="#171717"
+               stroke-dasharray="1.5931, 1.5931"
+               stroke-opacity="0.7"
+               stroke-width="0.55"
+               id="ICO-left-surface" />
+            <text
+               transform="matrix(0.593,0,0,0.5468,180.7,-183.6)"
+               fill="#000000"
+               font-family="'Noto Sans'"
+               font-size="6.839px"
+               font-weight="bold"
+               stroke-width="2"
+               style="font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+               xml:space="preserve"
+               id="ICO-left-label"><tspan
+                 x="-283.89258"
+                 y="404.65018"
+                 id="tspan32">ICO</tspan></text>
+            <text
+               transform="matrix(0.593,0,0,0.6218,177.1,-230.2)"
+               fill="#000000"
+               font-family="'Noto Sans'"
+               font-size="8.358px"
+               font-style="italic"
+               stroke-width="2"
+               style="line-height:1;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+               xml:space="preserve"
+               id="text34"><tspan
+                 x="-283.89258"
+                 y="404.98792"
+                 id="tspan33">View:
+</tspan><tspan
+                 x="-283.89258"
+                 y="413.34616"
+                 id="tspan34">Coll.</tspan></text>
+          </g>
+          <text
+             fill="#000000"
+             font-family="'Noto Sans'"
+             font-size="4.20304px"
+             font-style="italic"
+             stroke-width="1.00925"
+             style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+             xml:space="preserve"
+             id="NavIcon-left-state"
+             x="159.36752"
+             y="-182.67941"><tspan
+               x="16.107693"
+               y="22.202124"
+               id="tspan36"
+               style="stroke-width:1.00925"><tspan
+                 style="line-height:1.25;stroke-width:1.00925"
+                 id="tspan35">View: Collapsed</tspan></tspan></text>
+        </g>
+        <text
+           id="HStack-left-label"
+           x="14.787498"
+           y="30.079168"
+           fill="#303030"
+           font-family="'Noto Sans', sans-serif"
+           font-size="3.35px"
+           font-weight="600">HStack-left</text>
+      </g>
+      <g
+         transform="matrix(1 0 0 .993 37.21 22.67)"
+         id="ContentWrapper"
+         data-role="ContentWrapper"
+         data-layout="content"
+         data-overlay-reference="PageZone^"
+         data-width-independent-of="HStack-right">
+        <rect
+           x="6.577"
+           y="3.142"
+           width="113.7"
+           height="94.03"
+           fill="#fdf5e6"
+           stroke="#171717"
+           stroke-width=".55"
+           id="ContentWrapper-surface" />
+        <text
+           id="HStack-left-label-9-5"
+           x="11.49797"
+           y="7.0298333"
+           fill="#303030"
+           font-family="'Noto Sans', sans-serif"
+           font-size="3.36179px"
+           font-weight="600"
+           transform="scale(0.99649385,1.0035185)"
+           style="stroke-width:1.00352">Vtack</text>
+        <g
+           id="ContentWrapper-components"
+           data-role="AnyComponent+"
+           data-source="first-reference-section"
+           data-layout="vertical">
+          <g
+             id="ContentHeader"
+             data-role="Header">
+            <rect
+               id="ContentHeader-surface"
+               x="10.4"
+               y="20.0"
+               width="91.0"
+               height="13.3"
+               rx="2.1"
+               ry="2.1"
+               fill="#939695"
+               stroke="#2d2d2d"
+               stroke-width="0.72" />
+            <text
+               id="ContentHeader-label"
+               x="13.4"
+               y="28.700001"
+               fill="#e1e2e1"
+               font-family="'Noto Sans', sans-serif"
+               font-size="4.65px"
+               font-weight="400">AnyComponent</text>
+          </g>
+          <g
+             id="ContentArticle"
+             data-role="Article">
+            <rect
+               id="ContentArticle-surface"
+               x="10.4"
+               y="35.3"
+               width="91.0"
+               height="43.2"
+               rx="2.1"
+               ry="2.1"
+               fill="#939695"
+               stroke="#2d2d2d"
+               stroke-width="0.72" />
+            <text
+               id="ContentArticle-label"
+               x="13.4"
+               y="58.200001"
+               fill="#e1e2e1"
+               font-family="'Noto Sans', sans-serif"
+               font-size="4.65px"
+               font-weight="400">AnyComponent</text>
+          </g>
+          <g
+             id="ContentFooter"
+             data-role="Footer">
+            <rect
+               id="ContentFooter-surface"
+               x="10.4"
+               y="80.5"
+               width="91.0"
+               height="13.3"
+               rx="2.1"
+               ry="2.1"
+               fill="#939695"
+               stroke="#2d2d2d"
+               stroke-width="0.72" />
+            <text
+               id="ContentFooter-label"
+               x="13.4"
+               y="89.199997"
+               fill="#e1e2e1"
+               font-family="'Noto Sans', sans-serif"
+               font-size="4.65px"
+               font-weight="400">AnyComponent</text>
+          </g>
+        </g>
+        <g
+           id="PageZone-reference"
+           data-structure="PageZone^"
+           data-reference="PageZone"
+           data-positioning="absolute"
+           data-rendering="non-visual" />
+        <text
+           transform="matrix(.593 0 0 .593 179.7 -229.2)"
+           fill="black"
+           font-family="'Noto Sans'"
+           font-size="11.94px"
+           stroke-width="2"
+           style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;white-space:pre"
+           xml:space="preserve"
+           id="ContentWrapper-title"><tspan
+             x="-283.89258"
+             y="409.29192"
+             id="tspan37">ContentWrapper</tspan></text>
+      </g>
+      <g
+         id="HStack-right"
+         data-role="HStack"
+         data-side="right"
+         data-layout="overlay"
+         data-positioning="absolute"
+         data-flow-participation="none"
+         data-width-impact="none"
+         data-overlays="ContentWrapper"
+         data-axis="H"
+         aria-label="HStack-right contendo NavIcon Expanded">
+        <g
+           transform="rotate(-90 117.2 8.5)"
+           id="NavIcon-right"
+           data-role="NavIcon"
+           data-state="expanded"
+           data-presentation="flyout-menu"
+           aria-label="NavIcon Expanded"
+           filter="url(#NavIcon-flyout-depth)">
+          <rect
+             x="6.547"
+             y="11.44"
+             width="93.43"
+             height="67.81"
+             fill="#dda0dd"
+             fill-opacity=".7"
+             stroke="#171717"
+             stroke-width=".55"
+             id="NavIcon-right-surface" />
+          <g
+             id="g49"
+             style="fill:#5858c0;fill-opacity:0.753788"
+             transform="matrix(0.9398462,0,0,1.0002406,5.6218181,-0.01096598)">
+            <rect
+               x="9.2252665"
+               y="13.468838"
+               width="84.103714"
+               height="64.208908"
+               fill="#dda0dd"
+               fill-opacity="0.7"
+               stroke="#171717"
+               stroke-width="0.507782"
+               id="NavIcon-right-surface-8"
+               style="fill:#5858c0;fill-opacity:0.753788" />
+          </g>
+          <text
+             transform="scale(-1)"
+             fill="#000000"
+             font-family="'Noto Sans'"
+             font-size="7.0567px"
+             stroke-width="1.186"
+             style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+             xml:space="preserve"
+             id="NavIcon-right-title"
+             x="117.5"
+             y="-306.60834"><tspan
+               x="-50.848297"
+               y="-63.920841"
+               id="tspan39"
+               style="stroke-width:1.186"><tspan
+                 style="line-height:1.25;stroke-width:1.186"
+                 id="tspan38">NavIcon
 </tspan></tspan></text>
-   <g transform="matrix(0 1 -.993 0 98.78 8.69)">
-    <rect x="6.415" y="2.98" width="60.47" height="28.74" fill="#b0c4de" stroke="#171717" stroke-width=".55"/>
-    <text transform="matrix(.593 0 0 .593 178.2 -231.1)" fill="black" font-family="'Noto Sans'" font-size="11.94px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect5063-9);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.29192"><tspan style="line-height:1.25">ButtonX/MenuX
+          <text
+             id="HStack-left-label-9-3"
+             x="-50.799198"
+             y="-70.204552"
+             fill="#303030"
+             font-family="'Noto Sans', sans-serif"
+             font-size="3.35px"
+             font-weight="600"
+             transform="scale(-1)">Vtack</text>
+          <g
+             transform="matrix(0,1,-0.993,0,93.488333,8.69)"
+             id="ButtonX-MenuX-right"
+             data-role="ButtonX MenuX">
+            <rect
+               x="6.415"
+               y="2.98"
+               width="60.470001"
+               height="28.74"
+               fill="#b0c4de"
+               stroke="#171717"
+               stroke-width="0.55"
+               id="ButtonX-MenuX-right-surface" />
+            <text
+               transform="matrix(0.593,0,0,0.593,178.2,-231.1)"
+               fill="#000000"
+               font-family="'Noto Sans'"
+               font-size="11.94px"
+               stroke-width="2"
+               style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+               xml:space="preserve"
+               id="text41"><tspan
+                 x="-283.89258"
+                 y="409.29193"
+                 id="tspan41"><tspan
+                   style="line-height:1.25"
+                   id="tspan40">ButtonX/MenuX
 </tspan></tspan></text>
-    <g fill="#1e90ff" fill-opacity=".3403" stroke="#171717" stroke-dasharray="1.5931, 1.5931" stroke-opacity=".7" stroke-width=".55">
-     <rect x="10.42" y="19.91" width="9.065" height="9.293"/>
-     <rect x="23.03" y="20.77" width="19.82" height="7.568"/>
-     <rect x="53.34" y="19.91" width="9.065" height="9.293"/>
+            <g
+               fill="#1e90ff"
+               fill-opacity="0.3403"
+               stroke="#171717"
+               stroke-dasharray="1.5931, 1.5931"
+               stroke-opacity="0.7"
+               stroke-width="0.55"
+               id="ButtonX-MenuX-right-items">
+              <rect
+                 x="10.42"
+                 y="19.91"
+                 width="9.0649996"
+                 height="9.2930002"
+                 id="ICO-right-left-surface" />
+              <rect
+                 x="23.030001"
+                 y="20.77"
+                 width="19.82"
+                 height="7.5679998"
+                 id="Label-right-surface" />
+              <rect
+                 x="53.34"
+                 y="19.91"
+                 width="9.0649996"
+                 height="9.2930002"
+                 id="ICO-right-right-surface" />
+            </g>
+            <g
+               fill="#000000"
+               font-family="'Noto Sans'"
+               stroke-width="2"
+               id="ButtonX-MenuX-right-item-labels">
+              <g
+                 font-size="6.839px"
+                 font-weight="bold"
+                 id="g44">
+                <text
+                   transform="matrix(0.593,0,0,0.5468,179.6,-195.3)"
+                   style="font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+                   xml:space="preserve"
+                   id="ICO-right-left-label"><tspan
+                     x="-283.89258"
+                     y="404.65018"
+                     id="tspan42">ICO</tspan></text>
+                <text
+                   transform="matrix(0.593,0,0,0.5468,193,-195.3)"
+                   style="font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+                   xml:space="preserve"
+                   id="Label-right-label"><tspan
+                     x="-283.89258"
+                     y="404.65018"
+                     id="tspan43">Label</tspan></text>
+                <text
+                   transform="matrix(0.593,0,0,0.5468,222.5,-195.3)"
+                   style="font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+                   xml:space="preserve"
+                   id="ICO-right-right-label"><tspan
+                     x="-283.89258"
+                     y="404.65018"
+                     id="tspan44">ICO</tspan></text>
+              </g>
+              <text
+                 transform="matrix(0.593,0,0,0.593,178.2,-221.5)"
+                 font-size="8.358px"
+                 font-style="italic"
+                 style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+                 xml:space="preserve"
+                 id="text45"><tspan
+                   x="-283.89258"
+                   y="400.80878"
+                   id="tspan45">View: Exp</tspan></text>
+            </g>
+          </g>
+          <text
+             transform="scale(-1)"
+             fill="#000000"
+             font-family="'Noto Sans'"
+             font-size="4.9391px"
+             font-style="italic"
+             stroke-width="1.186"
+             style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+             xml:space="preserve"
+             id="NavIcon-right-state"
+             x="117.5"
+             y="-297.10834"><tspan
+               x="-50.848297"
+               y="-59.433689"
+               id="tspan46"
+               style="stroke-width:1.186">View: Expanded</tspan></text>
+        </g>
+        <text
+           id="HStack-right-label"
+           x="165.32088"
+           y="30.079168"
+           fill="#303030"
+           font-family="'Noto Sans', sans-serif"
+           font-size="3.35px"
+           font-weight="600">HStack-right</text>
+        <text
+           fill="#000000"
+           font-family="'Noto Sans'"
+           font-size="4.9391px"
+           font-style="italic"
+           stroke-width="1.186"
+           style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+           xml:space="preserve"
+           id="NavIcon-right-state-5"
+           x="320.1514"
+           y="-119.93177"><tspan
+             x="151.8031"
+             y="117.74287"
+             id="tspan46-4"
+             style="stroke-width:1.186">View: Expanded</tspan></text>
+      </g>
     </g>
-    <g fill="black" font-family="'Noto Sans'" stroke-width="2">
-     <g font-size="6.839px" font-weight="bold">
-      <text transform="matrix(.593 0 0 .5468 179.6 -195.3)" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect5063);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="404.65018">ICO</tspan></text>
-      <text transform="matrix(.593 0 0 .5468 193 -195.3)" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect5596);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="404.65018">Label</tspan></text>
-      <text transform="matrix(.593 0 0 .5468 222.5 -195.3)" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;shape-inside:url(#rect5602);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="404.65018">ICO</tspan></text>
-     </g>
-     <text transform="matrix(.593 0 0 .593 178.2 -221.5)" font-size="8.358px" font-style="italic" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect65);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="400.80879">View: Exp</tspan></text>
+    <g
+       id="VHStackFooter"
+       data-role="VHStackFooter"
+       data-layout="vertical"
+       data-axis="V"
+       style="display:inline">
+      <text
+         id="VHStackFooter-label"
+         x="15.4"
+         y="264"
+         fill="#171717"
+         font-family="'Noto Sans', sans-serif"
+         font-size="4.7px"
+         font-weight="600">VHStackFooter</text>
+      <g
+         transform="translate(4.329,252)"
+         id="FooterZone"
+         data-role="FooterZone"
+         data-layout="vertical"
+         aria-label="FooterZone — conteúdo de VHStackFooter">
+        <rect
+           x="6.5419998"
+           y="6.6719999"
+           width="188.2"
+           height="30.5"
+           fill="#2f4f4f"
+           fill-opacity="0.3"
+           stroke="#171717"
+           stroke-width="0.55"
+           id="FooterZone-surface" />
+        <text
+           transform="matrix(0.593,0,0,0.593,179.4,-224.4)"
+           fill="#000000"
+           font-family="'Noto Sans'"
+           font-size="11.9px"
+           stroke-width="2"
+           style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+           xml:space="preserve"
+           id="FooterZone-title"><tspan
+             x="-283.89258"
+             y="409.25378"
+             id="tspan47">FooterZone</tspan></text>
+        <text
+           transform="matrix(0.593,0,0,0.593,179.4,-218)"
+           fill="#000000"
+           font-family="'Noto Sans'"
+           font-size="8.329px"
+           stroke-width="2"
+           style="line-height:0;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre"
+           xml:space="preserve"
+           id="FooterZone-description"><tspan
+             x="-283.89258"
+             y="406.00595"
+             id="tspan49"><tspan
+               style="line-height:1.25"
+               id="tspan48">Stack AnyComponent</tspan></tspan></text>
+      </g>
     </g>
-   </g>
-   <text transform="matrix(-.593 0 0 -.593 -117.5 302.4)" fill="black" font-family="'Noto Sans'" font-size="8.329px" font-style="italic" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect61);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="400.80042">View: Expanded</tspan></text>
   </g>
- </g>
- <g transform="translate(4.329 252)">
-  <rect x="6.542" y="6.672" width="188.2" height="30.5" fill="#2f4f4f" fill-opacity=".3" stroke="#171717" stroke-width=".55"/>
-  <text transform="matrix(.593 0 0 .593 179.4 -224.4)" fill="black" font-family="'Noto Sans'" font-size="11.9px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect973-6-0-0);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="409.25379"><tspan style="line-height:1.25">FooterZone (VerticalStack)</tspan></tspan></text>
-  <text transform="matrix(.593 0 0 .593 179.4 -218)" fill="black" font-family="'Noto Sans'" font-size="8.329px" stroke-width="2" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:0;shape-inside:url(#rect70);white-space:pre" xml:space="preserve"><tspan x="-283.89258" y="406.00595"><tspan style="line-height:1.25">Stack AnyComponent</tspan></tspan></text>
- </g>
 </svg>
