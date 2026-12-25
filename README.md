@@ -1,6 +1,6 @@
-# AppmiteUI — layout global componível para dashboards
+# AppmiteUI — layout global componível para dashboards, sites e blogs
 
-AppmiteUI é uma biblioteca de estrutura de layout autoaninhável para dashboards e subaplicativos. O núcleo deve ser consumível sem framework ou bundler; integrações com Vite, React, Preact, Zag.js, Font Awesome e Web Awesome são adaptadores/providers opcionais.
+AppmiteUI é uma biblioteca de estrutura de layout autoaninhável para dashboards, subaplicativos, sites e blogs, com ênfase não limitante em WebApps. O núcleo deve ser consumível sem framework ou bundler; integrações com Vite, React, Preact, Zag.js, Font Awesome e Web Awesome são adaptadores/providers opcionais.
 
 O contrato normativo completo está em [RCF.md](RCF.md). O estado das evoluções incrementais está em [handoff.md](handoff.md). O diagnóstico e o roadmap de adequação estão em [docs/adequacao-rcf-agents.md](docs/adequacao-rcf-agents.md). Este README apresenta a arquitetura sem substituir essas fontes.
 
