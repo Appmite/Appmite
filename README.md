@@ -16,6 +16,8 @@ O contrato normativo completo está em [RCF.md](RCF.md). O estado das evoluçõe
 
 ## Composição e migração
 
+[Estudo navegável de composição](docs/prototipos/README.md) · [Nove referências examinadas](docs/referencias-visuais.md). O estudo está em revisão.
+
 Ver o [estudo com seis composições e ensaios do perfil legado](docs/estudo-composicao.md), o [plano hierárquico](TODO.ia.md) e a [matriz de migração](https://github.com/Appmite/RCF-transversal/blob/dev/IMPACTO.md). As possibilidades descritas são metas de projeto. O perfil existente ainda depende de Preact. A compatibilidade completa aguarda comprovação.
 
 A biblioteca mantém o layout, a navegação estrutural e a demo. [Componentes](https://github.com/Appmite/componentes/blob/dev/README.md) recebeu ButtonX e MenuX. Os antigos caminhos seguem congelados até validar a substituição do ciclo entre NavIcon e MenuX. As figuras mostram o uso desses controles para dimensionar a estrutura.
