@@ -60,3 +60,32 @@ A mutação está nos comandos delete sobre left e right. O ensaio confirmou a e
 [componentes](https://github.com/Appmite/componentes/blob/dev/README.md) conserva os quatro blobs. O ciclo real é MenuX → NavIcon → MenuX, com ambos usando ButtonX. A troca física dos imports sem contrato de painel independente quebraria a resolução atual. Manter esses caminhos somente para o consumidor legado. Aceitar corte após provas de consumo externo limpo, paridade CSS, tipos, temas, nomes acessíveis e custo agregado. Se falhar, continuar com a revisão de origem.
 
 A [revisão dos nove anexos](referencias-visuais.md) foi concluída pela página da issue. O GIF ausente continua excluído. As figuras são documentação de arquitetura. A homologação do produto exige testes de navegador e aprovação formal do protótipo.
+
+## Contraprova de ordem e independência das laterais
+
+Na mesma base e com as mesmas versões do ensaio anterior, usar uma entrada TSX virtual única reexportando PageZone, HeaderZone, ContentWrapper e FooterZone a partir de src/scripts/components/N/N.tsx, com o diretório do projeto para resolução. Assim cada tipo tem a mesma identidade no grafo. Enumerar o produto cartesiano de H, C, F com repetição para cada comprimento de zero a quatro. Para cada letra criar um VNode do tipo correspondente, propriedades vazias e a letra como texto filho. Em cada sequência repetir a chamada externa sem lateral, apenas esquerda, apenas direita e ambas. Cada lateral recebe um novo objeto com items vazio e className A ou B. Contar como aceitação somente retorno de tipo section. Registrar exceções separadamente dos avisos.
+
+| Resultado observado | Quantidade | Interpretação |
+|---|---:|---|
+| Sequências por perfil | 121 | 1 + 3 + 9 + 27 + 81. |
+| Aceitas | 16 | C, HC, CF e HCF em todos os quatro perfis. |
+| Falta de centro na posição esperada | 272 | Inclui entrada vazia e duplicação inicial de cabeçalho. |
+| Sobras ou ordem inválida | 196 | Inclui centros irmãos e rodapé repetido. |
+| Divergência da gramática externa | 0 de 484 | O limite de quatro filhos já inclui excedente para toda forma válida. |
+| Perda de className com lateral | 12 de 12 aceitas com lateral | A ordem independe das laterais, a reutilização do mesmo objeto não é segura. |
+
+A prova sustenta preservar a gramática externa. Não sustenta reutilizar a rotina de extração sem correção. O ensaio avalia só o primeiro nível. A segunda verificação é percorrer o [protótipo navegável](prototipos/README.md) da página 1 à 3 e repetir a partir de 17, 49 e 89. Conferir identidade da página, acesso ao menu e retorno à origem. Isso permite julgar hierarquia e alternativas de navegação sem atribuir ao TSX o comportamento simulado.
+
+## De onde vem cada restrição
+
+Para repetir a leitura, consultar o [acervo versionado e suas licenças](https://github.com/Appmite/RCF-transversal/blob/dev/ACERVO.md) e o [índice dos pacotes](https://github.com/Appmite/RCF-transversal/blob/dev/INVENTARIO.md). A maturidade considerada aqui depende da existência de contrato publicado, superfície observável, evidência de manutenção e custo de substituição. O número da versão sozinho não decide adoção.
+
+| Decisão em disputa | Evidência inspecionada | Conclusão para §16 |
+|---|---|---|
+| Um molde para toda página | [Riebeckite](https://riebeckite.dev/docs/framework/shell-ui) liga conteúdo editorial e shell. Documentação disponível, sem confirmação do pacote. [Snice](https://snice.dev/components) 7.11.0 tem 12 nomes de layout, inclusive layout-blog no adaptador React. | Templates são exemplos úteis. Omitir navegação e combinar regiões livres é mais geral que elevar essas doze opções a tipos do núcleo. |
+| Identidade visual junto da árvore | [Open Props](https://open-props.style/) 1.7.23 oferece propriedades. [Timeless](https://github.com/itsjavi/timeless) 0.2.0 distingue tema, CSS e elementos. [42 UI Kit](https://42kit.dev/docs) 0.33.2 inclui app-shell e data-list sob dist/components em distribuição React marcada UNLICENSED. | Resolver tema por escopo e manter subárvore ao alternar. Nenhuma dependência de kit. Verificar estabilidade e direitos antes de qualquer uso de terceiro. |
+| Região fixa ou transitória | Mantine 9.9.2 em AppShell.cjs associa offsets e contexto. [PatternFly](https://www.patternfly.org/components/page/) 6.7.0 em dist/esm/components/Page/Page.js coordena lateral e Drawer. [Ant Design](https://ant.design/components/layout/) 6.7.5 em es/layout/Sider.js usa breakpoint e collapsedWidth. Ver [#52853](https://github.com/ant-design/ant-design/issues/52853). | Não transferir o estado de uma instância React à página inteira. Limite de espaço e preferência de expansão são entradas diferentes. Ao crescer, restaurar a preferência sem deslocar o foco. |
+| Gaveta dentro de outra aplicação | Vaadin 25.4.1 em src/vaadin-app-layout-mixin.js delimita captura e liberação de foco no painel sobreposto. [Ionic](https://ionicframework.com/docs/api/menu) 9.1.2 em dist/collection/components/menu/menu.js coordena sobreposição e Escape. Ver [rotação e teclado](https://github.com/ionic-team/ionic-framework/issues/29089). | Só a superfície modal ativa restringe foco. Rotacionar enquanto o teclado ocupa a janela, fechar primeiro a filha e depois a mãe. Uma lateral estática não prende foco. |
+| Grade editável ou árvore de página | GridStack 14.1.1 em dist/gridstack.d.ts expõe addGrid e addWidget. Dockview Core 8.11.1 em dockviewComponent.d.ts distingue painel e grupo flutuante. [Lumino](https://github.com/jupyterlab/lumino) 2.11.0 em src/dockpanel.ts usa DockLayout e addWidget. | Assinaturas comprovam pontos de integração, não a ergonomia. Hospedar a extensão em região própria com saída por teclado e ordem lógica preservada ao remover painéis. |
+
+Os [oito sistemas de UI e dez ambientes](https://github.com/Appmite/RCF-transversal/blob/dev/PESQUISA.md) tratam interação, linguagem visual e hidratação. Nenhum substitui a gramática estrutural. Os relatos de usuários indicam cenários de teste, sem atribuir a falha às versões consultadas. A escolha de integração específica fica condicionada ao consumo independente e à comparação com o perfil nativo.
