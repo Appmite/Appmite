@@ -1,7 +1,7 @@
 schema=continue.ia/v1
-repositorio=jcemUI
+repositorio=Appmite
 machine_id=codex-windows
-data_ref=20260719.000000
+data_ref=20261226.000000
 fonte=AGENTS.md + RCF.md futuro + README.md + assets/ui.svg + cabecalhos TS/TSX + anexo da solicitacao
 cenario_WEB-BROWSER=true|evidencia=biblioteca frontend consumida por navegador
 cenario_WEB-STATIC=true|evidencia=demo e pagina publica estatica requeridas; CNAME e Vite existentes
@@ -381,4 +381,19 @@ FT-040|nome=Aceite global e convergencia Git|escopo=Tecnico|objetivo=Comprovar i
   1/2 Concluir/comprimir FTs e validar arvore/branches [pendente]
   2/2 Convergir dev para main/master conforme AGENTS.md [pendente]
 
-proximo=Aguardar solicitacao humana explicita; quando recebida, iniciar FT-008 e nao antecipar FT funcional dependente.
+FT-041|nome=Segregacao e migracao coordenada do AppmiteUI|escopo=Tecnico|objetivo=Distribuir normas, responsabilidades e acervo sem mudar o comportamento do produto.|prioridade=critica|status=em_andamento|dependencia=FT-008|inicio=20261226.000000
+1/3 Inventario e preservacao [concluido]
+  1/2 Conciliar 15 issues, 37 FTs e TODO hierarquico sem renumerar [concluido]
+  2/2 Integrar main e dev preservando as duas historias [concluido]
+2/3 Contratos e acervo [em andamento]
+  1/3 Distribuir contratos entre o global e os seis titulares [em andamento]
+  2/3 Migrar quatro blobs e preservar consumo legado [concluido]
+  3/3 Registrar estudos e conferir a rastreabilidade [em andamento]
+3/3 Corte condicionado [pendente]
+  1/2 Comprovar autonomia de componentes e equivalencia antes de retirar a origem [pendente]
+  2/2 Homologar o conjunto e convergir com FT-040 [pendente]
+decisao=Escopo humano de 20261226 permite normatizar, pesquisar, segregar, migrar e publicar em Git. Implementacao funcional excluida. Nenhum aceite de issue ou prototipo inferido.
+verificacao=Appmite 7474be8 preserva main 833d3ed e dev 9707089. RCF-transversal 0e732be, componentes 50450b8, site 6c0a6d6, docs_site 2ad16b9, cdn caa9313 e boothtml e1c9c3b.
+correlacao_upstream=github:Axiotrel/governance#2|status=encerrada em 20260726, confirmacao local pendente|ft=FT-009
+verificacao=agent:verify ainda bloqueado no cabecalho de archive.js antes da cisao normativa. FT-009 permanece em andamento. Nenhum patch no runtime gerenciado.
+proximo=Verificar vinculos e equivalencia documental. Sem implementacao, preservar os imports legados e manter pendente o corte funcional.

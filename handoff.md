@@ -984,3 +984,44 @@ Objetivo: Comprovar integralmente o RCF e convergir dev para a branch primaria s
 </tr>
 </tbody>
 </table>
+
+## FT-041 - Segregacao e migracao coordenada do AppmiteUI
+
+Objetivo: Distribuir normas, responsabilidades e acervo sem mudar o comportamento do produto.
+
+<table>
+<thead><tr><th>Etapa</th><th>Tarefa</th><th>Status</th></tr></thead>
+<tbody>
+<tr>
+<td rowspan="2">Inventario e preservacao</td>
+<td>Conciliar 15 issues, 37 FTs e TODO hierarquico sem renumerar</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
+</tr>
+<tr>
+<td>Integrar main e dev preservando as duas historias</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
+</tr>
+<tr>
+<td rowspan="3">Contratos e acervo</td>
+<td>Distribuir contratos entre o global e os seis titulares</td>
+<td><span style="color:#ca8a04">&#9679;</span> em andamento</td>
+</tr>
+<tr>
+<td>Migrar quatro blobs e preservar consumo legado</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
+</tr>
+<tr>
+<td>Registrar estudos e conferir a rastreabilidade</td>
+<td><span style="color:#ca8a04">&#9679;</span> em andamento</td>
+</tr>
+<tr>
+<td rowspan="2">Corte condicionado</td>
+<td>Comprovar autonomia de componentes e equivalencia antes de retirar a origem</td>
+<td><span style="color:#64748b">&#9679;</span> pendente</td>
+</tr>
+<tr>
+<td>Homologar o conjunto e convergir com FT-040</td>
+<td><span style="color:#64748b">&#9679;</span> pendente</td>
+</tr>
+</tbody>
+</table>
