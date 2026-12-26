@@ -1,6 +1,6 @@
-# jcemUI — layout global componível para dashboards
+# AppmiteUI — layout global componível para dashboards, sites e blogs
 
-jcemUI é uma biblioteca de estrutura de layout autoaninhável para dashboards e subaplicativos. O núcleo deve ser consumível sem framework ou bundler; integrações com Vite, React, Preact, Zag.js, Font Awesome e Web Awesome são adaptadores/providers opcionais.
+AppmiteUI é uma biblioteca de estrutura de layout autoaninhável para dashboards, subaplicativos, sites e blogs, com ênfase não limitante em WebApps. O núcleo deve ser consumível sem framework ou bundler; integrações com Vite, React, Preact, Zag.js, Font Awesome e Web Awesome são adaptadores/providers opcionais.
 
 O contrato normativo completo está em [RCF.md](RCF.md). O estado das evoluções incrementais está em [handoff.md](handoff.md). O diagnóstico e o roadmap de adequação estão em [docs/adequacao-rcf-agents.md](docs/adequacao-rcf-agents.md). Este README apresenta a arquitetura sem substituir essas fontes.
 
@@ -8,19 +8,25 @@ O contrato normativo completo está em [RCF.md](RCF.md). O estado das evoluçõe
 
 <img src="assets/ui.svg" alt="Diagrama Layout" style="max-height:30vh;">
 
+#### Notas Explicativas do Diagrama de Interface:
+
+- **Abreviações Taxonômicas:** Os identificadores triliterais no diagrama são abreviações semânticas estritas de nomenclatura (ex: `Btx` = _ButtonX_; `MnX` = _MenuX_).
+- **Polimorfismo de Estado do NavIcon:** O componente à direita pertence à mesma classe/tipo conceitual do `NavIcon`, mas é demonstrado em um estado de exibição distinto para ilustrar o comportamento dinâmico do elemento; ele renderiza de forma aberta (expandida) e sobreposta ao `ContentWrapper` — sem paridade de largura com o elemento simétrico à esquerda —, revelando o fundo por transparência conforme o estado literal `'Coll.'` (colapsado) ou `'exp'` (expandido) injetado na propriedade `View`.
+- **Filiação Hierárquica:** Os recuos e distâncias de borda exibidos entre componentes pais e filhos servem unicamente como âncoras visuais de filiação estrutural no esquema, não definindo regras mandatórias de _margin_ ou _padding_ de estilização.
+
 ## Compatibilidade e independência tecnológica
 
 O núcleo utiliza contratos Web padrão e permanece framework-agnostic. Integrações nativas ampliam a experiência sem se tornarem dependências arquiteturais; novos adaptadores e providers podem ser adicionados sem alterar o core. A matriz normativa e seus critérios verificáveis estão no [RCF, §3](RCF.md#3-independência-compatibilidade-e-adaptadores) e no [RCF, §12](RCF.md#12-validação-e-critérios-de-aceite).
 
-| Cenário | Modos suportados |
-| --- | --- |
-| Vanilla | JavaScript, TypeScript e Sass, sem framework |
-| Vite | sem framework, com React ou com Preact |
-| Frameworks | React ou Preact, ambos opcionais |
-| DaisyUI | com ou sem |
-| Font Awesome | com ou sem; fallback por emoji, conteúdo acessível ou implementação manual |
-| WebAwesome / Web Awesome | com ou sem; provider/adaptador opcional |
-| ZagJS / Zag.js | com ou sem; adaptador de estado opcional |
+| Cenário                  | Modos suportados                                                           |
+| ------------------------ | -------------------------------------------------------------------------- |
+| Vanilla                  | JavaScript, TypeScript e Sass, sem framework                               |
+| Vite                     | sem framework, com React ou com Preact                                     |
+| Frameworks               | React ou Preact, ambos opcionais                                           |
+| DaisyUI                  | com ou sem                                                                 |
+| Font Awesome             | com ou sem; fallback por emoji, conteúdo acessível ou implementação manual |
+| WebAwesome / Web Awesome | com ou sem; provider/adaptador opcional                                    |
+| ZagJS / Zag.js           | com ou sem; adaptador de estado opcional                                   |
 
 Nenhuma integração da tabela é obrigatória. Compatibilidade declarada não pode regredir, e a ausência de cada opcional deve ser validada sem dependência transitiva acidental.
 
@@ -59,58 +65,156 @@ As demonstrações e fixtures independentes da matriz serão materializadas incr
 ### Hierarquia geral
 
 ```
-[PageZone]
-├── (HeaderZone)  // Pelo menos um destes ↓ deve existir (AnyComponent* ou HeaderBar*)
-│     ├── (AnyComponent*) // stack
-│     └── (HeaderBar*)  //^2
-│           ├── [LeftZone] //^3
-│           │     ├── (breadcrumbs*) //^2
-│           │     ├── (AnyComponents*) //^2
-│           │     └── (ButtonX+/MenuX+)  //^1
-│           ├── [MiddleZone] //^3
-│           │     ├── (breadcrumbs*) //^2
-│           │     ├── (AnyComponents*) //^2
-│           │     └── (ButtonX+/MenuX+)  //^1
-│           └── [RightZone] //^3
-│                 ├── (breadcrumbs*) //^2
-│                 ├── (AnyComponents*) //^2
-│                 └── (ButtonX+/MenuX+)  //^1
-├── EnclosureContent
-│   ├── (NavIcon)  // left
-│   │     └── [ButtonX+]
-│   ├── ContentWrapper   [obrigatório]
-│   │    └── (PageZone) ^ [AnyComponent+]  // XOR
-│   └── (NavIcon) // right
-│         └── [ButtonX+]
-└── (FooterZone)
-      └── [AnyComponent+]  //#2
+[PageZone] // Global Enclosure / V
+│
+├── [VHStackHeader] // Vertical Stack / V
+│   │                 Origin: header
+│   │
+│   └── [HeaderZone] // Vertical Stack / V
+│       │
+│       └── [HeaderBar] // Horizontal Stack / H
+│           │
+│           ├── [LeftZone] // Slot
+│           │   │
+│           │   └── (ButtonX / MenuX)
+│           │       └── (ICO)
+│           │
+│           ├── [MiddleZone] // Slot
+│           │
+│           └── [RightZone] // Slot
+│
+├── [EnclosureContent] // Horizontal Enclosure / H
+│   │
+│   ├── [HStack-left] // Vertical Stack / V
+│   │   │                Origin: nav
+│   │   │                Position: Flow
+│   │   │
+│   │   └── (NavIcon-left) // Vertical / Collapsed
+│   │       │
+│   │       └── [ButtonX-MenuX-left]
+│   │           │
+│   │           ├── (ButtonX)
+│   │           ├── (MenuX)
+│   │           └── (ICO)
+│   │
+│   ├── [ContentWrapper] // Vertical Stack / V
+│   │   │                  Mandatory
+│   │   │                  Origin: section
+│   │   │
+│   │   ├── (PageZone-reference)^ // Overlay reference
+│   │   │
+│   │   └── [ContentWrapper-components] // AnyComponent+ / V
+│   │       │
+│   │       ├── (ContentHeader) // AnyComponent
+│   │       │                    Origin: header
+│   │       │
+│   │       ├── (ContentArticle) // AnyComponent
+│   │       │                     Origin: article
+│   │       │
+│   │       └── (ContentFooter) // AnyComponent
+│   │                            Origin: footer
+│   │
+│   └── [HStack-right] // Overlay Stack / V
+│       │                Origin: aside
+│       │                Position: Absolute
+│       │                Anchor: ContentWrapper
+│       │                Flow participation: NONE
+│       │                Size effect: NONE
+│       │
+│       └── (NavIcon-right) // Vertical / Expanded
+│           │
+│           └── [ButtonX-MenuX-right]
+│               │
+│               └── [ButtonX-MenuX-right-items] // Horizontal / H
+│                   │
+│                   ├── (ICO-right-left)
+│                   │
+│                   ├── (Label-right)
+│                   │
+│                   └── (ICO-right-right)
+│
+└── [VHStackFooter] // Vertical Stack / V
+    │                 Origin: footer
+    │
+    └── [FooterZone] // Vertical Stack / V
 ```
 
 ### Em designer ASCII:
 
 ```
-+----------------------------------+
-| [PageZone]                       |
-| ╔══════════════════════════════╗ |
-| ║ [HeaderZone]                 ║ |
-| ║ • [AnyComponent*] (V)        ║ |
-| ║ • [HeaderBar*]:              ║ |
-| ║   > [LftZ][MidZ][RgtZ]       ║ |
-| ║   >> [ButonX*]/[MenuX*]...   ║ |
-| ╚══════════════════════════════╝ |
-| ╔══════════════════════════════╗ |
-| ║ [EnclosureContent]           ║ |
-| ║┌─────┐ +────────────+ ┌─────┐║ |
-| ║│[NAV]│ |[ContentWr] │ │[NAV]│║ |
-| ║│ •BX │ | •(PageZ)^  │ │ •BX │║ |
-| ║│ •BX │ | •[AnyComp+]│ │ •BX │║ |
-| ║└─────┘ +────────────+ └─────┘║ |
-| ╚══════════════════════════════╝ |
-| ╔══════════════════════════════╗ |
-| ║ [FooterZone]                 ║ |
-| ║ • [AnyComponent+] (V)        ║ |
-| ╚══════════════════════════════╝ |
-+----------------------------------+
++==========================================================================+
+| [PageZone]  (Global Enclosure / Vertical Layout)                         |
+|                                                                          |
+|  +====================================================================+  |
+|  | [VHStackHeader] (V)                                                |  |
+|  |                                                                    |  |
+|  |  +----------------------------------------------------------------+|  |
+|  |  | [HeaderZone] (V)                                               ||  |
+|  |  |                                                                ||  |
+|  |  |  +----------------------------------------------------------+  ||  |
+|  |  |  | [HeaderBar] (H)                                          |  ||  |
+|  |  |  |                                                          |  ||  |
+|  |  |  | +----------------+ +----------------+ +----------------+ |  ||  |
+|  |  |  | | [LeftZone]     | | [MiddleZone]   | | [RightZone]    | |  ||  |
+|  |  |  | |                | |                | |                | |  ||  |
+|  |  |  | | [ButtonX/      | |                | |                | |  ||  |
+|  |  |  | |  MenuX]        | |                | |                | |  ||  |
+|  |  |  | |    └── [ICO]   | |                | |                | |  ||  |
+|  |  |  | +----------------+ +----------------+ +----------------+ |  ||  |
+|  |  |  +----------------------------------------------------------+  ||  |
+|  |  +----------------------------------------------------------------+|  |
+|  +====================================================================+  |
+|                                                                          |
+|  +====================================================================+  |
+|  | [EnclosureContent] (H)                                             |  |
+|  |                                                                    |  |
+|  |  +-------------+  +---------------------------------------------+  |  |
+|  |  | HStack-left |  | [ContentWrapper] (V)                        |  |  |
+|  |  | (V / Flow)  |  |                                             |  |  |
+|  |  |             |  |  [PageZone-reference]^                      |  |  |
+|  |  | NavIcon     |  |                                             |  |  |
+|  |  | Collapsed   |  |  +--------------------------------------+   |  |  |
+|  |  |             |  |  | [ContentHeader]                      |   |  |  |
+|  |  | +---------+ |  |  | AnyComponent                         |   |  |  |
+|  |  | |ButtonX/ | |  |  +--------------------------------------+   |  |  |
+|  |  | |MenuX    | |  |                                             |  |  |
+|  |  | |  └[ICO] | |  |  +--------------------------------------+   |  |  |
+|  |  | +---------+ |  |  | [ContentArticle]                     |   |  |  |
+|  |  |             |  |  | AnyComponent                         |   |  |  |
+|  |  |             |  |  +--------------------------------------+   |  |  |
+|  |  |             |  |                                             |  |  |
+|  |  |             |  |  +--------------------------------------+   |  |  |
+|  |  |             |  |  | [ContentFooter]                      |   |  |  |
+|  |  |             |  |  | AnyComponent                         |   |  |  |
+|  |  |             |  |  +--------------------------------------+   |  |  |
+|  |  |             |  |                     +---------------------+ |  |  |
+|  |  |             |  |                     | [HStack-right]      | |  |  |
+|  |  |             |  |                     | ABSOLUTE OVERLAY    | |  |  |
+|  |  |             |  |                     |                     | |  |  |
+|  |  |             |  |                     | NavIcon (Expanded)  | |  |  |
+|  |  |             |  |                     |                     | |  |  |
+|  |  |             |  |                     | +-----------------+ | |  |  |
+|  |  |             |  |                     | | ButtonX/MenuX   | | |  |  |
+|  |  |             |  |                     | |                 | | |  |  |
+|  |  |             |  |                     | | [ICO] [Label]   | | |  |  |
+|  |  |             |  |                     | |              [ICO]| |  |  |
+|  |  |             |  |                     | +-----------------+ | |  |  |
+|  |  |             |  |                     +---------------------+ |  |  |
+|  |  +-------------+  +---------------------------------------------+  |  |
+|  |                                                                    |  |
+|  |  HStack-right sobrepõe parcialmente o ContentWrapper.              |  |
+|  |  Não participa do fluxo nem modifica suas dimensões.               |  |
+|  +====================================================================+  |
+|                                                                          |
+|  +====================================================================+  |
+|  | [VHStackFooter] (V)                                                |  |
+|  |                                                                    |  |
+|  |  +----------------------------------------------------------------+|  |
+|  |  | [FooterZone] (V)                                               ||  |
+|  |  +----------------------------------------------------------------+|  |
+|  +====================================================================+  |
+|                                                                          |
++==========================================================================+
 ```
 
 ### Legenda:
@@ -241,7 +345,7 @@ graph LR
 - TypeScript
 - @fortawesome/react-fontawesome
 
-Esse perfil não define dependências obrigatórias do produto. A evolução normativa está dividida em FT-002 (núcleo/adaptadores), FT-003 (build/distribuição seletivos) e FT-004 (demo/Pages).
+Esse perfil não define dependências obrigatórias do produto, pelo contrário, ele DEVE se manter independente e soberano. A evolução normativa está dividida em FT-002 (núcleo/adaptadores), FT-003 (build/distribuição seletivos) e FT-004 (demo/Pages).
 
 ### Comandos canônicos
 
@@ -257,7 +361,7 @@ JeanCarloEM.
 
 ## Repositório
 
-<https://github.com/JeanCarloEM/jcemUI>
+<https://github.com/JeanCarloEM/AppmiteUI>
 
 ## Licença
 
