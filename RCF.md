@@ -258,7 +258,7 @@ Artefato Pages DEVE ser estático, autônomo, responsivo, sem `src/`, testes, so
 
 ### 7.3 Tema da demo
 
-Demo e página pública DEVEM oferecer alternância claro/escuro com ícone sol/lua ou equivalente, contraste e acessibilidade. Os dois temas, cada um em claro e escuro, DEVEM cobrir todos os casos, e screenshot isolado não substitui validação funcional.
+Demo e página pública DEVEM oferecer alternância claro/escuro com ícone sol/lua ou equivalente, contraste e acessibilidade. Os dois temas, cada um em claro e escuro, DEVEM cobrir todos os casos. Uma captura isolada não substitui a validação funcional.
 
 ## 8. API operacional, scripts e publicação
 
@@ -322,7 +322,7 @@ Cada alteração DEVE executar validação proporcional e registrar evidência n
 3. **unidade**: composição, props, aliases, classes, hooks e erros;
 4. **matriz de consumo**: Vanilla JavaScript/TypeScript/Sass sem framework; Vite sem framework, com React e com Preact; React e Preact sem Vite quando tecnicamente aplicável; com e sem DaisyUI, Font Awesome, WebAwesome e ZagJS; ausência explícita de cada opcional e fallback sem provider de ícones;
 5. **build**: target limpo, tree-shaking, conteúdo/bytes, licenças, headers e reprodutibilidade;
-6. **visual**: `assets/ui.svg`, claro/escuro, 320/480/768/1024 px, foco, teclado, toque, overflow e nested PageZone;
+6. **visual**: `assets/ui.svg`, [variantes](docs/variantes.svg), dois temas em claro e escuro, 320/480/768/1024 px, foco, teclado, toque, overflow e PageZone aninhada em contêiner estreito;
 7. **pacote**: `npm pack --dry-run`, instalação em consumidor limpo e submódulo Git;
 8. **Pages**: HTML/asset real renderizado no servidor local e, após publicação autorizada, URL remota;
 9. **não regressão**: exports, seletores, estados, adapters e contratos já declarados.

@@ -14,6 +14,12 @@ O contrato normativo completo está em [RCF.md](RCF.md). O estado das evoluçõe
 - **Polimorfismo de Estado do NavIcon:** O componente à direita pertence à mesma classe/tipo conceitual do `NavIcon`, mas é demonstrado em um estado de exibição distinto para ilustrar o comportamento dinâmico do elemento; ele renderiza de forma aberta (expandida) e sobreposta ao `ContentWrapper` — sem paridade de largura com o elemento simétrico à esquerda —, revelando o fundo por transparência conforme o estado literal `'Coll.'` (colapsado) ou `'exp'` (expandido) injetado na propriedade `View`.
 - **Filiação Hierárquica:** Os recuos e distâncias de borda exibidos entre componentes pais e filhos servem unicamente como âncoras visuais de filiação estrutural no esquema, não definindo regras mandatórias de _margin_ ou _padding_ de estilização.
 
+## Composição e migração
+
+Ver o [estudo com seis composições e ensaios do perfil legado](docs/estudo-composicao.md), o [plano hierárquico](TODO.ia.md) e a [matriz de migração](https://github.com/Appmite/RCF-transversal/blob/dev/IMPACTO.md). As possibilidades descritas são metas de projeto. O perfil existente ainda depende de Preact. A compatibilidade completa aguarda comprovação.
+
+A biblioteca mantém o layout, a navegação estrutural e a demo. [Componentes](https://github.com/Appmite/componentes/blob/dev/README.md) recebeu ButtonX e MenuX. Os antigos caminhos seguem congelados até validar a substituição do ciclo entre NavIcon e MenuX. As figuras mostram o uso desses controles para dimensionar a estrutura.
+
 ## Compatibilidade e independência tecnológica
 
 O núcleo utiliza contratos Web padrão e permanece framework-agnostic. Integrações nativas ampliam a experiência sem se tornarem dependências arquiteturais; novos adaptadores e providers podem ser adicionados sem alterar o core. A matriz normativa e seus critérios verificáveis estão no [RCF, §3](RCF.md#3-independência-compatibilidade-e-adaptadores) e no [RCF, §12](RCF.md#12-validação-e-critérios-de-aceite).
@@ -50,15 +56,15 @@ As demonstrações e fixtures independentes da matriz serão materializadas incr
 
 ## 🔷 Arquitetura Geral
 
-### Componentes
+### Regiões e referências externas
 
-- ButtonX
+- ButtonX (referência externa)
 - ContentWrapper
 - EnclosureContent
 - FooterZone
 - HeaderBar
 - HeaderZone
-- MenuX
+- MenuX (referência externa)
 - NavIcon
 - PageZone
 
@@ -361,7 +367,7 @@ JeanCarloEM.
 
 ## Repositório
 
-<https://github.com/JeanCarloEM/AppmiteUI>
+<https://github.com/Appmite/Appmite>
 
 ## Licença
 

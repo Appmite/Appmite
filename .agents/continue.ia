@@ -138,7 +138,7 @@ verificacao=agent:rcf retornou RCF_OK; agent:verify manteve exclusivamente o blo
 decisao=Nucleo gerenciado sob .agents/core, .agents/meta e .agents/scenarios permaneceu inalterado; mudanca reutilizavel segue a via upstream.
 proximo=Iniciar FT-009 para corrigir a validacao gerenciada pela via formal upstream/update, sem patch local do core.
 
-FT-009|nome=Desbloqueio upstream da validacao gerenciada|escopo=Tecnico|objetivo=Resolver a falha de cabecalho do archive.js pela via formal de update/contribuicao upstream, sem patch local do core.|prioridade=critica|status=em andamento|dependencia=FT-008|inicio=20260719.000000
+FT-009|nome=Desbloqueio upstream da validacao gerenciada|escopo=Tecnico|objetivo=Resolver a falha de cabecalho do archive.js pela via formal de update/contribuicao upstream, sem patch local do core.|prioridade=critica|status=em_andamento|dependencia=FT-008|inicio=20260719.000000
 1/2 Causa e proposta [em andamento]
   1/2 Reproduzir contrato metadata versus cabecalho gerenciado [concluido]
   2/2 Preparar/aplicar correcao upstream rastreavel [em andamento]
@@ -385,10 +385,10 @@ FT-041|nome=Segregacao e migracao coordenada do AppmiteUI|escopo=Tecnico|objetiv
 1/3 Inventario e preservacao [concluido]
   1/2 Conciliar 15 issues, 37 FTs e TODO hierarquico sem renumerar [concluido]
   2/2 Integrar main e dev preservando as duas historias [concluido]
-2/3 Contratos e acervo [em andamento]
-  1/3 Distribuir contratos entre o global e os seis titulares [em andamento]
+2/3 Contratos e acervo [concluido]
+  1/3 Distribuir contratos entre o global e os seis titulares [concluido]
   2/3 Migrar quatro blobs e preservar consumo legado [concluido]
-  3/3 Registrar estudos e conferir a rastreabilidade [em andamento]
+  3/3 Registrar estudos e conferir a rastreabilidade [concluido]
 3/3 Corte condicionado [pendente]
   1/2 Comprovar autonomia de componentes e equivalencia antes de retirar a origem [pendente]
   2/2 Homologar o conjunto e convergir com FT-040 [pendente]
@@ -396,4 +396,6 @@ decisao=Escopo humano de 20261226 permite normatizar, pesquisar, segregar, migra
 verificacao=Appmite 7474be8 preserva main 833d3ed e dev 9707089. RCF-transversal 0e732be, componentes 50450b8, site 6c0a6d6, docs_site 2ad16b9, cdn caa9313 e boothtml e1c9c3b.
 correlacao_upstream=github:Axiotrel/governance#2|status=encerrada em 20260726, confirmacao local pendente|ft=FT-009
 verificacao=agent:verify ainda bloqueado no cabecalho de archive.js antes da cisao normativa. FT-009 permanece em andamento. Nenhum patch no runtime gerenciado.
-proximo=Verificar vinculos e equivalencia documental. Sem implementacao, preservar os imports legados e manter pendente o corte funcional.
+verificacao=RCF_OK. Anexo global preserva integralmente a origem desde o antigo paragrafo 15. TODO.ia.md preservado. Estudo de composicao em docs/estudo-composicao.md e SVG com seis casos. Verificacao de links e 37 FTs herdadas.
+verificacao=Estudo de componentes df43861 comprova CSS minificado de MenuX identico. ButtonX.scss falha no mesmo import na origem e destino. PageZone altera left.className e a chamada externa admite conteudo misto. Estudo boothtml registra resolucao prematura e contingencia com erro.
+proximo=Manter corte funcional pendente. Revalidar FT-009 no consumidor e registrar autonomia, equivalencia e aprovacao antes de alterar os caminhos legados. FT-040 exige o corte de FT-041 antes do aceite global.

@@ -1004,7 +1004,7 @@ Objetivo: Distribuir normas, responsabilidades e acervo sem mudar o comportament
 <tr>
 <td rowspan="3">Contratos e acervo</td>
 <td>Distribuir contratos entre o global e os seis titulares</td>
-<td><span style="color:#ca8a04">&#9679;</span> em andamento</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Migrar quatro blobs e preservar consumo legado</td>
@@ -1012,7 +1012,7 @@ Objetivo: Distribuir normas, responsabilidades e acervo sem mudar o comportament
 </tr>
 <tr>
 <td>Registrar estudos e conferir a rastreabilidade</td>
-<td><span style="color:#ca8a04">&#9679;</span> em andamento</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td rowspan="2">Corte condicionado</td>

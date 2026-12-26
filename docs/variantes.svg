@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 754" width="1120" height="754" role="img" aria-labelledby="title desc">
+<title id="title">Seis composições com PageZone</title>
+<desc id="desc">Painel com duas laterais, subaplicativo, página institucional, artigo, manual e espaço de trabalho. Cada quadro mostra regiões opcionais e o conteúdo central obrigatório.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#172943;font-size:15px} .title{font-weight:700;font-size:30px} .cap{font-weight:650;font-size:20px} .detail{font-size:15px;fill:#455870} .h{fill:#263f68} .c{fill:#dceafe} .f{fill:#ffdcaf} .sub{fill:#ded4ff} .n{fill:#96e3cd} .white{fill:white} .label{font-size:14px;font-weight:600;text-anchor:middle}</style>
+<rect width="1120" height="754" fill="#f3f6fa" rx="18"/>
+<text x="32" y="49" class="title">PageZone · seis composições</text>
+<text x="1088" y="48" text-anchor="end" class="detail">AppmiteUI  /  Estrutura de layout</text>
+<rect x="32" y="76" rx="4" width="16" height="16" class="h"/><text x="58" y="90">Cabeçalho</text>
+<rect x="207" y="76" rx="4" width="16" height="16" class="n"/><text x="233" y="90">Navegação</text>
+<rect x="382" y="76" rx="4" width="16" height="16" class="c"/><text x="408" y="90">Conteúdo</text>
+<rect x="557" y="76" rx="4" width="16" height="16" class="f"/><text x="583" y="90">Rodapé</text>
+<rect x="732" y="76" rx="4" width="16" height="16" class="sub"/><text x="758" y="90">Composição interna</text>
+<g transform="translate(28,117)">
+<rect width="344" height="278" rx="13" fill="#fff" stroke="#d1dbe9"/>
+<text x="16" y="32" class="cap">Painel administrativo</text><text x="16" y="56" class="detail">Duas laterais · rodapé opcional</text>
+<g transform="translate(16,78)">
+<rect x="0" y="0" width="312" height="34" rx="5" class="h"/><text x="156" y="22" class="label white">Barra de ações</text>
+<rect x="0" y="40" width="70" height="142" rx="5" class="n"/><text x="35" y="116" class="label">Menu</text>
+<rect x="76" y="40" width="188" height="63" rx="5" class="c"/><text x="170" y="76.5" class="label">Indicadores</text>
+<rect x="76" y="109" width="188" height="73" rx="5" class="c"/><text x="170" y="150.5" class="label">Resultados</text>
+<rect x="270" y="40" width="42" height="142" rx="5" class="n"/><text x="291" y="116" class="label">A</text>
+</g></g>
+<g transform="translate(388,117)">
+<rect width="344" height="278" rx="13" fill="#fff" stroke="#d1dbe9"/>
+<text x="16" y="32" class="cap">Subaplicativo</text><text x="16" y="56" class="detail">A filha tem escopo próprio</text>
+<g transform="translate(16,78)">
+<rect x="0" y="0" width="312" height="34" rx="5" class="h"/><text x="156" y="22" class="label white">Aplicação pai</text>
+<rect x="0" y="40" width="64" height="142" rx="5" class="n"/><text x="32" y="116" class="label">Menu</text>
+<rect x="70" y="40" width="242" height="142" rx="5" class="sub"/>
+<rect x="78" y="48" width="226" height="32" rx="5" class="h"/><text x="191" y="69" class="label white">Barra da filha</text>
+<rect x="78" y="86" width="226" height="88" rx="5" class="c"/><text x="191" y="135" class="label">Área de trabalho</text>
+</g></g>
+<g transform="translate(748,117)">
+<rect width="344" height="278" rx="13" fill="#fff" stroke="#d1dbe9"/>
+<text x="16" y="32" class="cap">Site institucional</text><text x="16" y="56" class="detail">Fluxo sem navegação lateral</text>
+<g transform="translate(16,78)">
+<rect x="0" y="0" width="312" height="34" rx="5" class="h"/><text x="156" y="22" class="label white">Marca e links</text>
+<rect x="0" y="40" width="312" height="65" rx="5" class="c"/><text x="156" y="77.5" class="label">Destaque</text>
+<rect x="0" y="111" width="153" height="37" rx="5" class="c"/><text x="76.5" y="134.5" class="label">Serviços</text>
+<rect x="159" y="111" width="153" height="37" rx="5" class="c"/><text x="235.5" y="134.5" class="label">Contato</text>
+<rect x="0" y="154" width="312" height="28" rx="5" class="f"/><text x="156" y="173" class="label">Rodapé</text>
+</g></g>
+<g transform="translate(28,412)">
+<rect width="344" height="278" rx="13" fill="#fff" stroke="#d1dbe9"/>
+<text x="16" y="32" class="cap">Artigo ou blog</text><text x="16" y="56" class="detail">Leitura central · sem barras fixas</text>
+<g transform="translate(16,78)">
+<rect x="0" y="0" width="312" height="34" rx="5" class="h"/><text x="156" y="22" class="label white">Publicação</text>
+<rect x="42" y="40" width="228" height="108" rx="5" class="c"/><text x="156" y="99" class="label">Artigo</text>
+<rect x="42" y="154" width="228" height="28" rx="5" class="f"/><text x="156" y="173" class="label">Próxima leitura</text>
+</g></g>
+<g transform="translate(388,412)">
+<rect width="344" height="278" rx="13" fill="#fff" stroke="#d1dbe9"/>
+<text x="16" y="32" class="cap">Documentação</text><text x="16" y="56" class="detail">Índices recolhíveis por espaço</text>
+<g transform="translate(16,78)">
+<rect x="0" y="0" width="312" height="34" rx="5" class="h"/><text x="156" y="22" class="label white">Versão e busca</text>
+<rect x="0" y="40" width="74" height="142" rx="5" class="n"/><text x="37" y="116" class="label">Guias</text>
+<rect x="80" y="40" width="152" height="142" rx="5" class="c"/><text x="156" y="116" class="label">Referência</text>
+<rect x="238" y="40" width="74" height="142" rx="5" class="n"/><text x="275" y="116" class="label">Índice</text>
+</g></g>
+<g transform="translate(748,412)">
+<rect width="344" height="278" rx="13" fill="#fff" stroke="#d1dbe9"/>
+<text x="16" y="32" class="cap">Espaço de trabalho</text><text x="16" y="56" class="detail">Duas regiões no mesmo centro</text>
+<g transform="translate(16,78)">
+<rect x="0" y="0" width="312" height="182" rx="5" class="sub"/>
+<rect x="8" y="8" width="145" height="166" rx="5" class="c"/><text x="80.5" y="96" class="label">Editor</text>
+<rect x="159" y="8" width="145" height="80" rx="5" class="c"/><text x="231.5" y="53" class="label">Prévia</text>
+<rect x="159" y="94" width="145" height="80" rx="5" class="c"/><text x="231.5" y="139" class="label">Eventos</text>
+</g></g>
+<text x="32" y="727" class="detail">A = ações recolhidas. As áreas representam relações de composição. Cores e proporções são ilustrativas.</text>
+</svg>
