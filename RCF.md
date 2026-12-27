@@ -337,7 +337,11 @@ Build verde sem inspeção do artefato/renderização NÃO comprova aceite. Comp
 
 Toda mudança de requisito, API, arquitetura, target, provider, demo ou publicação DEVE sincronizar RCF, implementação, teste, configuração, README, `.agents/continue.ia` e `handoff.md` aplicáveis na mesma FT.
 
+Na fase de projeto sincronizar o contrato, as provas previstas, as dependências e o estado documental. A obrigação de atualizar os artefatos funcionais na mesma FT permanece aberta até sua execução autorizada. Não antecipar implementação para encerrar uma divergência documental nem marcar a FT funcional concluída porque a especificação avançou.
+
 ## 14. Evolução por Frentes de Trabalho
+
+Aplicar a [ordem de engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md) às fases técnicas do [plano de adequação](docs/adequacao-rcf-agents.md). As frentes abaixo introduzem o plano e não o esgotam. O conjunto visual e a revisão integral correspondente têm decisões de aprovação distintas. Antes da UI de produção exigir ambas e autorização de execução. A migração exige preservar o consumidor anterior, homologar o corte da FT-041 e só depois aceitar globalmente na FT-040.
 
 - **FT-001 — Consolidação normativa do RCF**: absorver fontes, resolver conflitos, criar esta SSOT e sincronizar documentação/estado.
 - **FT-002 — Núcleo portátil e contratos de extensão**: separar core/adapters/providers, centralizar configuração e provar consumo sem framework/bundler.

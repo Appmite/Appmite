@@ -198,6 +198,16 @@ Princípios de migração:
 
 ## 6. Fases e dependências
 
+Estas fases agrupam entregas técnicas. O [ciclo de engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md) ordena as decisões de projeto que as condicionam. Levantamento, arquitetura, casos de prova, esboços de conjunto e aprovações de UI antecedem produção. A fase de validação reúne evidência acumulada desde o planejamento. Não adiar os critérios de ensaio para essa fase.
+
+### Revisão 09 · precedências efetivas
+
+FT-009 bloqueia a fundação que depende do verificador. FT-010 antecede FT-011, FT-012 e FT-024. FT-002 depende da fronteira do submódulo e da configuração. FT-013 delimita as regiões antes de FT-014 e FT-015. Integrar ambas antes de concluir FT-016. Trabalho exploratório em andamento não comprova a conclusão de suas dependências.
+
+Antes do corte da FT-041, verificar o ambiente, a autonomia de componentes, a equivalência e o retorno. A parte documental de FT-041 pode avançar antes do corte. A decisão de corte homologado alimenta FT-040. Somente FT-040 coordena a convergência global. A expressão anterior sobre convergência conjunta não impõe dependência inversa.
+
+### Fases técnicas
+
 | Fase | Objetivo | FTs | Gate de saída |
 | --- | --- | --- | --- |
 | 0 — planejamento | baseline, diagnóstico, roadmap e estado | FT-007 | artefatos documentais commitados e publicados em `dev` |
@@ -247,7 +257,8 @@ Princípios de migração:
 | FT-037 | P1 | aplicar cabeçalhos, licenças e inventário de terceiros | FT-024, FT-026 | fonte/artefato comentável conforme; licenças e assets rastreáveis |
 | FT-038 | P2 | sincronizar README, API e exemplos de integração | FT-004, FT-033, FT-035 | documentação apresenta o implementado e referencia o RCF sem norma paralela |
 | FT-039 | P2 | implementar versionamento e release da biblioteca | FT-033, FT-035, FT-036, FT-038 | release separado de Pages, tag/pacote/asset verificáveis e rollback ensaiado |
-| FT-040 | P0 | executar aceite global e convergência Git | todas as anteriores | RCF §12 integralmente comprovado; nenhuma pendência funcional; branches convergentes |
+| FT-040 | P0 | executar aceite global e convergência Git | todas as anteriores e corte homologado da FT-041 | RCF §12 integralmente comprovado, sem pendência funcional e com branches convergentes |
+| FT-041 | P0 | segregar e migrar com preservação dos consumidores | FT-008 e, antes do corte, comprovação de independência e equivalência | Migração homologada e reversível antes do aceite global |
 
 Os números FT-029, FT-031 e FT-034 permanecem intencionalmente não utilizados para evitar renumerar FTs já discutidas durante a consolidação. O estado canônico em `.agents/continue.ia` é a fonte operacional de status; esta tabela é o roadmap arquitetural.
 

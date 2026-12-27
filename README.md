@@ -6,6 +6,8 @@ AppmiteUI é uma biblioteca de estrutura de layout autoaninhável para dashboard
 
 O contrato normativo completo está em [RCF.md](RCF.md). O estado das evoluções incrementais está em [handoff.md](handoff.md). O diagnóstico e o roadmap de adequação estão em [docs/adequacao-rcf-agents.md](docs/adequacao-rcf-agents.md). Este README apresenta a arquitetura sem substituir essas fontes.
 
+Para planejar uma mudança, consulte a [sequência de engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md) e, para temas, o [mapa de transição do legado](docs/contrato-migracao-temas.md). As correspondências orientam a revisão de compatibilidade e ainda dependem das provas de entrega.
+
 `assets/ui.svg` é a fonte autoritativa da arquitetura visual idealizada e integra o contrato dos cabeçalhos TS/TSX consolidados no RCF.
 
 <img src="assets/ui.svg" alt="Diagrama Layout" style="max-height:30vh;">

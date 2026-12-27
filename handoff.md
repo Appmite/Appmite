@@ -1020,7 +1020,7 @@ Objetivo: Distribuir normas, responsabilidades e acervo sem mudar o comportament
 <td><span style="color:#64748b">&#9679;</span> pendente</td>
 </tr>
 <tr>
-<td>Homologar o conjunto e convergir com FT-040</td>
+<td>Homologar o corte reversivel e entregar evidencia para convergencia na FT-040</td>
 <td><span style="color:#64748b">&#9679;</span> pendente</td>
 </tr>
 </tbody>
