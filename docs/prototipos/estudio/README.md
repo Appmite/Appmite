@@ -32,3 +32,11 @@ Cada grupo de tela tem identificador quadro-tema-modo-estado. A view de mesmo su
 Esta é uma proposta de fase 1. O limite do serviço Figma continuou ativo. Os arquivos não comprovam equivalência à autoria no Figma, reprodução temporal, edição livre, envio, sequência de tabulação, leitor de tela ou comportamento real dos componentes. Para decisão registrar revisão Git, temas, quadros, aprovador, data, divergências e restrições. A fase individual permanece condicionada à aprovação dos esboços.
 
 O [estudo de leitura ampliada](../ampliacao/README.md) registra o que ocorre ao dobrar a tipografia nos quadros fixos e apresenta uma alternativa de 320 pixels para o formulário com erro.
+
+### Nomes, alvos e contraste dos desenhos
+
+Em relação a 31f1ea8, cada tamanho recebeu 212 ajustes de nome e título dos links. A marca indica também Início, campos associam rótulo e valor, a opção de resumo distingue os dois estados e cartões incluem Abrir ou Usar com seu contexto. Geometria, texto desenhado e destinos permanecem idênticos. A [orientação do W3C sobre comandos de voz](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html) fundamenta a inclusão das palavras visíveis.
+
+No Chrome 159 offline, para cada link comparar separadamente todos os textos com o nome declarado, ignorando caixa, indicadores gráficos de seleção e avanço e ordinais meramente decorativos. Conferir também cada getBBox. Nas dimensões de autoria não houve texto relevante ausente nem caixa de link menor que 24 em qualquer eixo nos 856, 948 e 1.592 links de celular, tablet e desktop. Em cada quadro, comparar a luminância relativa do preenchimento de texto com o último retângulo sólido anterior que cobre seu centro. Nos 1.808, 1.992 e 2.820 textos amostrados, o menor resultado estimado foi 5,69 para 1.
+
+Esta triagem não mede a área clicável exata, antialiasing, fundos não retangulares, sobreposições, escala reduzida ou indicador de foco. Conferir nomes computados e navegação com tecnologia assistiva antes da aprovação.

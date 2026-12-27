@@ -5,7 +5,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -52,7 +52,7 @@
 <rect x="631" y="378" width="105" height="44" rx="6" fill="#DDE7FF"/>
 <text x="683.5" y="405" fill="#101F39" font-size="14" font-weight="650" text-anchor="middle">Filtrar</text>
 </a>
-<a xlink:href="#linha-claro-projeto" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#linha-claro-projeto" aria-label="Pesquisa de campo · 8 de 10 atividades · Abrir"><title>Pesquisa de campo · 8 de 10 atividades · Abrir</title>
 <rect x="32" y="440" width="704" height="68" rx="5" fill="#FFFFFF"/>
 <text x="49" y="467" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="49" y="489" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">8 de 10 atividades</text>
@@ -60,7 +60,7 @@
 </a>
 <rect x="384" y="470" width="197.12" height="8" rx="4" fill="#D7E0EE"/>
 <rect x="384" y="470" width="158" height="8" rx="4" fill="#17675F"/>
-<a xlink:href="#linha-claro-editor" aria-label="Revisão editorial"><title>Revisão editorial</title>
+<a xlink:href="#linha-claro-editor" aria-label="Revisão editorial · 6 de 8 atividades · Abrir"><title>Revisão editorial · 6 de 8 atividades · Abrir</title>
 <rect x="32" y="520" width="704" height="68" rx="5" fill="#FFFFFF"/>
 <text x="49" y="547" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Revisão editorial</text>
 <text x="49" y="569" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">6 de 8 atividades</text>
@@ -68,7 +68,7 @@
 </a>
 <rect x="384" y="550" width="197.12" height="8" rx="4" fill="#D7E0EE"/>
 <rect x="384" y="550" width="148" height="8" rx="4" fill="#17675F"/>
-<a xlink:href="#linha-claro-midia" aria-label="Organização do acervo"><title>Organização do acervo</title>
+<a xlink:href="#linha-claro-midia" aria-label="Organização do acervo · 4 de 6 atividades · Abrir"><title>Organização do acervo · 4 de 6 atividades · Abrir</title>
 <rect x="32" y="600" width="704" height="68" rx="5" fill="#FFFFFF"/>
 <text x="49" y="627" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Organização do acervo</text>
 <text x="49" y="649" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">4 de 6 atividades</text>
@@ -92,7 +92,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -176,7 +176,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -217,22 +217,22 @@
 <text x="52" y="300" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Próximo passo · revisar as notas</text>
 <rect x="52" y="320" width="664" height="8" rx="4" fill="#D7E0EE"/>
 <rect x="52" y="320" width="531" height="8" rx="4" fill="#17675F"/>
-<a xlink:href="#linha-claro-novo" aria-label="Registro de entrevistas"><title>Registro de entrevistas</title>
+<a xlink:href="#linha-claro-novo" aria-label="Registro de entrevistas · Abrir"><title>Registro de entrevistas · Abrir</title>
 <rect x="32" y="368" width="704" height="54" rx="5" fill="#FFFFFF"/>
 <text x="49" y="401" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Registro de entrevistas</text>
 <text x="720" y="401" fill="#204ABA" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-claro-editor" aria-label="Notas da equipe"><title>Notas da equipe</title>
+<a xlink:href="#linha-claro-editor" aria-label="Notas da equipe · Abrir"><title>Notas da equipe · Abrir</title>
 <rect x="32" y="436" width="704" height="54" rx="5" fill="#FFFFFF"/>
 <text x="49" y="469" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Notas da equipe</text>
 <text x="720" y="469" fill="#204ABA" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-claro-midia" aria-label="Sessões gravadas"><title>Sessões gravadas</title>
+<a xlink:href="#linha-claro-midia" aria-label="Sessões gravadas · Abrir"><title>Sessões gravadas · Abrir</title>
 <rect x="32" y="504" width="704" height="54" rx="5" fill="#FFFFFF"/>
 <text x="49" y="537" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Sessões gravadas</text>
 <text x="720" y="537" fill="#204ABA" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-claro-arquivos" aria-label="Anexos do projeto"><title>Anexos do projeto</title>
+<a xlink:href="#linha-claro-arquivos" aria-label="Anexos do projeto · Abrir"><title>Anexos do projeto · Abrir</title>
 <rect x="32" y="572" width="704" height="54" rx="5" fill="#FFFFFF"/>
 <text x="49" y="605" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Anexos do projeto</text>
 <text x="720" y="605" fill="#204ABA" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
@@ -249,7 +249,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -287,19 +287,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#FFFFFF"/>
 <text x="52" y="242" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="285" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-claro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="379" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="506" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -321,7 +321,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -359,20 +359,20 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#FFFFFF"/>
 <text x="52" y="242" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="285" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#A12130" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-claro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#A12130" stroke-width="1.5"/>
 <text x="67" y="379" fill="#A12130" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="424" fill="#A12130" font-size="14" font-weight="650" text-anchor="start">Escolha a data para continuar.</text>
 <text x="52" y="463" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="506" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -394,7 +394,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -432,24 +432,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#FFFFFF"/>
 <text x="52" y="242" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="285" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-claro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="379" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="506" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#linha-claro-resumo" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#linha-claro-resumo" aria-label="Incluir resumo na revisão · desmarcado"><title>Incluir resumo na revisão · desmarcado</title>
 <rect x="52" y="542" width="664" height="44" rx="5" fill="#FFFFFF"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="88" y="568" fill="#101F39" font-size="15" font-weight="400" text-anchor="start">Incluir resumo na revisão</text>
@@ -470,7 +470,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -522,7 +522,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -614,7 +614,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -672,7 +672,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -720,13 +720,13 @@
 <text x="641" y="381" fill="#101F39" font-size="14" font-weight="650" text-anchor="middle">Reproduzir</text>
 </a>
 <text x="32" y="471" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#linha-claro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#linha-claro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="5" fill="#FFFFFF"/>
 <text x="49" y="519" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#204ABA" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-claro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#linha-claro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="5" fill="#FFFFFF"/>
 <text x="49" y="600" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -744,7 +744,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -792,13 +792,13 @@
 <text x="641" y="381" fill="#101F39" font-size="14" font-weight="650" text-anchor="middle">Reiniciar</text>
 </a>
 <text x="32" y="471" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#linha-claro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#linha-claro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="5" fill="#FFFFFF"/>
 <text x="49" y="519" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#204ABA" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-claro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#linha-claro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="5" fill="#FFFFFF"/>
 <text x="49" y="600" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -816,7 +816,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -885,7 +885,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -956,7 +956,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1026,7 +1026,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1078,7 +1078,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1133,7 +1133,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1172,7 +1172,7 @@
 <rect x="32" y="205" width="704" height="503" rx="5" fill="#FFFFFF"/>
 <text x="52" y="267" fill="#101F39" font-size="26" font-weight="700" text-anchor="start">Selecionar frente</text>
 <text x="52" y="300" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Busca por “pesq”</text>
-<a xlink:href="#linha-claro-novo" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#linha-claro-novo" aria-label="Pesquisa de campo · 1 resultado · Usar"><title>Pesquisa de campo · 1 resultado · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="5" fill="#FFFFFF"/>
 <text x="63" y="381" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="63" y="403" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">1 resultado</text>
@@ -1192,7 +1192,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1231,7 +1231,7 @@
 <rect x="32" y="205" width="704" height="503" rx="5" fill="#FFFFFF"/>
 <text x="52" y="267" fill="#101F39" font-size="26" font-weight="700" text-anchor="start">Arquivos recentes</text>
 <text x="52" y="300" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">PDF ou imagem · até 5 MB</text>
-<a xlink:href="#linha-claro-anexado" aria-label="Entrevista 01.pdf"><title>Entrevista 01.pdf</title>
+<a xlink:href="#linha-claro-anexado" aria-label="Entrevista 01.pdf · 238 KB · disponível · Usar"><title>Entrevista 01.pdf · 238 KB · disponível · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="5" fill="#FFFFFF"/>
 <text x="63" y="381" fill="#101F39" font-size="16" font-weight="650" text-anchor="start">Entrevista 01.pdf</text>
 <text x="63" y="403" fill="#42546C" font-size="13" font-weight="400" text-anchor="start">238 KB · disponível</text>
@@ -1251,7 +1251,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1316,7 +1316,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1386,7 +1386,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1482,7 +1482,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1520,19 +1520,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#FFFFFF"/>
 <text x="52" y="242" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="285" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-claro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="379" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-claro-arquivos" aria-label="Anexo opcional · Entrevista 01.pdf"><title>Anexo opcional · Entrevista 01.pdf</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="506" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Entrevista 01.pdf</text>
 <text x="702" y="506" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -1554,7 +1554,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFFFF"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#D7E0EE"/>
-<a xlink:href="#linha-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#204ABA" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#42546C" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1592,24 +1592,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#FFFFFF"/>
 <text x="52" y="242" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="285" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-claro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="379" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#42546C" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#FFFFFF" stroke="#42546C" stroke-width="1.5"/>
 <text x="67" y="506" fill="#101F39" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#42546C" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#linha-claro-corrigido" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#linha-claro-corrigido" aria-label="Incluir resumo na revisão · marcado"><title>Incluir resumo na revisão · marcado</title>
 <rect x="52" y="542" width="664" height="44" rx="5" fill="#FFFFFF"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#204ABA" stroke="#42546C" stroke-width="1.5"/>
 <text x="63" y="568" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">✓</text>
@@ -1631,7 +1631,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1678,7 +1678,7 @@
 <rect x="631" y="378" width="105" height="44" rx="6" fill="#2F4165"/>
 <text x="683.5" y="405" fill="#F7FAFF" font-size="14" font-weight="650" text-anchor="middle">Filtrar</text>
 </a>
-<a xlink:href="#linha-escuro-projeto" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#linha-escuro-projeto" aria-label="Pesquisa de campo · 8 de 10 atividades · Abrir"><title>Pesquisa de campo · 8 de 10 atividades · Abrir</title>
 <rect x="32" y="440" width="704" height="68" rx="5" fill="#19253A"/>
 <text x="49" y="467" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="49" y="489" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">8 de 10 atividades</text>
@@ -1686,7 +1686,7 @@
 </a>
 <rect x="384" y="470" width="197.12" height="8" rx="4" fill="#354561"/>
 <rect x="384" y="470" width="158" height="8" rx="4" fill="#7AE2C5"/>
-<a xlink:href="#linha-escuro-editor" aria-label="Revisão editorial"><title>Revisão editorial</title>
+<a xlink:href="#linha-escuro-editor" aria-label="Revisão editorial · 6 de 8 atividades · Abrir"><title>Revisão editorial · 6 de 8 atividades · Abrir</title>
 <rect x="32" y="520" width="704" height="68" rx="5" fill="#19253A"/>
 <text x="49" y="547" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Revisão editorial</text>
 <text x="49" y="569" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">6 de 8 atividades</text>
@@ -1694,7 +1694,7 @@
 </a>
 <rect x="384" y="550" width="197.12" height="8" rx="4" fill="#354561"/>
 <rect x="384" y="550" width="148" height="8" rx="4" fill="#7AE2C5"/>
-<a xlink:href="#linha-escuro-midia" aria-label="Organização do acervo"><title>Organização do acervo</title>
+<a xlink:href="#linha-escuro-midia" aria-label="Organização do acervo · 4 de 6 atividades · Abrir"><title>Organização do acervo · 4 de 6 atividades · Abrir</title>
 <rect x="32" y="600" width="704" height="68" rx="5" fill="#19253A"/>
 <text x="49" y="627" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Organização do acervo</text>
 <text x="49" y="649" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">4 de 6 atividades</text>
@@ -1718,7 +1718,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1802,7 +1802,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1843,22 +1843,22 @@
 <text x="52" y="300" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Próximo passo · revisar as notas</text>
 <rect x="52" y="320" width="664" height="8" rx="4" fill="#354561"/>
 <rect x="52" y="320" width="531" height="8" rx="4" fill="#7AE2C5"/>
-<a xlink:href="#linha-escuro-novo" aria-label="Registro de entrevistas"><title>Registro de entrevistas</title>
+<a xlink:href="#linha-escuro-novo" aria-label="Registro de entrevistas · Abrir"><title>Registro de entrevistas · Abrir</title>
 <rect x="32" y="368" width="704" height="54" rx="5" fill="#19253A"/>
 <text x="49" y="401" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Registro de entrevistas</text>
 <text x="720" y="401" fill="#A7C3FF" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-escuro-editor" aria-label="Notas da equipe"><title>Notas da equipe</title>
+<a xlink:href="#linha-escuro-editor" aria-label="Notas da equipe · Abrir"><title>Notas da equipe · Abrir</title>
 <rect x="32" y="436" width="704" height="54" rx="5" fill="#19253A"/>
 <text x="49" y="469" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Notas da equipe</text>
 <text x="720" y="469" fill="#A7C3FF" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-escuro-midia" aria-label="Sessões gravadas"><title>Sessões gravadas</title>
+<a xlink:href="#linha-escuro-midia" aria-label="Sessões gravadas · Abrir"><title>Sessões gravadas · Abrir</title>
 <rect x="32" y="504" width="704" height="54" rx="5" fill="#19253A"/>
 <text x="49" y="537" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Sessões gravadas</text>
 <text x="720" y="537" fill="#A7C3FF" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-escuro-arquivos" aria-label="Anexos do projeto"><title>Anexos do projeto</title>
+<a xlink:href="#linha-escuro-arquivos" aria-label="Anexos do projeto · Abrir"><title>Anexos do projeto · Abrir</title>
 <rect x="32" y="572" width="704" height="54" rx="5" fill="#19253A"/>
 <text x="49" y="605" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Anexos do projeto</text>
 <text x="720" y="605" fill="#A7C3FF" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
@@ -1875,7 +1875,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1913,19 +1913,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#19253A"/>
 <text x="52" y="242" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="285" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-escuro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="379" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="506" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -1947,7 +1947,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -1985,20 +1985,20 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#19253A"/>
 <text x="52" y="242" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="285" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#FFACB4" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-escuro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#19253A" stroke="#FFACB4" stroke-width="1.5"/>
 <text x="67" y="379" fill="#FFACB4" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="424" fill="#FFACB4" font-size="14" font-weight="650" text-anchor="start">Escolha a data para continuar.</text>
 <text x="52" y="463" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="506" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -2020,7 +2020,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2058,24 +2058,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#19253A"/>
 <text x="52" y="242" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="285" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-escuro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="379" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="506" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#linha-escuro-resumo" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#linha-escuro-resumo" aria-label="Incluir resumo na revisão · desmarcado"><title>Incluir resumo na revisão · desmarcado</title>
 <rect x="52" y="542" width="664" height="44" rx="5" fill="#19253A"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="88" y="568" fill="#F7FAFF" font-size="15" font-weight="400" text-anchor="start">Incluir resumo na revisão</text>
@@ -2096,7 +2096,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2148,7 +2148,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2240,7 +2240,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2298,7 +2298,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2346,13 +2346,13 @@
 <text x="641" y="381" fill="#F7FAFF" font-size="14" font-weight="650" text-anchor="middle">Reproduzir</text>
 </a>
 <text x="32" y="471" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#linha-escuro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#linha-escuro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="5" fill="#19253A"/>
 <text x="49" y="519" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#A7C3FF" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-escuro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#linha-escuro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="5" fill="#19253A"/>
 <text x="49" y="600" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -2370,7 +2370,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2418,13 +2418,13 @@
 <text x="641" y="381" fill="#F7FAFF" font-size="14" font-weight="650" text-anchor="middle">Reiniciar</text>
 </a>
 <text x="32" y="471" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#linha-escuro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#linha-escuro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="5" fill="#19253A"/>
 <text x="49" y="519" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#A7C3FF" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#linha-escuro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#linha-escuro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="5" fill="#19253A"/>
 <text x="49" y="600" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -2442,7 +2442,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2511,7 +2511,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2582,7 +2582,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2652,7 +2652,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2704,7 +2704,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2759,7 +2759,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2798,7 +2798,7 @@
 <rect x="32" y="205" width="704" height="503" rx="5" fill="#19253A"/>
 <text x="52" y="267" fill="#F7FAFF" font-size="26" font-weight="700" text-anchor="start">Selecionar frente</text>
 <text x="52" y="300" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Busca por “pesq”</text>
-<a xlink:href="#linha-escuro-novo" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#linha-escuro-novo" aria-label="Pesquisa de campo · 1 resultado · Usar"><title>Pesquisa de campo · 1 resultado · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="5" fill="#19253A"/>
 <text x="63" y="381" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="63" y="403" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">1 resultado</text>
@@ -2818,7 +2818,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2857,7 +2857,7 @@
 <rect x="32" y="205" width="704" height="503" rx="5" fill="#19253A"/>
 <text x="52" y="267" fill="#F7FAFF" font-size="26" font-weight="700" text-anchor="start">Arquivos recentes</text>
 <text x="52" y="300" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">PDF ou imagem · até 5 MB</text>
-<a xlink:href="#linha-escuro-anexado" aria-label="Entrevista 01.pdf"><title>Entrevista 01.pdf</title>
+<a xlink:href="#linha-escuro-anexado" aria-label="Entrevista 01.pdf · 238 KB · disponível · Usar"><title>Entrevista 01.pdf · 238 KB · disponível · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="5" fill="#19253A"/>
 <text x="63" y="381" fill="#F7FAFF" font-size="16" font-weight="650" text-anchor="start">Entrevista 01.pdf</text>
 <text x="63" y="403" fill="#B8C7DF" font-size="13" font-weight="400" text-anchor="start">238 KB · disponível</text>
@@ -2877,7 +2877,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -2942,7 +2942,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3012,7 +3012,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3108,7 +3108,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3146,19 +3146,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#19253A"/>
 <text x="52" y="242" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="285" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-escuro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="379" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-escuro-arquivos" aria-label="Anexo opcional · Entrevista 01.pdf"><title>Anexo opcional · Entrevista 01.pdf</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="506" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Entrevista 01.pdf</text>
 <text x="702" y="506" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -3180,7 +3180,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#19253A"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#354561"/>
-<a xlink:href="#linha-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#linha-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A7C3FF" font-size="27" font-weight="700" text-anchor="start">Appmite</text>
 </a>
 <text x="180" y="45" fill="#B8C7DF" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3218,24 +3218,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="5" fill="#19253A"/>
 <text x="52" y="242" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#linha-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#linha-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="285" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#linha-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#linha-escuro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="379" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#B8C7DF" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#linha-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#linha-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="4" fill="#19253A" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="67" y="506" fill="#F7FAFF" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#B8C7DF" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#linha-escuro-corrigido" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#linha-escuro-corrigido" aria-label="Incluir resumo na revisão · marcado"><title>Incluir resumo na revisão · marcado</title>
 <rect x="52" y="542" width="664" height="44" rx="5" fill="#19253A"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#A7C3FF" stroke="#B8C7DF" stroke-width="1.5"/>
 <text x="63" y="568" fill="#142239" font-size="16" font-weight="700" text-anchor="middle">✓</text>
@@ -3257,7 +3257,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3304,7 +3304,7 @@
 <rect x="631" y="378" width="105" height="44" rx="22" fill="#DBEDE3"/>
 <text x="683.5" y="405" fill="#1D322A" font-size="14" font-weight="650" text-anchor="middle">Filtrar</text>
 </a>
-<a xlink:href="#acervo-claro-projeto" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#acervo-claro-projeto" aria-label="Pesquisa de campo · 8 de 10 atividades · Abrir"><title>Pesquisa de campo · 8 de 10 atividades · Abrir</title>
 <rect x="32" y="440" width="704" height="68" rx="17" fill="#FFFEF9"/>
 <text x="49" y="467" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="49" y="489" fill="#526459" font-size="13" font-weight="400" text-anchor="start">8 de 10 atividades</text>
@@ -3312,7 +3312,7 @@
 </a>
 <rect x="384" y="470" width="197.12" height="8" rx="4" fill="#DADDD1"/>
 <rect x="384" y="470" width="158" height="8" rx="4" fill="#94482F"/>
-<a xlink:href="#acervo-claro-editor" aria-label="Revisão editorial"><title>Revisão editorial</title>
+<a xlink:href="#acervo-claro-editor" aria-label="Revisão editorial · 6 de 8 atividades · Abrir"><title>Revisão editorial · 6 de 8 atividades · Abrir</title>
 <rect x="32" y="520" width="704" height="68" rx="17" fill="#FFFEF9"/>
 <text x="49" y="547" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Revisão editorial</text>
 <text x="49" y="569" fill="#526459" font-size="13" font-weight="400" text-anchor="start">6 de 8 atividades</text>
@@ -3320,7 +3320,7 @@
 </a>
 <rect x="384" y="550" width="197.12" height="8" rx="4" fill="#DADDD1"/>
 <rect x="384" y="550" width="148" height="8" rx="4" fill="#94482F"/>
-<a xlink:href="#acervo-claro-midia" aria-label="Organização do acervo"><title>Organização do acervo</title>
+<a xlink:href="#acervo-claro-midia" aria-label="Organização do acervo · 4 de 6 atividades · Abrir"><title>Organização do acervo · 4 de 6 atividades · Abrir</title>
 <rect x="32" y="600" width="704" height="68" rx="17" fill="#FFFEF9"/>
 <text x="49" y="627" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Organização do acervo</text>
 <text x="49" y="649" fill="#526459" font-size="13" font-weight="400" text-anchor="start">4 de 6 atividades</text>
@@ -3344,7 +3344,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3428,7 +3428,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3469,22 +3469,22 @@
 <text x="52" y="300" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Próximo passo · revisar as notas</text>
 <rect x="52" y="320" width="664" height="8" rx="4" fill="#DADDD1"/>
 <rect x="52" y="320" width="531" height="8" rx="4" fill="#94482F"/>
-<a xlink:href="#acervo-claro-novo" aria-label="Registro de entrevistas"><title>Registro de entrevistas</title>
+<a xlink:href="#acervo-claro-novo" aria-label="Registro de entrevistas · Abrir"><title>Registro de entrevistas · Abrir</title>
 <rect x="32" y="368" width="704" height="54" rx="17" fill="#FFFEF9"/>
 <text x="49" y="401" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Registro de entrevistas</text>
 <text x="720" y="401" fill="#135A46" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-claro-editor" aria-label="Notas da equipe"><title>Notas da equipe</title>
+<a xlink:href="#acervo-claro-editor" aria-label="Notas da equipe · Abrir"><title>Notas da equipe · Abrir</title>
 <rect x="32" y="436" width="704" height="54" rx="17" fill="#FFFEF9"/>
 <text x="49" y="469" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Notas da equipe</text>
 <text x="720" y="469" fill="#135A46" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-claro-midia" aria-label="Sessões gravadas"><title>Sessões gravadas</title>
+<a xlink:href="#acervo-claro-midia" aria-label="Sessões gravadas · Abrir"><title>Sessões gravadas · Abrir</title>
 <rect x="32" y="504" width="704" height="54" rx="17" fill="#FFFEF9"/>
 <text x="49" y="537" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Sessões gravadas</text>
 <text x="720" y="537" fill="#135A46" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-claro-arquivos" aria-label="Anexos do projeto"><title>Anexos do projeto</title>
+<a xlink:href="#acervo-claro-arquivos" aria-label="Anexos do projeto · Abrir"><title>Anexos do projeto · Abrir</title>
 <rect x="32" y="572" width="704" height="54" rx="17" fill="#FFFEF9"/>
 <text x="49" y="605" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Anexos do projeto</text>
 <text x="720" y="605" fill="#135A46" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
@@ -3501,7 +3501,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3539,19 +3539,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#FFFEF9"/>
 <text x="52" y="242" fill="#526459" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="285" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#526459" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-claro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="379" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#526459" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="506" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -3573,7 +3573,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3611,20 +3611,20 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#FFFEF9"/>
 <text x="52" y="242" fill="#526459" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="285" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#992437" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-claro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#992437" stroke-width="1.5"/>
 <text x="67" y="379" fill="#992437" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="424" fill="#992437" font-size="14" font-weight="650" text-anchor="start">Escolha a data para continuar.</text>
 <text x="52" y="463" fill="#526459" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="506" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -3646,7 +3646,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3684,24 +3684,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#FFFEF9"/>
 <text x="52" y="242" fill="#526459" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="285" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#526459" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-claro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="379" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#526459" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="506" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#acervo-claro-resumo" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#acervo-claro-resumo" aria-label="Incluir resumo na revisão · desmarcado"><title>Incluir resumo na revisão · desmarcado</title>
 <rect x="52" y="542" width="664" height="44" rx="17" fill="#FFFEF9"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="88" y="568" fill="#1D322A" font-size="15" font-weight="400" text-anchor="start">Incluir resumo na revisão</text>
@@ -3722,7 +3722,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3774,7 +3774,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3866,7 +3866,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3924,7 +3924,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -3972,13 +3972,13 @@
 <text x="641" y="381" fill="#1D322A" font-size="14" font-weight="650" text-anchor="middle">Reproduzir</text>
 </a>
 <text x="32" y="471" fill="#526459" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#acervo-claro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#acervo-claro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="17" fill="#FFFEF9"/>
 <text x="49" y="519" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#526459" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#135A46" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-claro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#acervo-claro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="17" fill="#FFFEF9"/>
 <text x="49" y="600" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#526459" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -3996,7 +3996,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4044,13 +4044,13 @@
 <text x="641" y="381" fill="#1D322A" font-size="14" font-weight="650" text-anchor="middle">Reiniciar</text>
 </a>
 <text x="32" y="471" fill="#526459" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#acervo-claro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#acervo-claro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="17" fill="#FFFEF9"/>
 <text x="49" y="519" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#526459" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#135A46" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-claro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#acervo-claro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="17" fill="#FFFEF9"/>
 <text x="49" y="600" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#526459" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -4068,7 +4068,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4137,7 +4137,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4208,7 +4208,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4278,7 +4278,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4330,7 +4330,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4385,7 +4385,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4424,7 +4424,7 @@
 <rect x="32" y="205" width="704" height="503" rx="17" fill="#FFFEF9"/>
 <text x="52" y="267" fill="#1D322A" font-size="26" font-weight="700" text-anchor="start" font-family="Georgia, serif">Selecionar frente</text>
 <text x="52" y="300" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Busca por “pesq”</text>
-<a xlink:href="#acervo-claro-novo" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#acervo-claro-novo" aria-label="Pesquisa de campo · 1 resultado · Usar"><title>Pesquisa de campo · 1 resultado · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="17" fill="#FFFEF9"/>
 <text x="63" y="381" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="63" y="403" fill="#526459" font-size="13" font-weight="400" text-anchor="start">1 resultado</text>
@@ -4444,7 +4444,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4483,7 +4483,7 @@
 <rect x="32" y="205" width="704" height="503" rx="17" fill="#FFFEF9"/>
 <text x="52" y="267" fill="#1D322A" font-size="26" font-weight="700" text-anchor="start" font-family="Georgia, serif">Arquivos recentes</text>
 <text x="52" y="300" fill="#526459" font-size="16" font-weight="400" text-anchor="start">PDF ou imagem · até 5 MB</text>
-<a xlink:href="#acervo-claro-anexado" aria-label="Entrevista 01.pdf"><title>Entrevista 01.pdf</title>
+<a xlink:href="#acervo-claro-anexado" aria-label="Entrevista 01.pdf · 238 KB · disponível · Usar"><title>Entrevista 01.pdf · 238 KB · disponível · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="17" fill="#FFFEF9"/>
 <text x="63" y="381" fill="#1D322A" font-size="16" font-weight="650" text-anchor="start">Entrevista 01.pdf</text>
 <text x="63" y="403" fill="#526459" font-size="13" font-weight="400" text-anchor="start">238 KB · disponível</text>
@@ -4503,7 +4503,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4568,7 +4568,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4638,7 +4638,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4734,7 +4734,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4772,19 +4772,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#FFFEF9"/>
 <text x="52" y="242" fill="#526459" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="285" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#526459" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-claro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="379" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#526459" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-claro-arquivos" aria-label="Anexo opcional · Entrevista 01.pdf"><title>Anexo opcional · Entrevista 01.pdf</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="506" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Entrevista 01.pdf</text>
 <text x="702" y="506" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -4806,7 +4806,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#FFFEF9"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#DADDD1"/>
-<a xlink:href="#acervo-claro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-claro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#135A46" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#526459" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4844,24 +4844,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#FFFEF9"/>
 <text x="52" y="242" fill="#526459" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-claro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-claro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="285" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#526459" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-claro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-claro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="379" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#526459" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-claro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-claro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#FFFEF9" stroke="#526459" stroke-width="1.5"/>
 <text x="67" y="506" fill="#1D322A" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#526459" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#acervo-claro-corrigido" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#acervo-claro-corrigido" aria-label="Incluir resumo na revisão · marcado"><title>Incluir resumo na revisão · marcado</title>
 <rect x="52" y="542" width="664" height="44" rx="17" fill="#FFFEF9"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#135A46" stroke="#526459" stroke-width="1.5"/>
 <text x="63" y="568" fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle">✓</text>
@@ -4883,7 +4883,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -4930,7 +4930,7 @@
 <rect x="631" y="378" width="105" height="44" rx="22" fill="#304C41"/>
 <text x="683.5" y="405" fill="#FCF6E9" font-size="14" font-weight="650" text-anchor="middle">Filtrar</text>
 </a>
-<a xlink:href="#acervo-escuro-projeto" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#acervo-escuro-projeto" aria-label="Pesquisa de campo · 8 de 10 atividades · Abrir"><title>Pesquisa de campo · 8 de 10 atividades · Abrir</title>
 <rect x="32" y="440" width="704" height="68" rx="17" fill="#20312C"/>
 <text x="49" y="467" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="49" y="489" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">8 de 10 atividades</text>
@@ -4938,7 +4938,7 @@
 </a>
 <rect x="384" y="470" width="197.12" height="8" rx="4" fill="#40574E"/>
 <rect x="384" y="470" width="158" height="8" rx="4" fill="#FFB596"/>
-<a xlink:href="#acervo-escuro-editor" aria-label="Revisão editorial"><title>Revisão editorial</title>
+<a xlink:href="#acervo-escuro-editor" aria-label="Revisão editorial · 6 de 8 atividades · Abrir"><title>Revisão editorial · 6 de 8 atividades · Abrir</title>
 <rect x="32" y="520" width="704" height="68" rx="17" fill="#20312C"/>
 <text x="49" y="547" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Revisão editorial</text>
 <text x="49" y="569" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">6 de 8 atividades</text>
@@ -4946,7 +4946,7 @@
 </a>
 <rect x="384" y="550" width="197.12" height="8" rx="4" fill="#40574E"/>
 <rect x="384" y="550" width="148" height="8" rx="4" fill="#FFB596"/>
-<a xlink:href="#acervo-escuro-midia" aria-label="Organização do acervo"><title>Organização do acervo</title>
+<a xlink:href="#acervo-escuro-midia" aria-label="Organização do acervo · 4 de 6 atividades · Abrir"><title>Organização do acervo · 4 de 6 atividades · Abrir</title>
 <rect x="32" y="600" width="704" height="68" rx="17" fill="#20312C"/>
 <text x="49" y="627" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Organização do acervo</text>
 <text x="49" y="649" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">4 de 6 atividades</text>
@@ -4970,7 +4970,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5054,7 +5054,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5095,22 +5095,22 @@
 <text x="52" y="300" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Próximo passo · revisar as notas</text>
 <rect x="52" y="320" width="664" height="8" rx="4" fill="#40574E"/>
 <rect x="52" y="320" width="531" height="8" rx="4" fill="#FFB596"/>
-<a xlink:href="#acervo-escuro-novo" aria-label="Registro de entrevistas"><title>Registro de entrevistas</title>
+<a xlink:href="#acervo-escuro-novo" aria-label="Registro de entrevistas · Abrir"><title>Registro de entrevistas · Abrir</title>
 <rect x="32" y="368" width="704" height="54" rx="17" fill="#20312C"/>
 <text x="49" y="401" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Registro de entrevistas</text>
 <text x="720" y="401" fill="#A4E7C2" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-escuro-editor" aria-label="Notas da equipe"><title>Notas da equipe</title>
+<a xlink:href="#acervo-escuro-editor" aria-label="Notas da equipe · Abrir"><title>Notas da equipe · Abrir</title>
 <rect x="32" y="436" width="704" height="54" rx="17" fill="#20312C"/>
 <text x="49" y="469" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Notas da equipe</text>
 <text x="720" y="469" fill="#A4E7C2" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-escuro-midia" aria-label="Sessões gravadas"><title>Sessões gravadas</title>
+<a xlink:href="#acervo-escuro-midia" aria-label="Sessões gravadas · Abrir"><title>Sessões gravadas · Abrir</title>
 <rect x="32" y="504" width="704" height="54" rx="17" fill="#20312C"/>
 <text x="49" y="537" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Sessões gravadas</text>
 <text x="720" y="537" fill="#A4E7C2" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-escuro-arquivos" aria-label="Anexos do projeto"><title>Anexos do projeto</title>
+<a xlink:href="#acervo-escuro-arquivos" aria-label="Anexos do projeto · Abrir"><title>Anexos do projeto · Abrir</title>
 <rect x="32" y="572" width="704" height="54" rx="17" fill="#20312C"/>
 <text x="49" y="605" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Anexos do projeto</text>
 <text x="720" y="605" fill="#A4E7C2" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
@@ -5127,7 +5127,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5165,19 +5165,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#20312C"/>
 <text x="52" y="242" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="285" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-escuro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="379" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="506" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -5199,7 +5199,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5237,20 +5237,20 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#20312C"/>
 <text x="52" y="242" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="285" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#FFB3B8" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-escuro-calendario" aria-label="Data da entrevista · Escolha uma data"><title>Data da entrevista · Escolha uma data</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#20312C" stroke="#FFB3B8" stroke-width="1.5"/>
 <text x="67" y="379" fill="#FFB3B8" font-size="16" font-weight="500" text-anchor="start">Escolha uma data</text>
 <text x="702" y="379" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="424" fill="#FFB3B8" font-size="14" font-weight="650" text-anchor="start">Escolha a data para continuar.</text>
 <text x="52" y="463" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="506" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -5272,7 +5272,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5310,24 +5310,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#20312C"/>
 <text x="52" y="242" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="285" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-escuro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="379" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="506" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#acervo-escuro-resumo" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#acervo-escuro-resumo" aria-label="Incluir resumo na revisão · desmarcado"><title>Incluir resumo na revisão · desmarcado</title>
 <rect x="52" y="542" width="664" height="44" rx="17" fill="#20312C"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="88" y="568" fill="#FCF6E9" font-size="15" font-weight="400" text-anchor="start">Incluir resumo na revisão</text>
@@ -5348,7 +5348,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5400,7 +5400,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5492,7 +5492,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5550,7 +5550,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5598,13 +5598,13 @@
 <text x="641" y="381" fill="#FCF6E9" font-size="14" font-weight="650" text-anchor="middle">Reproduzir</text>
 </a>
 <text x="32" y="471" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#acervo-escuro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#acervo-escuro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="17" fill="#20312C"/>
 <text x="49" y="519" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#A4E7C2" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-escuro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#acervo-escuro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="17" fill="#20312C"/>
 <text x="49" y="600" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -5622,7 +5622,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5670,13 +5670,13 @@
 <text x="641" y="381" fill="#FCF6E9" font-size="14" font-weight="650" text-anchor="middle">Reiniciar</text>
 </a>
 <text x="32" y="471" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">LISTA DE REPRODUÇÃO</text>
-<a xlink:href="#acervo-escuro-tocando" aria-label="Entrevista 01"><title>Entrevista 01</title>
+<a xlink:href="#acervo-escuro-tocando" aria-label="Entrevista 01 · 4 min · legendas em português · Abrir"><title>Entrevista 01 · 4 min · legendas em português · Abrir</title>
 <rect x="32" y="492" width="704" height="68" rx="17" fill="#20312C"/>
 <text x="49" y="519" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Entrevista 01</text>
 <text x="49" y="541" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">4 min · legendas em português</text>
 <text x="720" y="532" fill="#A4E7C2" font-size="14" font-weight="700" text-anchor="end">Abrir</text>
 </a>
-<a xlink:href="#acervo-escuro-editor" aria-label="Notas da entrevista"><title>Notas da entrevista</title>
+<a xlink:href="#acervo-escuro-editor" aria-label="Notas da entrevista · Transcrição e revisão · Abrir"><title>Notas da entrevista · Transcrição e revisão · Abrir</title>
 <rect x="32" y="573" width="704" height="68" rx="17" fill="#20312C"/>
 <text x="49" y="600" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Notas da entrevista</text>
 <text x="49" y="622" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">Transcrição e revisão</text>
@@ -5694,7 +5694,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5763,7 +5763,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5834,7 +5834,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5904,7 +5904,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -5956,7 +5956,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6011,7 +6011,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6050,7 +6050,7 @@
 <rect x="32" y="205" width="704" height="503" rx="17" fill="#20312C"/>
 <text x="52" y="267" fill="#FCF6E9" font-size="26" font-weight="700" text-anchor="start" font-family="Georgia, serif">Selecionar frente</text>
 <text x="52" y="300" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Busca por “pesq”</text>
-<a xlink:href="#acervo-escuro-novo" aria-label="Pesquisa de campo"><title>Pesquisa de campo</title>
+<a xlink:href="#acervo-escuro-novo" aria-label="Pesquisa de campo · 1 resultado · Usar"><title>Pesquisa de campo · 1 resultado · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="17" fill="#20312C"/>
 <text x="63" y="381" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Pesquisa de campo</text>
 <text x="63" y="403" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">1 resultado</text>
@@ -6070,7 +6070,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6109,7 +6109,7 @@
 <rect x="32" y="205" width="704" height="503" rx="17" fill="#20312C"/>
 <text x="52" y="267" fill="#FCF6E9" font-size="26" font-weight="700" text-anchor="start" font-family="Georgia, serif">Arquivos recentes</text>
 <text x="52" y="300" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">PDF ou imagem · até 5 MB</text>
-<a xlink:href="#acervo-escuro-anexado" aria-label="Entrevista 01.pdf"><title>Entrevista 01.pdf</title>
+<a xlink:href="#acervo-escuro-anexado" aria-label="Entrevista 01.pdf · 238 KB · disponível · Usar"><title>Entrevista 01.pdf · 238 KB · disponível · Usar</title>
 <rect x="46" y="354" width="676" height="68" rx="17" fill="#20312C"/>
 <text x="63" y="381" fill="#FCF6E9" font-size="16" font-weight="650" text-anchor="start">Entrevista 01.pdf</text>
 <text x="63" y="403" fill="#C3D6CB" font-size="13" font-weight="400" text-anchor="start">238 KB · disponível</text>
@@ -6129,7 +6129,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6194,7 +6194,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6264,7 +6264,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6360,7 +6360,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6398,19 +6398,19 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#20312C"/>
 <text x="52" y="242" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="285" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-escuro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="379" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-escuro-arquivos" aria-label="Anexo opcional · Entrevista 01.pdf"><title>Anexo opcional · Entrevista 01.pdf</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="506" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Entrevista 01.pdf</text>
 <text x="702" y="506" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
@@ -6432,7 +6432,7 @@
 <g aria-label="HeaderZone">
 <rect x="0" y="0" width="768" height="76" rx="0" fill="#20312C"/>
 <rect x="0" y="75" width="768" height="1" rx="0" fill="#40574E"/>
-<a xlink:href="#acervo-escuro-inicio" aria-label="Início"><title>Início</title>
+<a xlink:href="#acervo-escuro-inicio" aria-label="Appmite · Início"><title>Appmite · Início</title>
 <text x="32" y="47" fill="#A4E7C2" font-size="27" font-weight="700" text-anchor="start" font-family="Georgia, serif">Appmite</text>
 </a>
 <text x="180" y="45" fill="#C3D6CB" font-size="16" font-weight="400" text-anchor="start">Estúdio de projetos</text>
@@ -6470,24 +6470,24 @@
 <g aria-label="ContentWrapper">
 <rect x="32" y="205" width="704" height="514" rx="17" fill="#20312C"/>
 <text x="52" y="242" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">FRENTE DE TRABALHO</text>
-<a xlink:href="#acervo-escuro-opcoes" aria-label="FRENTE DE TRABALHO"><title>FRENTE DE TRABALHO</title>
+<a xlink:href="#acervo-escuro-opcoes" aria-label="Frente de trabalho · Pesquisa de campo"><title>Frente de trabalho · Pesquisa de campo</title>
 <rect x="52" y="254" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="285" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Pesquisa de campo</text>
 <text x="702" y="285" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="336" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">DATA DA ENTREVISTA</text>
-<a xlink:href="#acervo-escuro-calendario" aria-label="DATA DA ENTREVISTA"><title>DATA DA ENTREVISTA</title>
+<a xlink:href="#acervo-escuro-calendario" aria-label="Data da entrevista · 12 de maio de 2027"><title>Data da entrevista · 12 de maio de 2027</title>
 <rect x="52" y="348" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="379" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">12 de maio de 2027</text>
 <text x="702" y="379" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
 <text x="52" y="463" fill="#C3D6CB" font-size="12" font-weight="700" text-anchor="start">ANEXO OPCIONAL</text>
-<a xlink:href="#acervo-escuro-arquivos" aria-label="ANEXO OPCIONAL"><title>ANEXO OPCIONAL</title>
+<a xlink:href="#acervo-escuro-arquivos" aria-label="Anexo opcional · Consultar arquivos"><title>Anexo opcional · Consultar arquivos</title>
 <rect x="52" y="475" width="664" height="50" rx="10" fill="#20312C" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="67" y="506" fill="#FCF6E9" font-size="16" font-weight="500" text-anchor="start">Consultar arquivos</text>
 <text x="702" y="506" fill="#C3D6CB" font-size="24" font-weight="600" text-anchor="end">›</text>
 </a>
-<a xlink:href="#acervo-escuro-corrigido" aria-label="Incluir resumo"><title>Incluir resumo</title>
+<a xlink:href="#acervo-escuro-corrigido" aria-label="Incluir resumo na revisão · marcado"><title>Incluir resumo na revisão · marcado</title>
 <rect x="52" y="542" width="664" height="44" rx="17" fill="#20312C"/>
 <rect x="52" y="551" width="22" height="22" rx="4" fill="#A4E7C2" stroke="#C3D6CB" stroke-width="1.5"/>
 <text x="63" y="568" fill="#102C24" font-size="16" font-weight="700" text-anchor="middle">✓</text>
