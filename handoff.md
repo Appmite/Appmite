@@ -13,15 +13,15 @@ Objetivo: Definir e materializar somente a fronteira publica neutra do core, cla
 <tr>
 <td rowspan="3">Contrato publico neutro</td>
 <td>Caracterizar exports, seletores, atributos e aliases atuais</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Classificar core, adapter, provider, theme e utility</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Definir tipos e erros sem Preact, React, Vite ou provider</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td rowspan="3">Fronteira verificavel</td>
@@ -85,11 +85,11 @@ Objetivo: Entregar a demo leve que reutiliza fixtures e cobre integralmente a ar
 <tr>
 <td rowspan="3">Experiencia e cobertura</td>
 <td>Definir casos de composicao e subaplicativos aninhados</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Definir tema claro/escuro e alternancia acessivel</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Vincular repositorio e pacote NPM quando publicado</td>
@@ -147,15 +147,15 @@ Objetivo: Organizar manifesto, fixtures e isolamento de instalacao reutilizaveis
 <tr>
 <td rowspan="3">Contratos de ambientes oficiais</td>
 <td>Declarar Vanilla JavaScript, TypeScript e Sass sem framework</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Declarar Vite sem framework, com React e com Preact</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Declarar com e sem DaisyUI, Font Awesome, Web Awesome e Zag.js</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td rowspan="3">Aceite e demonstracao</td>
@@ -239,11 +239,11 @@ Objetivo: Eliminar o ciclo jcemUI-jcemTS e tornar a dependencia unidirecional, v
 <tr>
 <td rowspan="2">Contrato de dependencia</td>
 <td>Classificar utilitarios importados e imports reversos @ext</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Definir extracao, adapter ou API neutra</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td rowspan="2">Convergencia</td>
@@ -336,7 +336,7 @@ Objetivo: Validar ordem, XOR, agrupamento, heranca e isolamento de PageZone sem 
 </tr>
 <tr>
 <td>Caracterizar seletores/atributos e nao mutacao</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 </tbody>
 </table>
@@ -407,7 +407,7 @@ Objetivo: Expor o core por Preact como peer opcional sem divergir DOM, API ou es
 <tr>
 <td rowspan="2">Implementacao</td>
 <td>Mapear props/eventos/children para contratos do core</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Preservar facade e aliases do adapter legado</td>
@@ -435,7 +435,7 @@ Objetivo: Expor o core por React como peer opcional e equivalente aos demais ren
 <tr>
 <td rowspan="2">Implementacao</td>
 <td>Mapear props/eventos/children sem compartilhar runtime Preact</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Isolar tipos e entrypoint React</td>
@@ -491,7 +491,7 @@ Objetivo: Desacoplar icones do core e oferecer fallback, implementacao manual e 
 <tr>
 <td rowspan="2">Contrato</td>
 <td>Definir nome acessivel, renderer, erro e fallback</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Implementar provider Font Awesome em entrypoint separado</td>
@@ -519,7 +519,7 @@ Objetivo: Integrar primitives WebAwesome por provider substituivel sem dependenc
 <tr>
 <td rowspan="2">Provider</td>
 <td>Mapear primitives aplicaveis e fallback nativo</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Implementar registro, carregamento e falha controlados</td>
@@ -547,7 +547,7 @@ Objetivo: Aprimorar maquinas de estado/interacao com ZagJS sem substituir o esta
 <tr>
 <td rowspan="2">Adapter</td>
 <td>Mapear menus, foco e expansao ao contrato neutro</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Implementar lifecycle e dispose isolados</td>
@@ -575,7 +575,7 @@ Objetivo: Oferecer classes/tokens DaisyUI/Tailwind opcionais sem alterar o funci
 <tr>
 <td rowspan="2">Integracao</td>
 <td>Mapear tokens/classes para o contrato tematico</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Isolar plugin, merge e variants em entrypoint proprio</td>
@@ -631,7 +631,7 @@ Objetivo: Publicar entradas condicionais independentes para core, adapters, prov
 <tr>
 <td rowspan="2">Superficie publica</td>
 <td>Definir exports, types, files, peers opcionais e sideEffects</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Emitir declaracoes sem tipos acidentais de integracao</td>
@@ -696,7 +696,7 @@ Objetivo: Proteger composicao, props, aliases, classes, hooks, erros e acessibil
 <tr>
 <td rowspan="2">Qualidade</td>
 <td>Definir cobertura e mutacao proporcional</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Integrar ao check sem compartilhar estado entre casos</td>
@@ -771,7 +771,7 @@ Objetivo: Criar harness reutilizavel que compare o SVG, temas, breakpoints, nest
 <tr>
 <td rowspan="2">Harness</td>
 <td>Definir fixtures, snapshots e criterios sem pixel-lock fragil</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Automatizar 320, 480, 768 e 1024 px, claro/escuro</td>
@@ -939,7 +939,7 @@ Objetivo: Implementar release de versao, pacote, tag e assets separado da public
 <tr>
 <td rowspan="2">Processo</td>
 <td>Definir versionamento, changelog, notas, hooks e rollback</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td>Configurar workflow/credenciais sem segredo persistido</td>

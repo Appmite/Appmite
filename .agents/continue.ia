@@ -61,11 +61,11 @@ verificacao=agent:rcf retornou RCF_OK para RCF.md com matriz completa, papeis, p
 verificacao=git diff --check sem erro; busca dirigida confirmou WebAwesome, ZagJS, cenarios com/sem e perfis no RCF e README.
 proximo=Iniciar FT-002 para separar core, adaptadores e providers antes de materializar a matriz independente da FT-006.
 
-FT-002|nome=Fronteira e API do nucleo portavel|escopo=Tecnico|objetivo=Definir e materializar somente a fronteira publica neutra do core, classificando contratos sem tipos obrigatorios de framework/provider.|prioridade=critica|status=pendente|dependencia=FT-011,FT-012
-1/2 Contrato publico neutro [pendente]
-  1/3 Caracterizar exports, seletores, atributos e aliases atuais [pendente]
-  2/3 Classificar core, adapter, provider, theme e utility [pendente]
-  3/3 Definir tipos e erros sem Preact, React, Vite ou provider [pendente]
+FT-002|nome=Fronteira e API do nucleo portavel|escopo=Tecnico|objetivo=Definir e materializar somente a fronteira publica neutra do core, classificando contratos sem tipos obrigatorios de framework/provider.|prioridade=critica|status=em_andamento|dependencia=FT-011,FT-012|inicio=20261226.000000
+1/2 Contrato publico neutro [concluido]
+  1/3 Caracterizar exports, seletores, atributos e aliases atuais [concluido]
+  2/3 Classificar core, adapter, provider, theme e utility [concluido]
+  3/3 Definir tipos e erros sem Preact, React, Vite ou provider [concluido]
 2/2 Fronteira verificavel [pendente]
   1/3 Materializar entrypoint interno do core sem implementar adapters [pendente]
   2/3 Preservar compatibilidade por facade/alias versionado [pendente]
@@ -81,10 +81,10 @@ FT-003|nome=Orquestracao de targets seletivos|escopo=Tecnico|objetivo=Gerar os t
   2/3 Medir conteudo, dependencias, bytes e hashes [pendente]
   3/3 Provar build limpo e reprodutivel [pendente]
 
-FT-004|nome=Demo canonica compartilhada|escopo=Tecnico|objetivo=Entregar a demo leve que reutiliza fixtures e cobre integralmente a arquitetura SVG, temas e integracoes sem incorporar a publicacao Pages.|prioridade=alta|status=pendente|dependencia=FT-003,FT-017,FT-018,FT-019,FT-020,FT-021,FT-022,FT-023,FT-032
-1/3 Experiencia e cobertura [pendente]
-  1/3 Definir casos de composicao e subaplicativos aninhados [pendente]
-  2/3 Definir tema claro/escuro e alternancia acessivel [pendente]
+FT-004|nome=Demo canonica compartilhada|escopo=Tecnico|objetivo=Entregar a demo leve que reutiliza fixtures e cobre integralmente a arquitetura SVG, temas e integracoes sem incorporar a publicacao Pages.|prioridade=alta|status=em_andamento|dependencia=FT-003,FT-017,FT-018,FT-019,FT-020,FT-021,FT-022,FT-023,FT-032|inicio=20261226.000000
+1/3 Experiencia e cobertura [em andamento]
+  1/3 Definir casos de composicao e subaplicativos aninhados [concluido]
+  2/3 Definir tema claro/escuro e alternancia acessivel [concluido]
   3/3 Vincular repositorio e pacote NPM quando publicado [pendente]
 2/3 Implementacao da demo [pendente]
   1/3 Construir pagina e demo com assets seletivos [pendente]
@@ -95,15 +95,15 @@ FT-004|nome=Demo canonica compartilhada|escopo=Tecnico|objetivo=Entregar a demo 
   2/3 Validar HTML e assets em servidor local [pendente]
   3/3 Sincronizar README, RCF e memoria [pendente]
 
-FT-006|nome=Infraestrutura da matriz independente|escopo=Tecnico|objetivo=Organizar manifesto, fixtures e isolamento de instalacao reutilizaveis para toda combinacao oficial, sem implementar cada adapter/provider nesta FT.|prioridade=critica|status=pendente|dependencia=FT-002,FT-012,FT-026
+FT-006|nome=Infraestrutura da matriz independente|escopo=Tecnico|objetivo=Organizar manifesto, fixtures e isolamento de instalacao reutilizaveis para toda combinacao oficial, sem implementar cada adapter/provider nesta FT.|prioridade=critica|status=em_andamento|dependencia=FT-002,FT-012,FT-026|inicio=20261226.000000
 1/3 Infraestrutura compartilhada [pendente]
   1/3 Definir manifesto executavel da matriz de compatibilidade [pendente]
   2/3 Criar fixtures e validadores reutilizaveis [pendente]
   3/3 Isolar dependencias opcionais por cenario [pendente]
-2/3 Contratos de ambientes oficiais [pendente]
-  1/3 Declarar Vanilla JavaScript, TypeScript e Sass sem framework [pendente]
-  2/3 Declarar Vite sem framework, com React e com Preact [pendente]
-  3/3 Declarar com e sem DaisyUI, Font Awesome, Web Awesome e Zag.js [pendente]
+2/3 Contratos de ambientes oficiais [concluido]
+  1/3 Declarar Vanilla JavaScript, TypeScript e Sass sem framework [concluido]
+  2/3 Declarar Vite sem framework, com React e com Preact [concluido]
+  3/3 Declarar com e sem DaisyUI, Font Awesome, Web Awesome e Zag.js [concluido]
 3/3 Aceite e demonstracao [pendente]
   1/3 Provar fallback sem provider de icones [pendente]
   2/3 Integrar matriz aos comandos de teste sem falso positivo [pendente]
@@ -165,10 +165,10 @@ FT-010|nome=Segregacao das raizes arquiteturais|escopo=Tecnico|objetivo=Separar 
   1/2 Atualizar aliases/scripts sem paths fantasmas [pendente]
   2/2 Provar que fonte interna nao vaza ao target [pendente]
 
-FT-011|nome=Fronteira do submodulo jcemTS|escopo=Tecnico|objetivo=Eliminar o ciclo jcemUI-jcemTS e tornar a dependencia unidirecional, versionada e reproduzivel.|prioridade=critica|status=pendente|dependencia=FT-010
-1/2 Contrato de dependencia [pendente]
-  1/2 Classificar utilitarios importados e imports reversos @ext [pendente]
-  2/2 Definir extracao, adapter ou API neutra [pendente]
+FT-011|nome=Fronteira do submodulo jcemTS|escopo=Tecnico|objetivo=Eliminar o ciclo jcemUI-jcemTS e tornar a dependencia unidirecional, versionada e reproduzivel.|prioridade=critica|status=em_andamento|dependencia=FT-010|inicio=20261226.000000
+1/2 Contrato de dependencia [concluido]
+  1/2 Classificar utilitarios importados e imports reversos @ext [concluido]
+  2/2 Definir extracao, adapter ou API neutra [concluido]
 2/2 Convergencia [pendente]
   1/2 Limpar .gitmodules e fixar commit/clone do submodulo [pendente]
   2/2 Provar dependencia unidirecional em clone limpo [pendente]
@@ -189,13 +189,13 @@ FT-013|nome=Esqueleto DOM e Vanilla|escopo=Tecnico|objetivo=Implementar o esquel
   1/2 Preservar zonas, ordem, seletores e ausencia de scroll interno [pendente]
   2/2 Provar consumo JavaScript/TypeScript/Sass sem framework [pendente]
 
-FT-014|nome=Composicao, nesting e escopos|escopo=Tecnico|objetivo=Validar ordem, XOR, agrupamento, heranca e isolamento de PageZone sem mutar entradas do consumidor.|prioridade=critica|status=pendente|dependencia=FT-013
+FT-014|nome=Composicao, nesting e escopos|escopo=Tecnico|objetivo=Validar ordem, XOR, agrupamento, heranca e isolamento de PageZone sem mutar entradas do consumidor.|prioridade=critica|status=em_andamento|dependencia=FT-013|inicio=20261226.000000
 1/2 Regras estruturais [pendente]
   1/2 Implementar validador e severidades configuraveis [pendente]
   2/2 Implementar IDs/escopos e nesting herdado/sobrescrito [pendente]
-2/2 Compatibilidade [pendente]
+2/2 Compatibilidade [em andamento]
   1/2 Preservar aliases e diagnosticos acionaveis [pendente]
-  2/2 Caracterizar seletores/atributos e nao mutacao [pendente]
+  2/2 Caracterizar seletores/atributos e nao mutacao [concluido]
 
 FT-015|nome=Tokens Sass e temas neutros|escopo=Tecnico|objetivo=Consolidar uma fonte Sass e Custom Properties publicas para temas claro/escuro sem DaisyUI/Tailwind obrigatorios.|prioridade=critica|status=pendente|dependencia=FT-013
 1/2 Contrato tematico [pendente]
@@ -213,17 +213,17 @@ FT-016|nome=Interacao nativa e acessibilidade|escopo=Tecnico|objetivo=Implementa
   1/2 Validar teclado, toque, contraste e reducao de movimento [pendente]
   2/2 Provar degradacao sem JavaScript opcional [pendente]
 
-FT-017|nome=Adapter Preact|escopo=Tecnico|objetivo=Expor o core por Preact como peer opcional sem divergir DOM, API ou estilos.|prioridade=alta|status=pendente|dependencia=FT-016
-1/2 Implementacao [pendente]
-  1/2 Mapear props/eventos/children para contratos do core [pendente]
+FT-017|nome=Adapter Preact|escopo=Tecnico|objetivo=Expor o core por Preact como peer opcional sem divergir DOM, API ou estilos.|prioridade=alta|status=em_andamento|dependencia=FT-016|inicio=20261226.000000
+1/2 Implementacao [em andamento]
+  1/2 Mapear props/eventos/children para contratos do core [concluido]
   2/2 Preservar facade e aliases do adapter legado [pendente]
 2/2 Aceite [pendente]
   1/2 Comparar DOM/seletores/estados com Vanilla [pendente]
   2/2 Provar pacote sem Preact quando entrada nao selecionada [pendente]
 
-FT-018|nome=Adapter React|escopo=Tecnico|objetivo=Expor o core por React como peer opcional e equivalente aos demais renderizadores.|prioridade=alta|status=pendente|dependencia=FT-016
-1/2 Implementacao [pendente]
-  1/2 Mapear props/eventos/children sem compartilhar runtime Preact [pendente]
+FT-018|nome=Adapter React|escopo=Tecnico|objetivo=Expor o core por React como peer opcional e equivalente aos demais renderizadores.|prioridade=alta|status=em_andamento|dependencia=FT-016|inicio=20261226.000000
+1/2 Implementacao [em andamento]
+  1/2 Mapear props/eventos/children sem compartilhar runtime Preact [concluido]
   2/2 Isolar tipos e entrypoint React [pendente]
 2/2 Aceite [pendente]
   1/2 Comparar DOM/seletores/estados com Vanilla [pendente]
@@ -237,33 +237,33 @@ FT-019|nome=Ponte opcional Vite|escopo=Tecnico|objetivo=Adaptar Vite ao contrato
   1/2 Provar Vite sem framework, com React e com Preact [pendente]
   2/2 Provar core/consumidor sem Vite [pendente]
 
-FT-020|nome=Provider de icones e Font Awesome|escopo=Tecnico|objetivo=Desacoplar icones do core e oferecer fallback, implementacao manual e Font Awesome seletivo.|prioridade=alta|status=pendente|dependencia=FT-016
-1/2 Contrato [pendente]
-  1/2 Definir nome acessivel, renderer, erro e fallback [pendente]
+FT-020|nome=Provider de icones e Font Awesome|escopo=Tecnico|objetivo=Desacoplar icones do core e oferecer fallback, implementacao manual e Font Awesome seletivo.|prioridade=alta|status=em_andamento|dependencia=FT-016|inicio=20261226.000000
+1/2 Contrato [em andamento]
+  1/2 Definir nome acessivel, renderer, erro e fallback [concluido]
   2/2 Implementar provider Font Awesome em entrypoint separado [pendente]
 2/2 Aceite [pendente]
   1/2 Provar com/sem Font Awesome e sem provider [pendente]
   2/2 Medir somente icones/estilos selecionados [pendente]
 
-FT-021|nome=Provider WebAwesome|escopo=Tecnico|objetivo=Integrar primitives WebAwesome por provider substituivel sem dependencia obrigatoria no core.|prioridade=alta|status=pendente|dependencia=FT-016
-1/2 Provider [pendente]
-  1/2 Mapear primitives aplicaveis e fallback nativo [pendente]
+FT-021|nome=Provider WebAwesome|escopo=Tecnico|objetivo=Integrar primitives WebAwesome por provider substituivel sem dependencia obrigatoria no core.|prioridade=alta|status=em_andamento|dependencia=FT-016|inicio=20261226.000000
+1/2 Provider [em andamento]
+  1/2 Mapear primitives aplicaveis e fallback nativo [concluido]
   2/2 Implementar registro, carregamento e falha controlados [pendente]
 2/2 Aceite [pendente]
   1/2 Provar com/sem WebAwesome em instalacoes separadas [pendente]
   2/2 Impedir download/runtime implicito sem configuracao [pendente]
 
-FT-022|nome=Adapter ZagJS|escopo=Tecnico|objetivo=Aprimorar maquinas de estado/interacao com ZagJS sem substituir o estado basico nativo.|prioridade=alta|status=pendente|dependencia=FT-016
-1/2 Adapter [pendente]
-  1/2 Mapear menus, foco e expansao ao contrato neutro [pendente]
+FT-022|nome=Adapter ZagJS|escopo=Tecnico|objetivo=Aprimorar maquinas de estado/interacao com ZagJS sem substituir o estado basico nativo.|prioridade=alta|status=em_andamento|dependencia=FT-016|inicio=20261226.000000
+1/2 Adapter [em andamento]
+  1/2 Mapear menus, foco e expansao ao contrato neutro [concluido]
   2/2 Implementar lifecycle e dispose isolados [pendente]
 2/2 Aceite [pendente]
   1/2 Provar equivalencia com/sem ZagJS [pendente]
   2/2 Impedir tipos/dependencias ZagJS no core [pendente]
 
-FT-023|nome=Integracao DaisyUI e Tailwind|escopo=Tecnico|objetivo=Oferecer classes/tokens DaisyUI/Tailwind opcionais sem alterar o funcionamento e estilo minimo do core.|prioridade=alta|status=pendente|dependencia=FT-015
-1/2 Integracao [pendente]
-  1/2 Mapear tokens/classes para o contrato tematico [pendente]
+FT-023|nome=Integracao DaisyUI e Tailwind|escopo=Tecnico|objetivo=Oferecer classes/tokens DaisyUI/Tailwind opcionais sem alterar o funcionamento e estilo minimo do core.|prioridade=alta|status=em_andamento|dependencia=FT-015|inicio=20261226.000000
+1/2 Integracao [em andamento]
+  1/2 Mapear tokens/classes para o contrato tematico [concluido]
   2/2 Isolar plugin, merge e variants em entrypoint proprio [pendente]
 2/2 Aceite [pendente]
   1/2 Provar com/sem DaisyUI e Tailwind [pendente]
@@ -277,9 +277,9 @@ FT-024|nome=Identidade, dependencias e lock do pacote|escopo=Tecnico|objetivo=Co
   1/2 Versionar lock compativel e validar instalacao limpa [pendente]
   2/2 Preservar campos gerenciados de agentsGovernance [pendente]
 
-FT-025|nome=Entrypoints, tipos e exports publicos|escopo=Tecnico|objetivo=Publicar entradas condicionais independentes para core, adapters, providers, themes e utilities.|prioridade=alta|status=pendente|dependencia=FT-017,FT-018,FT-019,FT-020,FT-021,FT-022,FT-023,FT-024
-1/2 Superficie publica [pendente]
-  1/2 Definir exports, types, files, peers opcionais e sideEffects [pendente]
+FT-025|nome=Entrypoints, tipos e exports publicos|escopo=Tecnico|objetivo=Publicar entradas condicionais independentes para core, adapters, providers, themes e utilities.|prioridade=alta|status=em_andamento|dependencia=FT-017,FT-018,FT-019,FT-020,FT-021,FT-022,FT-023,FT-024|inicio=20261226.000000
+1/2 Superficie publica [em andamento]
+  1/2 Definir exports, types, files, peers opcionais e sideEffects [concluido]
   2/2 Emitir declaracoes sem tipos acidentais de integracao [pendente]
 2/2 Compatibilidade [pendente]
   1/2 Preservar aliases com deprecacao versionada [pendente]
@@ -293,12 +293,12 @@ FT-026|nome=Scripts e gates multiplataforma reais|escopo=Tecnico|objetivo=Fazer 
   1/2 Exigir contagens nao nulas e falhar em zero cobertura indevida [pendente]
   2/2 Provar execucao local Windows e CI Linux [pendente]
 
-FT-027|nome=Testes unitarios e de componente|escopo=Tecnico|objetivo=Proteger composicao, props, aliases, classes, hooks, erros e acessibilidade do core/componentes.|prioridade=critica|status=pendente|dependencia=FT-016,FT-026
+FT-027|nome=Testes unitarios e de componente|escopo=Tecnico|objetivo=Proteger composicao, props, aliases, classes, hooks, erros e acessibilidade do core/componentes.|prioridade=critica|status=em_andamento|dependencia=FT-016,FT-026|inicio=20261226.000000
 1/2 Caracterizacao [pendente]
   1/2 Cobrir comportamento publico conciliavel antes da migracao [pendente]
   2/2 Cobrir invalidos, fallbacks e isolamento [pendente]
-2/2 Qualidade [pendente]
-  1/2 Definir cobertura e mutacao proporcional [pendente]
+2/2 Qualidade [em andamento]
+  1/2 Definir cobertura e mutacao proporcional [concluido]
   2/2 Integrar ao check sem compartilhar estado entre casos [pendente]
 
 FT-028|nome=Indexadores seletivos e deterministicos|escopo=Tecnico|objetivo=Corrigir geracao de icones, tipos e import map por roots/entradas declarados, sem escrita em fonte manual.|prioridade=alta|status=pendente|dependencia=FT-020,FT-025,FT-026
@@ -317,9 +317,9 @@ FT-030|nome=Targets bundle, offline e politica de assets|escopo=Tecnico|objetivo
   1/2 Provar bundle com rede declarada e offline sem rede [pendente]
   2/2 Medir banda, duplicacao e fallbacks [pendente]
 
-FT-032|nome=Validacao visual, responsiva e acessivel|escopo=Tecnico|objetivo=Criar harness reutilizavel que compare o SVG, temas, breakpoints, nesting, foco, toque e overflow.|prioridade=alta|status=pendente|dependencia=FT-006,FT-016,FT-027
-1/2 Harness [pendente]
-  1/2 Definir fixtures, snapshots e criterios sem pixel-lock fragil [pendente]
+FT-032|nome=Validacao visual, responsiva e acessivel|escopo=Tecnico|objetivo=Criar harness reutilizavel que compare o SVG, temas, breakpoints, nesting, foco, toque e overflow.|prioridade=alta|status=em_andamento|dependencia=FT-006,FT-016,FT-027|inicio=20261226.000000
+1/2 Harness [em andamento]
+  1/2 Definir fixtures, snapshots e criterios sem pixel-lock fragil [concluido]
   2/2 Automatizar 320, 480, 768 e 1024 px, claro/escuro [pendente]
 2/2 Aceite [pendente]
   1/2 Validar teclado, foco, toque e reducao de movimento [pendente]
@@ -365,9 +365,9 @@ FT-038|nome=Documentacao de uso e API|escopo=Tecnico|objetivo=Sincronizar README
   1/2 Executar exemplos como testes de consumidor [pendente]
   2/2 Remover duplicacao normativa e links inexistentes [pendente]
 
-FT-039|nome=Versionamento e release da biblioteca|escopo=Tecnico|objetivo=Implementar release de versao, pacote, tag e assets separado da publicacao Pages.|prioridade=media|status=pendente|dependencia=FT-033,FT-035,FT-036,FT-038
-1/2 Processo [pendente]
-  1/2 Definir versionamento, changelog, notas, hooks e rollback [pendente]
+FT-039|nome=Versionamento e release da biblioteca|escopo=Tecnico|objetivo=Implementar release de versao, pacote, tag e assets separado da publicacao Pages.|prioridade=media|status=em_andamento|dependencia=FT-033,FT-035,FT-036,FT-038|inicio=20261226.000000
+1/2 Processo [em andamento]
+  1/2 Definir versionamento, changelog, notas, hooks e rollback [concluido]
   2/2 Configurar workflow/credenciais sem segredo persistido [pendente]
 2/2 Aceite [pendente]
   1/2 Ensaiar dry-run e release beta verificavel [pendente]
@@ -399,3 +399,9 @@ verificacao=agent:verify ainda bloqueado no cabecalho de archive.js antes da cis
 verificacao=RCF_OK. Anexo global preserva integralmente a origem desde o antigo paragrafo 15. TODO.ia.md preservado. Estudo de composicao em docs/estudo-composicao.md e SVG com seis casos. Verificacao de links e 37 FTs herdadas.
 verificacao=Estudo de componentes df43861 comprova CSS minificado de MenuX identico. ButtonX.scss falha no mesmo import na origem e destino. PageZone altera left.className e a chamada externa admite conteudo misto. Estudo boothtml registra resolucao prematura e contingencia com erro.
 proximo=Manter corte funcional pendente. Revalidar FT-009 no consumidor e registrar autonomia, equivalencia e aprovacao antes de alterar os caminhos legados. FT-040 exige o corte de FT-041 antes do aceite global.
+decisao=Revisao documental autorizada em 20261226 transversal a 15 FTs. Dependencias e precedencias funcionais preservadas. Etapa documental concluida nao autoriza implementar ou cortar caminhos.
+verificacao=FT-002/011/014, docs/fronteiras.md e docs/estudo-composicao.md em 2b69f20. Inventario de tipos, grafia, escopos e fronteiras. Em 484 casos a ordem confere. Ha mutacao em 12 de 12 entradas aceitas com lateral. Caracterizacao concluida, correcao pendente.
+verificacao=FT-004/006/032, 69b66dd e 2b69f20. Casos e matriz declarados, 96 quadros PDF e 768 vinculos internos verificados. Sem aprovacao de prototipo, liberacao de fase individual ou prova do runtime.
+verificacao=FT-017/018/020/021/022/023/025/027/039 em docs/fronteiras.md. Mapeamentos, politica de pacote, cobertura e retorno definidos. Consumidores, CI e publicacao ainda pendentes.
+verificacao=RCF-transversal 036e99c, 42dc99d e 69c7a3a. Especializacoes de componentes 9d40592, boothtml e5f8403, site 5428cf6, docs_site 1f148f8 e cdn 8e8efad. O corte da FT-041 depende da autonomia comprovada.
+proximo=Preservar FT-009, FT-040 e FT-041 abertas. Nao implementar. Aguardar aprovacao do conjunto e autorizacao especifica antes de evolucao funcional.
