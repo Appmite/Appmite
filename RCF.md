@@ -202,6 +202,8 @@ Hover, active, focus, checked, expanded/collapsed, transição e animação DEVE
 
 ### 5.3 Temas
 
+Aplicar o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md) à FT-015. Apenas os dois padrões e seus modos integram o projeto. A agregação por target do §6 abrange somente recursos do produto. Cada tema adicional é um arquivo CSS externo independente, com ambos os modos, sob gestão do consumidor. Preservar as propriedades públicas alcançáveis mesmo na ausência desse arquivo durante o build. Os padrões de produto sob §4 não armazenam temas do consumidor.
+
 A biblioteca e a demo DEVEM demonstrar cada composição nas quatro combinações de tema e modo de G5, com escopo próprio por subaplicativo. O alternador da demo DEVE usar ícone compreensível, nome acessível, foco visível, clique/toque e `aria-pressed` ou semântica equivalente. Preferência do consumidor define persistência; ausência de autorização NÃO permite cookie/storage implícito.
 
 ### 5.4 Acessibilidade
@@ -366,8 +368,22 @@ Aplicar o [mapa de contratos e migração](docs/fronteiras.md) ao layout. Vincul
 
 No [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md), identificar o quadro de conjunto e contrastar a região com os [tipos e valores verificados](docs/inventario.md). Em cada transformação preservar ordem lógica, foco recuperável, identidade de cada subaplicação e saída da superfície bidimensional. A [comparação visual de áreas amplas e estreitas](docs/adaptacao.svg) fornece casos de ensaio. Interceptar o caso inválido antes de publicar a árvore, incluindo o XOR interno. A classe de interesse do consumidor não pode desaparecer silenciosamente. Ao agrupar um descritor, identificar seu tipo explicitamente e manter um caminho de compatibilidade para o reconhecimento legado. Não decidir a natureza de um componente desconhecido somente pela presença de onClick.
 
-### 17.1 Escolhas mínimas e direção
+#### Escolhas mínimas e direção
 
 Seguir o [percurso de composição e aceitação visual](docs/contrato-visual.md). O exemplo mínimo não exige tema, provedor, roteador ou registro de todas as regiões opcionais. Para cada perfil, declarar a política de §2.3 antes da montagem. Na composição assistida, agrupar a sequência sem alterar a entrada ou trocar as ações de ordem. No modo estrito, rejeitar a ambiguidade antes de qualquer efeito. Não fundir duas sequências separadas por conteúdo livre nem agrupar outra vez dentro de NavIcon.
 
 Preservar coordenadas físicas explicitamente contratadas no perfil legado. No contrato lógico, início e fim seguem a direção local. A correspondência de nomes legados com o novo perfil exige mapeamento declarado, optativo e versionado. Recusar atribuições contraditórias para a mesma região. Posicionamento não altera a ordem lógica de leitura nem o titular do estado. Testar pai LTR com filho RTL e o inverso, inclusive recolhimento e retorno de foco. Limitar a folha de documento ao perfil expressamente escolhido. O consumo de uma região não pode aplicar reset ao hospedeiro.
+
+### 17.2 Regiões para temas plenos
+
+Consolidar a estrutura da FT-013 antes de fixar os pontos de apresentação da FT-015. Para cada perfil publicar quais regiões lógicas têm representação estilizada estável, onde começa um novo escopo e quais arranjos são possíveis sem mudar o HTML. Um adaptador que achata regiões precisa demonstrar as mesmas capacidades anunciadas. Sem essa prova, restringir o suporte declarado. A árvore de §2 permanece sob controle do layout.
+
+| Região | Liberdade de composição | Condição de recusa |
+|---|---|---|
+| PageZone | malha local, largura útil, intervalos e fundos | aplicar reset ao documento, invadir filho com base própria ou alterar escolha de outra raiz |
+| HeaderZone e HeaderBar | distribuir as zonas existentes em uma ou mais faixas, ajustar alinhamento e espaço | mover comando para outro grupo lógico, trocar ordem de teclado ou ocultar ação sem acesso equivalente |
+| EnclosureContent e NavIcon | dimensionar laterais, ajustar margem e apresentação dos estados permitidos | simular expansão só por aparência, introduzir sobreposição que bloqueia saída ou substituir gestão de foco |
+| ContentWrapper | área disponível e limites de leitura no contêiner real | mudar o XOR, inserir região ausente ou atravessar a fronteira de composição recursiva |
+| FooterZone | ritmo, separadores e empilhamento das partes já presentes | cobrir foco, reordenar leitura ou exigir rodapé onde foi omitido |
+
+Ensaiar a mesma instância larga, estreita e aninhada com conteúdo já editado. Trocar identidade e modo nos dois sentidos e retirar a folha. Verificar o mesmo nó de foco, valores, vínculos, posição recuperável e retorno após fechar painel deslocado. Consultar [reuso por componente](https://github.com/Appmite/componentes/blob/dev/REUTILIZACAO.md) para conteúdo hospedado. O layout fornece contexto, não redefine estados ou partes privadas de controles.
