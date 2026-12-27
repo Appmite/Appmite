@@ -17,7 +17,7 @@ Os três pares de texto superam 4,5 em cada contexto. A borda decorativa fica ab
 
 ## Especificação da revisão editável
 
-Separar o arquivo de trabalho do consumidor. Reservar páginas para índice e revisão, fundamentos, conjunto, componentes por titular e percursos de validação. Nomear o quadro por produto, revisão, tema, modo, tamanho, região e estado. Ligar origem, destino, ação de retorno e referência da regra. Registrar as interações de teclado, toque e leitor de tela em anotações próprias. Preservar a versão revisada ao abrir uma candidata. A falta de quadros editáveis permanece uma pendência.
+As regras de autoria foram transferidas para [G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md). Os [quadros vetoriais editáveis](estudio/README.md) cobrem a revisão de conjunto. A equivalência de autoria e interação com o Figma ainda não foi demonstrada.
 
 | Operação | Cobertura do estudo | Conferência antes da aprovação |
 |---|---|---|
@@ -29,7 +29,7 @@ Separar o arquivo de trabalho do consumidor. Reservar páginas para índice e re
 | Alternar tema, modo e tamanho | 12 sequências | Estado persistente só quando permitido, herança e substituição local, rotação, contraste forçado, ampliação, movimento reduzido e teclado virtual. |
 | Compor regiões livres e conectar filhos | Diagramas, ensaio e TODO | Verificar as combinações não representadas no PDF, comandos recusados, resposta expirada, isolamento e retorno após descarte. |
 
-Para ações críticas em toque projetar área confortável de 44 × 44 pixels CSS ou mais. Auditar o [mínimo AA de 24 × 24 e suas exceções](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) sem deduzir dimensão física a partir do PDF. Em ajuda, seguir o [critério para conteúdo adicional](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html). Não esconder uma instrução indispensável em tooltip. A aprovação do conjunto deve nomear o que foi visto e quais lacunas impedem a fase seguinte.
+Aplicar as dimensões, exceções e critérios de ajuda do [protocolo comum](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md). No estúdio SVG, conferir o acesso ao quadro 17 pelo rodapé. As medidas da paleta acima pertencem a este produto.
 
 ## Caso de decisão de plataforma
 

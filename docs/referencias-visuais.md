@@ -19,3 +19,15 @@ Revisão individual e conjunta de [Appmite #1](https://github.com/Appmite/Appmit
 Os três primeiros anexos separam estrutura persistente de painéis temporários. Os três seguintes exigem omissão de regiões e composição assimétrica. Os últimos três exigem coordenação de conteúdos que têm foco e geometria próprios. Em todos eles a página hospedeira continua dona da navegação global. O tamanho de uma região e a autoridade sobre uma ação são dimensões diferentes.
 
 O modelo atual reconhece centro obrigatório e ordem externa. A chamada isolada de PageZone aceita mistura interna e altera a configuração lateral, conforme o [ensaio](estudo-composicao.md). O perfil atual também usa uma altura mínima de janela e identidade direta de componente. Permanecem sem prova a portabilidade, o isolamento de painéis, a adaptação aninhada e a navegação por teclado. As imagens não resolvem essas lacunas. Usar também artigo sem barras, workspace sem laterais e página com duas montagens em paralelo como controles contra especialização excessiva.
+
+## Alternativas que extrapolam os anexos
+
+![Três pares de arranjos em áreas amplas e estreitas](adaptacao.svg)
+
+| Entrada descritiva do consumidor | Composição esperada e variação | Caso que reprova |
+|---|---|---|
+| Mapa com busca, ferramentas e rota, sem faixas globais | Centro com superfície externa, busca e ações em grupos ancorados, itinerário textual irmão da superfície. Colocar ações em fluxo quando as âncoras se cruzarem. | Exigir zoom do documento para sair do mapa ou esconder o itinerário. |
+| Artigo de abertura assimétrica, sem laterais | Um centro, título, figura com legenda e texto. Redistribuir em duas faixas de alturas independentes com a mesma ordem semântica. | Legenda separada da figura ou mudança da posição do texto na leitura assistida. |
+| Manual com índice e leitor autônomos | Um centro com compositor de duas regiões, cada qual recebendo uma página. Reduzir o índice a uma abertura explícita preservando a posição de leitura. | Declarar páginas como irmãs diretas no mesmo slot ou recomeçar a sessão ao recolher. |
+
+As três variações não criam tipos de página. Para expressá-las bastam as opções de presença de região, conteúdo, alinhamento, limite intrínseco e estratégia de redução. Agrupamento e dimensões automáticas devem poder ser substituídos localmente, sem recriar o contrato inteiro. Em mapa e artigo a ordem lógica permanece estável quando a geometria muda. Na aplicação aninhada a identidade permanece estável quando a representação da navegação muda.

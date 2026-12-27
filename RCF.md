@@ -363,3 +363,7 @@ A [galeria de casos](docs/estudo-composicao.md) é ilustrativa. O diagrama de §
 ## 17. Fronteiras verificáveis
 
 Aplicar o [mapa de contratos e migração](docs/fronteiras.md) ao layout. Vincular C1, C2 e C4 globais à árvore e às intenções por escopo, C3, C6 e C7 à [galeria e ao protótipo](docs/prototipos/README.md), C5 à preservação de associação e ordem dos controles hospedados e C8 às entradas por perfil. O [ensaio de 484 combinações](docs/estudo-composicao.md) fundamenta a ordem de §2 e evidencia uma violação de §16. Bloquear remoção de caminhos até comprovar preservação da entrada, seleção independente e compatibilidade. Nenhuma parte deste mapa cria suporte publicado.
+
+### 17.1 Revisão de composição
+
+No [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md), identificar o quadro de conjunto e contrastar a região com os [tipos e valores verificados](docs/inventario.md). Em cada transformação preservar ordem lógica, foco recuperável, identidade de cada subaplicação e saída da superfície bidimensional. A [comparação visual de áreas amplas e estreitas](docs/adaptacao.svg) fornece casos de ensaio. Interceptar o caso inválido antes de publicar a árvore, incluindo o XOR interno. A classe de interesse do consumidor não pode desaparecer silenciosamente. Ao agrupar um descritor, identificar seu tipo explicitamente e manter um caminho de compatibilidade para o reconhecimento legado. Não decidir a natureza de um componente desconhecido somente pela presença de onClick.
