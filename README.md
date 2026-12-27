@@ -380,3 +380,7 @@ Mozilla Public License 2.0 — consulte [LICENSE](LICENSE).
 ## Protótipo editável de conjunto
 
 [Explorar o Estúdio de projetos](docs/prototipos/estudio/README.md) com formulários, calendário, leitura de dados, falha e recuperação em quatro contextos visuais. A prévia não representa uma release.
+
+### Termos dos desenhos e catálogo
+
+O [catálogo de componentes](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md) identifica ButtonX por E001 e MenuX por E003. As grafias VHStackHeader e outras anotações da hierarquia ilustram grupos ou posições. Usar o §2 do [RCF](RCF.md) para os nomes e cardinalidades de contrato. A regra #1 descreve o resultado final da composição. A entrada com ações consecutivas segue a política de agrupamento ou rejeição de §17.1. Nenhuma categoria de controles exige instalar o catálogo inteiro.
