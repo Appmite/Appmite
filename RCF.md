@@ -309,9 +309,7 @@ Pacote NPM DEVE declarar nome real, descrição AppmiteUI, versão, licença MPL
 
 ## 11. Observabilidade, erros e segurança
 
-Logger configurável centraliza warn/error de desenvolvimento. Biblioteca NÃO DEVE emitir `console` arbitrário em produção, registrar segredo/conteúdo do consumidor, executar `eval` de entrada externa ou injetar HTML não confiável. Diagnóstico DEVE identificar componente, escopo, violação e correção; modo estrito PODE transformar violação estrutural em erro.
-
-Hooks e configuração externa DEVEM ser validados antes do uso. Provider que falhar DEVE degradar para equivalente configurado, conteúdo textual/acessível ou erro controlado; nunca travar indefinidamente a página.
+Aplicar integralmente C1.1 dos [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md), que recebeu este §11. Para o layout indicar a região e a regra de composição afetadas sem serializar os filhos, seus valores ou a configuração recebida. Preservar a árvore válida quando uma extensão opcional falhar. Uma ligação hierárquica inválida não concede autoridade por fallback.
 
 ## 12. Validação e critérios de aceite
 
@@ -367,3 +365,9 @@ Aplicar o [mapa de contratos e migração](docs/fronteiras.md) ao layout. Vincul
 ### 17.1 Revisão de composição
 
 No [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md), identificar o quadro de conjunto e contrastar a região com os [tipos e valores verificados](docs/inventario.md). Em cada transformação preservar ordem lógica, foco recuperável, identidade de cada subaplicação e saída da superfície bidimensional. A [comparação visual de áreas amplas e estreitas](docs/adaptacao.svg) fornece casos de ensaio. Interceptar o caso inválido antes de publicar a árvore, incluindo o XOR interno. A classe de interesse do consumidor não pode desaparecer silenciosamente. Ao agrupar um descritor, identificar seu tipo explicitamente e manter um caminho de compatibilidade para o reconhecimento legado. Não decidir a natureza de um componente desconhecido somente pela presença de onClick.
+
+### 17.1 Escolhas mínimas e direção
+
+Seguir o [percurso de composição e aceitação visual](docs/contrato-visual.md). O exemplo mínimo não exige tema, provedor, roteador ou registro de todas as regiões opcionais. Para cada perfil, declarar a política de §2.3 antes da montagem. Na composição assistida, agrupar a sequência sem alterar a entrada ou trocar as ações de ordem. No modo estrito, rejeitar a ambiguidade antes de qualquer efeito. Não fundir duas sequências separadas por conteúdo livre nem agrupar outra vez dentro de NavIcon.
+
+Preservar coordenadas físicas explicitamente contratadas no perfil legado. No contrato lógico, início e fim seguem a direção local. A correspondência de nomes legados com o novo perfil exige mapeamento declarado, optativo e versionado. Recusar atribuições contraditórias para a mesma região. Posicionamento não altera a ordem lógica de leitura nem o titular do estado. Testar pai LTR com filho RTL e o inverso, inclusive recolhimento e retorno de foco. Limitar a folha de documento ao perfil expressamente escolhido. O consumo de uma região não pode aplicar reset ao hospedeiro.
