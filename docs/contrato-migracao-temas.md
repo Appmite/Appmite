@@ -4,6 +4,8 @@ Anexo de [§5.3 e §17.2](../RCF.md). Fonte inspecionada em [a0e08b6](https://gi
 
 ## Origem e risco verificável
 
+Consultar a [revisão dos artefatos históricos, estrutura e reversão](revisao-estrutura-temas.md). No acervo examinado não há mapa de entrega que permita promover uma tradução. Conservar este contrato e a fachada até a prova de equivalência.
+
 - [Gancho de configuração](../scripts/InjectionHooks/config.scss.ts) e [função Sass](../src/scss/global/_config.scss). A captura de delimitadores reúne 14 ocorrências em uma entrada inválida. Há 13 nomes distintos. Mesmo recuperando o grupo correto, a enumeração por descoberta é instável. Não permitir que essa enumeração determine a API externa. O ensaio de fonte não substitui executar o fluxo oficial posteriormente.
 - [Gancho de temas](../scripts/InjectionHooks/variables.scss.ts), [mapa padrão](../src/scss/global/_variables.default.scss) e [exposição](../src/scss/global/_variables.scss). A descoberta de arquivos de skins não identifica a dupla de padrões. O nome lido pela página difere do nome das skins. O nome de arquivo não certifica cor nem modo.
 - [Entrada principal](../src/scss/main.scss) e [módulos de região](../src/scss/main). O alias de [Vite](../vite.config.ts) aponta a src/scss. Oito módulos da subpasta main usam @scss/_variables e nessa revisão o arquivo homônimo está sob global. As chaves textuais de altura no mapa não demonstram declaração dos escalares Sass usados pelos módulos. Exigir prova de resolução completa, inclusive sem Vite. Não presumir que corrigir uma captura resolve todos os passos.

@@ -20,6 +20,8 @@ Para planejar uma mudança, consulte a [sequência de engenharia](https://github
 
 ## Composição e migração
 
+Consultar a [ordem das dez etapas](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md), a [conferência de estrutura e temas](docs/revisao-estrutura-temas.md) e os [limites dos meios de prototipação](docs/prototipos/estudio/README.md#o-que-usar-na-próxima-revisão).
+
 [Estudo navegável de composição](docs/prototipos/README.md) · [Nove referências examinadas](docs/referencias-visuais.md). O estudo está em revisão.
 
 Ver o [estudo com seis composições e ensaios do perfil legado](docs/estudo-composicao.md), o [plano hierárquico](TODO.ia.md) e a [matriz de migração](https://github.com/Appmite/RCF-transversal/blob/dev/IMPACTO.md). As possibilidades descritas são metas de projeto. O perfil existente ainda depende de Preact. A compatibilidade completa aguarda comprovação.
