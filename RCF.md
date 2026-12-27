@@ -202,6 +202,8 @@ Hover, active, focus, checked, expanded/collapsed, transição e animação DEVE
 
 ### 5.3 Temas
 
+Aplicar o [contrato de migração e retorno da FT-015](docs/contrato-migracao-temas.md). A estrutura da FT-013 delimita as regiões. A raiz de documento exige adesão do proprietário e a entrada incorporada preserva o restante da página. Antes de promover uma tradução, comparar tipo, função, leitura e efeito na versão suportada. Não publicar nome determinado pela ordem de descoberta.
+
 Aplicar o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md) à FT-015. Apenas os dois padrões e seus modos integram o projeto. A agregação por target do §6 abrange somente recursos do produto. Cada tema adicional é um arquivo CSS externo independente, com ambos os modos, sob gestão do consumidor. Preservar as propriedades públicas alcançáveis mesmo na ausência desse arquivo durante o build. Os padrões de produto sob §4 não armazenam temas do consumidor.
 
 A biblioteca e a demo DEVEM demonstrar cada composição nas quatro combinações de tema e modo de G5, com escopo próprio por subaplicativo. O alternador da demo DEVE usar ícone compreensível, nome acessível, foco visível, clique/toque e `aria-pressed` ou semântica equivalente. Preferência do consumidor define persistência; ausência de autorização NÃO permite cookie/storage implícito.
