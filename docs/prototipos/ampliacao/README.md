@@ -1,6 +1,6 @@
 # Leitura ampliada em 320 pixels CSS
 
-[Linha clara](linha-claro.svg) · [Linha escura](linha-escuro.svg) · [Acervo claro](acervo-claro.svg) · [Acervo escuro](acervo-escuro.svg)
+[Estudo de formulário e quatro SVGs no titular dos controles](https://github.com/Appmite/componentes/blob/dev/docs/prototipos/ampliacao/README.md)
 
 A hipótese de [RCF #3](https://github.com/Appmite/RCF-transversal/issues/3) é que manter o mesmo desenho e aumentar o texto não assegura a leitura. Esta comparação usa o [estúdio de conjunto](../estudio/README.md). São desenhos separados da tela de erro, sem definir uma implementação de controle.
 
@@ -17,10 +17,6 @@ Abrir em perfil local de Chrome 159.0.8154.113 e comparar, por grupo de quadro, 
 
 O arquivo de celular foi repetido. Não somar as primeiras duas linhas como conjuntos independentes. O desenho original excede a janela em 70 unidades no primeiro caso e em 136 no último. A ausência de colisão interna em escala original não elimina essa diferença.
 
-## Alternativa de composição
+## Recorte do formulário
 
-Reorganizar o conteúdo principal do quadro 05 em uma só coluna. Duplicar o tamanho de referência de marca, título, rótulos, valor de campo, explicação e botões. Separar Salvar e Cancelar em linhas completas, reservar espaço para o motivo do erro e manter a ajuda junto ao contexto. Aceitar rolagem vertical do documento em vez de reduzir texto ou recortar ações. A faixa de navegação geral foi omitida para isolar o caso do formulário.
-
-No primeiro desenho as caixas de texto de valores vizinhos ainda se tocavam. Aumentar a distância entre linhas dos valores de 41 para 48 unidades e entre linhas do título de 70 para 82 resolveu a colisão. Repetir a comparação nos quatro SVGs com largura 320. A largura rolável foi 320, sem interseções de caixas e sem texto fora das margens de dez unidades nos quatro arquivos. Conferir em outros ambientes com as fontes reais antes de aceitar.
-
-Os links entre temas e modos ficam ao final da página. Os campos e as ações de envio são desenhos. A prova positiva tem alcance de uma situação em quatro contextos. Os demais estados e a adaptação automática da interface continuam sem homologação.
+A alternativa de uma coluna do quadro 05 passou para componentes em [0aed677](https://github.com/Appmite/componentes/tree/0aed677/docs/prototipos/ampliacao). Preservar os quatro SVGs juntos. A transferência manteve os objetos Git, a geometria e o percurso verificado de ajuda e troca de tema. O conjunto completo continua aqui. A prova do formulário isolado não cobre a navegação geral nem o comportamento responsivo do produto.
