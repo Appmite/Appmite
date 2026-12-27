@@ -89,3 +89,5 @@ Para repetir a leitura, consultar o [acervo versionado e suas licenças](https:/
 | Grade editável ou árvore de página | GridStack 14.1.1 em dist/gridstack.d.ts expõe addGrid e addWidget. Dockview Core 8.11.1 em dockviewComponent.d.ts distingue painel e grupo flutuante. [Lumino](https://github.com/jupyterlab/lumino) 2.11.0 em src/dockpanel.ts usa DockLayout e addWidget. | Assinaturas comprovam pontos de integração, não a ergonomia. Hospedar a extensão em região própria com saída por teclado e ordem lógica preservada ao remover painéis. |
 
 Os [oito sistemas de UI e dez ambientes](https://github.com/Appmite/RCF-transversal/blob/dev/PESQUISA.md) tratam interação, linguagem visual e hidratação. Nenhum substitui a gramática estrutural. Os relatos de usuários indicam cenários de teste, sem atribuir a falha às versões consultadas. A escolha de integração específica fica condicionada ao consumo independente e à comparação com o perfil nativo.
+
+O [ensaio posterior de montagem em navegador](ensaio-dom.md) confirmou que os descendentes também admitem o caso misto e duas páginas filhas diretas. Os resultados não alteram a gramática exigida.
