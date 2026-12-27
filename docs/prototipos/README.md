@@ -37,3 +37,5 @@ PageZone envolve a tela. HeaderZone e HeaderBar reúnem marca, título e ações
 Verificados 96 quadros e 768 destinos internos, incluindo alcance de todos os quadros a partir de cada origem. Inspeção renderizada de amostras em cada tamanho e ambas as identidades. O PDF serve para comparar configuração, visibilidade e fluxo sem instalar o produto. O limite do serviço de design impediu a gravação do estudo no Figma. Não há equivalência presumida para edição de componentes, efeitos temporais, foco do navegador, leitor de tela ou adaptação contínua. Não usar estes quadros como prova de velocidade ou base de regressão aprovada.
 
 A fase 2 exige aprovação prévia dos esboços. Registrar versão, ator, escopo, páginas, data, condições e decisão expressa. Depois validar os estados completos de cada componente, animações, redução de movimento, ajuda contextual, teclado, leitor de tela e demais exigências de G5. A homologação do protótipo e a autorização de implementação são decisões distintas.
+
+A [avaliação de contraste, cobertura e plataformas](avaliacao.md) registra a restrição das bordas decorativas, os fluxos que faltam e os critérios de decisão por alvo.
