@@ -30,3 +30,5 @@ Cada grupo de tela tem identificador quadro-tema-modo-estado. A view de mesmo su
 - Cliques reais de novo registro até erro, calendário, data, opção de resumo e salvamento. A partir do celular, percorrer desktop, tablet e celular mantendo a confirmação. Alternar para Acervo escuro e percorrer falha e recuperação até a visão geral. Inspeção visual de amostras de formulário, calendário, menu, gráficos, mídia e tabela.
 
 Esta é uma proposta de fase 1. O limite do serviço Figma continuou ativo. Os arquivos não comprovam equivalência à autoria no Figma, reprodução temporal, edição livre, envio, sequência de tabulação, leitor de tela ou comportamento real dos componentes. Para decisão registrar revisão Git, temas, quadros, aprovador, data, divergências e restrições. A fase individual permanece condicionada à aprovação dos esboços.
+
+O [estudo de leitura ampliada](../ampliacao/README.md) registra o que ocorre ao dobrar a tipografia nos quadros fixos e apresenta uma alternativa de 320 pixels para o formulário com erro.
