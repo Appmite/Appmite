@@ -187,7 +187,7 @@ Objetivo: Resolver a falha de cabecalho do archive.js pela via formal de update/
 </tr>
 <tr>
 <td>Preparar/aplicar correcao upstream rastreavel</td>
-<td><span style="color:#ca8a04">&#9679;</span> em andamento</td>
+<td><span style="color:#15803d">&#9679;</span> concluído</td>
 </tr>
 <tr>
 <td rowspan="2">Aceite</td>
@@ -687,11 +687,11 @@ Objetivo: Proteger composicao, props, aliases, classes, hooks, erros e acessibil
 <tr>
 <td rowspan="2">Caracterizacao</td>
 <td>Cobrir comportamento publico conciliavel antes da migracao</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#ca8a04">&#9679;</span> em andamento</td>
 </tr>
 <tr>
 <td>Cobrir invalidos, fallbacks e isolamento</td>
-<td><span style="color:#64748b">&#9679;</span> pendente</td>
+<td><span style="color:#ca8a04">&#9679;</span> em andamento</td>
 </tr>
 <tr>
 <td rowspan="2">Qualidade</td>

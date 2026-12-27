@@ -139,9 +139,9 @@ decisao=Nucleo gerenciado sob .agents/core, .agents/meta e .agents/scenarios per
 proximo=Iniciar FT-009 para corrigir a validacao gerenciada pela via formal upstream/update, sem patch local do core.
 
 FT-009|nome=Desbloqueio upstream da validacao gerenciada|escopo=Tecnico|objetivo=Resolver a falha de cabecalho do archive.js pela via formal de update/contribuicao upstream, sem patch local do core.|prioridade=critica|status=em_andamento|dependencia=FT-008|inicio=20260719.000000
-1/2 Causa e proposta [em andamento]
+1/2 Causa e proposta [concluido]
   1/2 Reproduzir contrato metadata versus cabecalho gerenciado [concluido]
-  2/2 Preparar/aplicar correcao upstream rastreavel [em andamento]
+  2/2 Preparar/aplicar correcao upstream rastreavel [concluido]
 2/2 Aceite [pendente]
   1/2 Atualizar governanca pelo comando canonico [pendente]
   2/2 Provar que agent:verify alcanca o produto [pendente]
@@ -156,6 +156,9 @@ verificacao=Tratamento indevido foi revertido no upstream pelo commit dfbed71; r
 verificacao=Atualizacoes derivadas foram revertidas no jcemUI pelo commit e6e17dc; arvore restaurada ao estado anterior ao tratamento upstream.
 correlacao_upstream=github:jcempro/agents.md#2|status=proposta aberta sem tratamento pela IA consumidora|ft=FT-009
 proximo=Aguardar exclusivamente acao autonoma do detentor upstream; nenhuma acao adicional da IA consumidora e autorizada fora deste repositorio.
+correlacao_upstream=github:Axiotrel/governance#2|status=concluida pelo titular em 20260726|ft=FT-009
+verificacao=O titular declarou v0.0.23, mas a API retornou 404 nessa tag. Release atual v0.1.27, ativo 948898292, sha256 f3f3d07f0e4930df7fbe9a0224d7b4724cb42baf680514b57142c015c16fea74 conferido. Existem .ia.rules/config/repository.json com metadata e referencia no release-manifest. Isso comprova distribuicao da fonte dos metadados, nao o funcionamento no consumidor.
+proximo=O consumidor registra v0.0.20 em .agents/agents-update.lock.json. Validar a migracao pelo atualizador oficial e executar agent:verify em etapa autorizada a alterar runtime. Nao transplantar metadados nem aplicar patch manual.
 
 FT-010|nome=Segregacao das raizes arquiteturais|escopo=Tecnico|objetivo=Separar fisicamente biblioteca, demo, fixtures, testes, gerados e targets sem quebrar imports publicos.|prioridade=critica|status=pendente|dependencia=FT-009
 1/2 Mapa e migracao [pendente]
@@ -294,9 +297,9 @@ FT-026|nome=Scripts e gates multiplataforma reais|escopo=Tecnico|objetivo=Fazer 
   2/2 Provar execucao local Windows e CI Linux [pendente]
 
 FT-027|nome=Testes unitarios e de componente|escopo=Tecnico|objetivo=Proteger composicao, props, aliases, classes, hooks, erros e acessibilidade do core/componentes.|prioridade=critica|status=em_andamento|dependencia=FT-016,FT-026|inicio=20261226.000000
-1/2 Caracterizacao [pendente]
-  1/2 Cobrir comportamento publico conciliavel antes da migracao [pendente]
-  2/2 Cobrir invalidos, fallbacks e isolamento [pendente]
+1/2 Caracterizacao [em andamento]
+  1/2 Cobrir comportamento publico conciliavel antes da migracao [em andamento]
+  2/2 Cobrir invalidos, fallbacks e isolamento [em andamento]
 2/2 Qualidade [em andamento]
   1/2 Definir cobertura e mutacao proporcional [concluido]
   2/2 Integrar ao check sem compartilhar estado entre casos [pendente]
@@ -405,3 +408,7 @@ verificacao=FT-004/006/032, 69b66dd e 2b69f20. Casos e matriz declarados, 96 qua
 verificacao=FT-017/018/020/021/022/023/025/027/039 em docs/fronteiras.md. Mapeamentos, politica de pacote, cobertura e retorno definidos. Consumidores, CI e publicacao ainda pendentes.
 verificacao=RCF-transversal 036e99c, 42dc99d e 69c7a3a. Especializacoes de componentes 9d40592, boothtml e5f8403, site 5428cf6, docs_site 1f148f8 e cdn 8e8efad. O corte da FT-041 depende da autonomia comprovada.
 proximo=Preservar FT-009, FT-040 e FT-041 abertas. Nao implementar. Aguardar aprovacao do conjunto e autorizacao especifica antes de evolucao funcional.
+verificacao=Rodada 03. Appmite 7f70442, d5dca53 e 5cd295b. FT-027 com 400 montagens de layout e 43 de controles, inventarios segregados e prova de falha de XOR, classe e envio em formulario. Cobertura parcial sem aceite de automacao.
+verificacao=FT-004/032, 0e39b07. Estudio SVG com 288 vistas e 3396 vinculos validados. Revisao de conjunto sem aprovacao, Figma indisponivel pelo limite do plano. FT-035: destinos Pages divergentes. FT-041 continua aguardando independencia comprovada.
+verificacao=RCF-transversal 07b4b5a e 9bc2284. Componentes 244eb2b, boothtml 131e97d, site 0e53560, docs_site 40b2ac0 e cdn 847b547. Oito criterios documentais marcados nas issues do GitHub. Onze issues abertas.
+proximo=Preservar o legado e as dependencias funcionais. Ler a consolidacao transversal CICLO-03.md antes da retomada. Nao implementar nem promover.
