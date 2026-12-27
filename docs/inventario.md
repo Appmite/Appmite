@@ -10,7 +10,7 @@ Usar o [ensaio DOM](https://github.com/Appmite/Appmite/blob/dev/docs/ensaio-dom.
 
 ## PageZone
 
-Página e regiões laterais. [Fonte](../../src/scripts/components/PageZone/PageZone.tsx) · Quadros 01–03.
+Página e regiões laterais. [Fonte](../src/scripts/components/PageZone/PageZone.tsx) · Quadros 01–03.
 
 `export interface IPageZone extends Omit<JSX.HTMLAttributes<HTMLElement>, 'size'>, VariantProps<typeof PageZoneVariants> { escopo?: string; classPart?: string; left?: INavIcon; right?: INavIcon; }`
 
@@ -24,7 +24,7 @@ A mesma chave e posição devem preservar a identidade do consumidor. Conferir p
 
 ## HeaderZone
 
-Conjunto de faixas superiores. [Fonte](../../src/scripts/components/HeaderZone/HeaderZone.tsx) · Quadros 01–03.
+Conjunto de faixas superiores. [Fonte](../src/scripts/components/HeaderZone/HeaderZone.tsx) · Quadros 01–03.
 
 `export interface IHeaderZone extends Omit<ISectionWrapperBase, 'as' | 'stack'> { }`
 
@@ -36,7 +36,7 @@ O elemento base recebe header e stack. Conferir foco e altura em duas barras emp
 
 ## HeaderBar
 
-Distribuição de título, busca e ações. [Fonte](../../src/scripts/components/HeaderBar/HeaderBar.tsx) · Quadros 01, 02.
+Distribuição de título, busca e ações. [Fonte](../src/scripts/components/HeaderBar/HeaderBar.tsx) · Quadros 01, 02.
 
 `export type TBarItem = TButtonX | IMenuX | INavIcon;`
 
@@ -50,7 +50,7 @@ Anunciar somente alinhamento demonstrado. Centralizar geometricamente com latera
 
 ## EnclosureContent
 
-Corpo gerado entre faixas. [Fonte](../../src/scripts/components/EnclosureContent/EnclosureContent.tsx) · Quadros 01–03.
+Corpo gerado entre faixas. [Fonte](../src/scripts/components/EnclosureContent/EnclosureContent.tsx) · Quadros 01–03.
 
 `export interface IEnclosureContent { navLeft?: ComponentChildren; navRight?: ComponentChildren; children: ComponentChildren; }`
 
@@ -62,7 +62,7 @@ Conferir se a ordem esquerda, conteúdo e direita preserva leitura quando as lat
 
 ## ContentWrapper
 
-Região central. [Fonte](../../src/scripts/components/ContentWrapper/ContentWrapper.tsx) · Quadros 01, 03.
+Região central. [Fonte](../src/scripts/components/ContentWrapper/ContentWrapper.tsx) · Quadros 01, 03.
 
 `export interface IContentWrapper extends ISectionWrapperBase { }`
 
@@ -74,7 +74,7 @@ Verificar a classe externa, a classe interna e a exclusividade entre página e c
 
 ## SectionWrapperBase
 
-Seção e invólucro interno. [Fonte](../../src/scripts/components/SectionWrapperBase/SectionWrapperBase.tsx) · Quadros 03, 04.
+Seção e invólucro interno. [Fonte](../src/scripts/components/SectionWrapperBase/SectionWrapperBase.tsx) · Quadros 03, 04.
 
 `export interface ISectionWrapperBase extends Omit<JSX.HTMLAttributes<HTMLElement>, 'className'> { stack?: boolean; shadow?: boolean; container?: boolean; escopo?: string; className?: string | (() => string); wrapperClass?: string | (() => string); debug?: boolean; as?: any; }`
 
@@ -88,7 +88,7 @@ Restringir as a uma tag permitida. A troca de dados não deve recriar identidade
 
 ## FooterZone
 
-Faixa final opcional. [Fonte](../../src/scripts/components/FooterZone/FooterZone.tsx) · Quadros 01, 16.
+Faixa final opcional. [Fonte](../src/scripts/components/FooterZone/FooterZone.tsx) · Quadros 01, 16.
 
 `export interface IFooterZone extends Omit<ISectionWrapperBase, 'as' | 'stack'> { }`
 
@@ -100,7 +100,7 @@ A base recebe footer e stack. Testar remoção, teclado virtual e conteúdo maio
 
 ## NavIcon
 
-Grupo de ações e navegação. [Fonte](../../src/scripts/components/NavIcon/NavIcon.tsx) · Quadros 01–03.
+Grupo de ações e navegação. [Fonte](../src/scripts/components/NavIcon/NavIcon.tsx) · Quadros 01–03.
 
 `export interface INavIcon extends Omit<JSX.HTMLAttributes<HTMLDivElement>, 'className'> { itens: TItemX[]; escopo?: string; menuId?: string; ulClass?: string | (() => string); wrapperClass?: string | (() => string); opened?: boolean; orientation?: 'vertical' | 'horizontal'; behavior?: 'toolbar' | 'menu' | 'header'; className?: string | (() => string); as?: any; compact?: boolean; collapsible?: boolean; }`
 
