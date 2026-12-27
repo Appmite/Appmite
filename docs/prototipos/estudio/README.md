@@ -1,0 +1,32 @@
+# Estúdio de projetos · revisão 02
+
+[Desktop](desktop.svg) · [Tablet](tablet.svg) · [Celular](mobile.svg)
+
+Abrir o SVG diretamente em Chrome, preservando os três arquivos na mesma pasta. A prévia de imagem do GitHub pode desativar a navegação. A primeira tela é a visão geral. O cabeçalho alterna modo e abre o menu. O rodapé alterna tema, leva ao tamanho seguinte e abre ajuda. Appmite volta ao início. Voltar no navegador recupera o quadro anterior.
+
+São 24 contextos de uso em Linha e Acervo, cada qual em modo claro e escuro e três dimensões, totalizando 288 quadros. Esta revisão amplia o [PDF de referência](../README.md). A numeração abaixo pertence ao SVG. Os arquivos contêm formas e texto editáveis, grupos nomeados e destinos internos. Sem scripts, recursos externos ou armazenamento. A navegação simula resultados escolhidos, sem executar ações de produto.
+
+## Roteiro para avaliação do conjunto
+
+| Percurso | Quadros | Conferência |
+|---|---|---|
+| Orientação | 01, 02, 03, 17 | Abrir o projeto, alcançar ajuda e retornar sem confundir os destinos com ações de edição. |
+| Registro e erro | 04, 05, 08, 06, 24, 07 | Salvar sem data, ler o motivo, selecionar 12 de maio, alternar resumo e salvar. |
+| Seleção e arquivo | 18, 19, 23 | Na tela 04, abrir a frente ou consultar arquivos. A prévia do anexo mostra um exemplo preenchido, sem transmissão de arquivo. |
+| Notas | 09, 07 | Conferir título, texto, ações agrupadas, rascunho e confirmação. A barra é ilustrativa. |
+| Mídia | 10, 11 | Simular reprodução, conferir legenda e posição e reiniciar. Não contém vídeo ou áudio. |
+| Dados | 12, 20, 21, 22 | Comparar a fração cumprida em cada frente com sua participação nas 18 entregas. A tabela preserva os números. A galeria usa séries fictícias independentes. |
+| Filtro | 01, 13 | Filtrar projetos e retirar o filtro. Distinguir vazio de indisponibilidade. |
+| Inicialização | 14, 16, 14, 15, 01 | Pelo menu simular falha, tentar novamente, liberar o essencial, conferir a geometria reservada e concluir. |
+
+## Edição e rastreabilidade
+
+Cada grupo de tela tem identificador quadro-tema-modo-estado. A view de mesmo sufixo determina a área enquadrada. Exemplo de destino no arquivo local — `mobile.svg#acervo-escuro-calendario`. Preservar pares de identificadores, texto editável, destino e áreas de ativação ao modificar uma tela. Os grupos de conteúdo de cada tela permanecem independentes para comparação. A identidade visual segue a [paleta e as restrições de contraste](../avaliacao.md). A alteração de dimensão é uma troca de quadro, sem redimensionamento contínuo.
+
+### Verificação desta revisão
+
+- Ler os XML, conferir um grupo por view, resolver cada href contra o arquivo de origem e percorrer os destinos a partir de cada quadro. Resultado de 3.396 ligações com todos os 288 quadros acessíveis a partir de cada origem.
+- Chrome 159.0.8154.113 offline, áreas 1160 × 820, 768 × 910 e 390 × 844. Comparar caixas de texto obtidas por getBBox dentro do mesmo quadro. Nenhum par se sobrepôs e nenhum texto excedeu a área. O ensaio usa as fontes instaladas no Windows.
+- Cliques reais de novo registro até erro, calendário, data, opção de resumo e salvamento. A partir do celular, percorrer desktop, tablet e celular mantendo a confirmação. Alternar para Acervo escuro e percorrer falha e recuperação até a visão geral. Inspeção visual de amostras de formulário, calendário, menu, gráficos, mídia e tabela.
+
+Esta é uma proposta de fase 1. O limite do serviço Figma continuou ativo. Os arquivos não comprovam equivalência à autoria no Figma, reprodução temporal, edição livre, envio, sequência de tabulação, leitor de tela ou comportamento real dos componentes. Para decisão registrar revisão Git, temas, quadros, aprovador, data, divergências e restrições. A fase individual permanece condicionada à aprovação dos esboços.

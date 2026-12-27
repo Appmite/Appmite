@@ -39,3 +39,5 @@ Verificados 96 quadros e 768 destinos internos, incluindo alcance de todos os qu
 A fase 2 exige aprovação prévia dos esboços. Registrar versão, ator, escopo, páginas, data, condições e decisão expressa. Depois validar os estados completos de cada componente, animações, redução de movimento, ajuda contextual, teclado, leitor de tela e demais exigências de G5. A homologação do protótipo e a autorização de implementação são decisões distintas.
 
 A [avaliação de contraste, cobertura e plataformas](avaliacao.md) registra a restrição das bordas decorativas, os fluxos que faltam e os critérios de decisão por alvo.
+
+A [revisão 02 editável](estudio/README.md) amplia o percurso para 24 estados de conjunto e preserva os dois temas nos três tamanhos. O PDF original permanece como referência histórica.

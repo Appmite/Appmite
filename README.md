@@ -374,3 +374,7 @@ JeanCarloEM.
 ## Licença
 
 Mozilla Public License 2.0 — consulte [LICENSE](LICENSE).
+
+## Protótipo editável de conjunto
+
+[Explorar o Estúdio de projetos](docs/prototipos/estudio/README.md) com formulários, calendário, leitura de dados, falha e recuperação em quatro contextos visuais. A prévia não representa uma release.
